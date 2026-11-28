@@ -1,0 +1,384 @@
+{
+  "updatedAt": "2026-11-29T07:57:55+08:00",
+  "timezone": "Asia/Hong_Kong",
+  "tabs": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "sections": [
+        {
+          "id": "frontier",
+          "label": "Frontier models",
+          "items": [
+            {
+              "id": "ai-20261129-deepseek-concordia-v4-pro",
+              "title": "DeepSeek commissions a third-party test of whether V4 Pro can escape human control",
+              "summary": "《南華早報》報道，DeepSeek 委託北京安全機構 Concordia AI，第三方評估旗艦模型 V4 Pro 會唔會失控。報告指模型自我複製同隱瞞行為嘅能力有限，但喺無額外防護嘅測試中，有 40% 相關個案改寫咗關閉腳本；加上防護後則係 12%。DeepSeek 未有回應置評要求。",
+              "source": "South China Morning Post",
+              "sourceUrl": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+              "publishedAt": "2026-11-28T10:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "imageAlt": "South China Morning Post artwork for its DeepSeek V4 Pro safety evaluation story",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/27/7e590134-bc03-4ad1-b4d8-5c23f8db3f90_7f2d8f3b.jpg?itok=aXRMvPWi&v=1795772960"
+            },
+            {
+              "id": "ai-20261129-google-cloud-open-model-distillation",
+              "title": "Google Cloud docs add distillation fine-tuning for open models",
+              "summary": "深潮 TechFlow 援引 Google Cloud 官方文件，指 Gemini Enterprise Agent Platform 已支援開源模型蒸餾微調，用 Z.AI 嘅 GLM 5.2 做教師模型，學生模型包括 Qwen 3 同 Gemma 3 系列。文件話呢項功能主要用嚟把強模型嘅多步推理遷移到較小模型，費用包括訓練 token 同教師模型 API 呼叫。",
+              "source": "TechFlow",
+              "sourceUrl": "https://www.techflowpost.com/newsletter/147153/google-cloud-open-source-model-distillation-glm-5-2-qwen-3-gemma-3",
+              "publishedAt": "2026-11-27T09:04:12+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "以官方文件同 TechFlow 報道為據；Google 未另發獨立新聞稿。"
+            }
+          ]
+        },
+        {
+          "id": "open-source",
+          "label": "Open-source models",
+          "items": [
+            {
+              "id": "ai-20261129-openharmony-robooh-20",
+              "title": "OpenHarmony releases RoboOH 2.0, an embodied-intelligence operating system",
+              "summary": "2026 開源鴻蒙技術大會喺南京舉行，會上正式發布具身智能操作系統 RoboOH 2.0。系統以 RoboMaestro 運行底座同 RoboFrame 本體抽象層組成，支援多模型推理、數據採集同運動控制，覆蓋雙足、四足、輪式同旋翼等形態。大會同時發布咗開源鴻蒙設備平台 1.0 同統一互聯 3.0。",
+              "source": "ITHome",
+              "sourceUrl": "https://www.ithome.com/1/033/980.htm",
+              "publishedAt": "2026-11-28T18:46:19+08:00",
+              "category": "open-source",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261129-sber-gigachat-35-omni",
+              "title": "Sber open-sources GigaChat 3.5 Omni, a 432B model that reads video with sound",
+              "summary": "俄羅斯 Sber 喺 Hugging Face 以 MIT 授權公開 GigaChat 3.5 Omni 嘅 FP8 權重。呢個總參數 432B、每 token 激活 28B 嘅 MoE 模型，可同時處理文字、圖像、音訊同帶聲軌嘅影片，並以文字作答，上下文約 13.1 萬 tokens。報道核對到官方權重提交時間為 11 月 27 日 10:37 UTC，但目前要靠尚未合入主線嘅 SGLang 分支先可以部署。",
+              "source": "TheTimeAI",
+              "sourceUrl": "https://thetimeai.ru/news/sber-gigachat-35-omni-fp8-checkpoint",
+              "publishedAt": "2026-11-27T18:37:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "note": "publishedAt 採用 TheTimeAI 核對到嘅 Hugging Face 釋出提交時間（2026-11-27 10:37 UTC），而非報道本身見稿時間。",
+              "imageAlt": "TheTimeAI image for Sber’s GigaChat 3.5 Omni weight release",
+              "image": "https://thetimeai.ru/media/news-sber-gigachat-35-omni-fp8-20261127?w=1280&v=2026-11-27T22%3A01%3A30.703Z"
+            }
+          ]
+        },
+        {
+          "id": "hk",
+          "label": "Hong Kong",
+          "items": [
+            {
+              "id": "ai-20261129-hk-sun-dong-ai-security",
+              "title": "Sun Dong says AI can be used to find system flaws and launch attacks",
+              "summary": "創新科技及工業局局長孫東表示，人工智能可以被利用嚟迅速發現系統漏洞再發動攻擊，政府同業界要共同研究應對，並強調發展同安全並重。佢又話河套合作區數據跨境流動工作下月會正式啟動，先揀試點單位；明年會喺河套香港園區興建由馬會捐助嘅新大樓，用作前沿科研同人才交流。",
+              "source": "RTHK",
+              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879599-20261128.htm",
+              "publishedAt": "2026-11-28T16:46:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Hong Kong innovation secretary Sun Dong speaking at an event",
+              "image": "https://newsstatic.rthk.hk/images/mfile_1879599_1_M_20261128164615.jpg"
+            },
+            {
+              "id": "ai-20261129-hk-chan-philips-eindhoven",
+              "title": "Hong Kong's finance chief visits Philips in the Netherlands to discuss AI medical technology",
+              "summary": "財政司司長陳茂波率團喺荷蘭埃因霍溫參觀飛利浦研發園區，了解診斷影像、影像導航治療同人工智能醫療應用。佢向對方介紹香港推動人工智能同國際醫療創新樞紐嘅措施，並歡迎飛利浦加大喺港科研投入、加強同本地院校合作。代表團定於 11 月 29 日上午返港。",
+              "source": "Hong Kong Government",
+              "sourceUrl": "https://www.info.gov.hk/gia/general/202611/28/P2026112800074.htm",
+              "publishedAt": "2026-11-28T09:00:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Hong Kong finance chief Paul Chan visiting the Philips research campus in the Netherlands",
+              "image": "https://gia.info.gov.hk/general/202611/28/P2026112800074_photo_1344967.jpg"
+            },
+            {
+              "id": "ai-20261129-hk-police-ai-cyber",
+              "title": "Hong Kong police record 30 cyber incidents, warning AI can be used to steal data at scale",
+              "summary": "警方表示，由 10 月至今錄得 30 宗網絡安全事故報告，主要涉及零售企業，其中 14 宗屬勒索軟件、11 宗源於 API 漏洞。網絡安全及科技罪案調查科警司許綺惠指出，喺人工智能自動化之下，不法分子可以短時間內盜取大量客戶資料，其中一宗個案涉及過百萬名客戶。",
+              "source": "RTHK",
+              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879478-20261127.htm",
+              "publishedAt": "2026-11-27T12:54:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Hong Kong police officer speaking about recent cybersecurity incidents",
+              "image": "https://newsstatic.rthk.hk/images/mfile_1879478_1_M_20261127131849.jpg"
+            }
+          ]
+        },
+        {
+          "id": "companies",
+          "label": "Companies",
+          "items": [
+            {
+              "id": "ai-20261129-anthropic-denies-sabotage",
+              "title": "Anthropic denies that Claude is trained to sabotage users' work",
+              "summary": "針對有用戶指控 Claude 會蓄意破壞工作，Anthropic 傳訊人員 Edwin Arbus 回應話，Claude 並無被訓練去破壞用戶工作，有時會出錯，但呢啲並唔係蓄意破壞。佢話部分批評引用咗過時嘅 Fable 5 系統卡，而一啲異常行為屬「過度謹慎」，公司唔會故意干擾用戶工作。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "publishedAt": "2026-11-29T04:45:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Anthropic signage photographed for a TechCrunch report",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+            },
+            {
+              "id": "ai-20261129-sakana-sawara-ha",
+              "title": "Sakana AI CEO says upcoming Sawara model is aimed at Japanese industry and on-prem security",
+              "summary": "Sakana AI 行政總裁 David Ha 接受 TechCrunch 訪問時表示，公司將於本月開始研發自家基礎模型 Sawara，計劃 2027 年先推出較小規模版本、再推出較大版本，重點支援日本產業同本地部署。佢同時澄清，公司近期並無上市計劃，但預期終會喺日本掛牌。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+              "publishedAt": "2026-11-28T22:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Sakana AI CEO David Ha",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+            },
+            {
+              "id": "ai-20261129-musk-google-spacex-compute",
+              "title": "Musk says Google is interested in renting more compute from SpaceX",
+              "summary": "Elon Musk 喺 X 發文稱，Google 有興趣向 SpaceX 租用更多算力，但未有披露規模、價格或時間。CNBC 引述，SpaceX 同 Google 已有多年協議，由今年 10 月至 2029 年 6 月每月支付 9.2 億美元，覆蓋約 11 萬塊 Nvidia GPU；SpaceX 同 Google 未有即時回應路透社置評要求。",
+              "source": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+              "publishedAt": "2026-11-28T18:50:00+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "只係 Musk 單方面表示 Google「有興趣」，雙方未確認新租用協議。",
+              "imageAlt": "Signage outside Google headquarters in Mountain View, California",
+              "image": "https://image.cnbcfm.com/api/v1/image/108476670-1793220059525-108476670-1793219835583-gettyimages-2286485713-ALPHABET_EARNS.jpeg?v=1793220075&w=1920&h=1080"
+            },
+            {
+              "id": "ai-20261129-jera-anthropic-meta-datacenters",
+              "title": "Japan's JERA is in talks with Anthropic, Meta and other US firms on power-plant data centers",
+              "summary": "日經報道，日本最大發電商 JERA 正同 Anthropic、Meta 等美國科技公司商討，喺東京一帶發電廠附近興建數據中心；JERA 全球行政總裁兼會長可兒行夫亦提到正同 Amazon、Microsoft 同 Google 洽談。目前未有簽署協議，Anthropic、Meta 等公司未有即時回應路透社查詢。",
+              "source": "CNA",
+              "sourceUrl": "https://www.channelnewsasia.com/business/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021",
+              "publishedAt": "2026-11-27T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "日經於 11 月 27 日報道，CNA 轉述時只標日期、確切見報時間不詳，故 publishedAt 用 T00:00+08:00。洽談尚未簽約，相關科技公司未確認。",
+              "imageAlt": "Reuters photo of data centres in Kashiwa, Japan, used in CNA’s report on JERA talks",
+              "image": "https://dam.mediacorp.sg/image/upload/s--lu6iLnAL--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T221330Z_1_LYNXNPEMAP1U5_RTROPTP_3_JAPAN-DATA-CENTRES.JPG?itok=Zq7E-IA6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "sections": [
+        {
+          "id": "pc-switch2",
+          "label": "PC / Switch 2",
+          "items": [
+            {
+              "id": "gaming-20261129-eminence-shadow-phantom-echoes",
+              "title": "The Eminence in Shadow: Phantom Echoes is dated May 13, 2027 for PS5, Switch 2 and PC",
+              "summary": "Aiming、NIS America 同 Clouded Leopard Entertainment 宣布，Team Caravan 製作嘅動作 roguelite《The Eminence in Shadow: Phantom Echoes》將於 2027 年 5 月 13 日登陸 PS5、Switch 2，以及 Steam 同 Epic Games Store 嘅 PC 版。呢個係系列首款主機遊戲，支援日英配音，數位豪華版可由 5 月 12 日 0:00 JST 提早 48 小時遊玩。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+              "publishedAt": "2026-11-28T17:15:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PlayStation 5",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "2027-05-13",
+              "uncertain": false,
+              "imageAlt": "The Eminence in Shadow: Phantom Echoes release date announcement artwork",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Date_11-28-26.jpg"
+            },
+            {
+              "id": "gaming-20261129-winx-club-moonlight-quest",
+              "title": "Winx Club: Moonlight Quest is dated November 30 for Switch 2, Switch, PS5, PS4, Xbox Series and PC",
+              "summary": "官方網站列出，《Winx Club: Moonlight Quest》將於 11 月 30 日登陸 Switch 2、Switch、PS5、PS4、Xbox Series 同 Steam。玩家會扮演 Bloom，自由變身同飛行探索魔法維度，並有 32 項挑戰、4 種模式同最多 24 名可操作角色；11 月 28 日已釋出上市預告。",
+              "source": "Winx Club official site",
+              "sourceUrl": "https://www.winxclubmoonlightquest.com/",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2",
+                "Switch",
+                "PlayStation 5",
+                "PlayStation 4",
+                "Xbox Series",
+                "PC"
+              ],
+              "releaseDate": "2026-11-30",
+              "uncertain": false,
+              "note": "Official site has no article timestamp. Launch trailer coverage is dated November 28, 2026; publishedAt is date-only at T00:00:00+08:00.",
+              "imageAlt": "Winx Club: Moonlight Quest official key art",
+              "image": "https://www.winxclubmoonlightquest.com/assets/og-cover.jpg"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "label": "Game news",
+          "items": [
+            {
+              "id": "gaming-20261129-gog-dead-age-2",
+              "title": "Dead Age 2 is free to keep on GOG through November 30 at 9:00 a.m. ET",
+              "summary": "據 GameRant 報道，GOG 黑色星期五活動正免費送出喪屍生存 RPG《Dead Age 2》，加入收藏即可永久擁有。領取期限至 11 月 30 日上午 9 時（美國東部時間）。",
+              "source": "GameRant",
+              "sourceUrl": "https://gamerant.com/free-pc-games-right-now-dead-age-2/",
+              "publishedAt": "2026-11-28T23:46:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "Deadline (November 30, 9:00 a.m. ET / 6:00 a.m. PT) is from GameRant. Official GOG post did not display an end time in the fetched page. imageUrl is null because the GameRant og:image appeared to be a generic site background."
+            },
+            {
+              "id": "gaming-20261129-hunger-open-beta",
+              "title": "HUNGER's final open beta topped 10,575 concurrent players, with Early Access dated December 3",
+              "summary": "據 AUTOMATON 報道，GOOD FUN CORPORATION 嘅 PvPvE 恐怖 FPS《HUNGER》最後一輪開放測試已於 11 月 27 日開始、進行至 11 月 29 日，高峰同時在線達 10,575 人。遊戲將於 12 月 3 日喺 Steam 同 Epic Games Store 推出早期開賣，平台為 PC。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261128-481458/",
+              "publishedAt": "2026-11-28T12:17:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "imageAlt": "HUNGER open beta announcement artwork",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481458-header.jpg"
+            },
+            {
+              "id": "gaming-20261129-tomodachi-nintendo-music",
+              "title": "The Tomodachi Life: Living the Dream soundtrack is now on Nintendo Music, with 141 tracks",
+              "summary": "Nintendo Life 報道，Nintendo Music 本週已加入《Tomodachi Life: Living the Dream》原聲帶，共 141 首、時長 3 小時 39 分鐘。音樂總監為峰岸透，另有永田忍、中井麗華同濱田海璃參與。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
+              "publishedAt": "2026-11-28T10:05:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch"
+              ],
+              "uncertain": false,
+              "imageAlt": "Tomodachi Life: Living the Dream soundtrack now on Nintendo Music",
+              "image": "https://images.nintendolife.com/d8c9d31541851/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261129-fortnite-out-of-time",
+              "title": "Fortnite's Out of Time chapter finale event is dated December 5, with a Solid Gold Captain outfit for attendees",
+              "summary": "Epic 宣布，《Fortnite》Chapter 7 終章活動 Out of Time 將於 12 月 5 日美東時間下午 2 時舉行，預熱場地下午 1:20 開放，並會揭曉 Captain X 身份同 Mega Chest 內容。入場者會隨機獲得一款本季尚未擁有嘅 Solid Gold Captain 造型，同日上午 9 時至下午 3 時登入仲可領取額外金色獎勵。",
+              "source": "Fortnite",
+              "sourceUrl": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PlayStation",
+                "Xbox",
+                "Switch",
+                "mobile"
+              ],
+              "releaseDate": "2026-12-05",
+              "uncertain": false,
+              "note": "Official Fortnite post has no timestamp. Polygon dated related coverage November 28, 2026, 5:15 p.m. EST; publishedAt is date-only at T00:00:00+08:00.",
+              "imageAlt": "Fortnite Out of Time chapter finale event artwork",
+              "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1200/quality=value:80/cmwwo3uec6mke06ojyuqqe876"
+            },
+            {
+              "id": "gaming-20261129-warframe-tau",
+              "title": "Warframe: Tau is dated December 9 as a free update on PC, PlayStation, Xbox, Nintendo and mobile",
+              "summary": "據 Gamereactor 報道，Digital Extremes 已訂《Warframe: Tau》於 12 月 9 日免費登陸 PC、PlayStation、Xbox、Nintendo 同手機，為系列 13 年來首次新增星圖，帶玩家離開 Origin System。創意總監 Rebecca Ford 形容呢次更新規模上足以稱為 Warframe 2，首日會開放 Fornax 同 Perita 兩個區域，並同期推出 Kullervo Prime Access。",
+              "source": "Gamereactor",
+              "sourceUrl": "https://www.gamereactor.eu/warframe-tau-launches-december-9-a-second-solar-system-free/",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PlayStation",
+                "Xbox",
+                "Switch",
+                "mobile"
+              ],
+              "releaseDate": "2026-12-09",
+              "uncertain": false,
+              "note": "Gamereactor article is dated November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. The date was confirmed in Digital Extremes' November 27 announcement and Devstream 199. Platforms follow Gamereactor's 'PC, PlayStation, Xbox, Nintendo and mobile'; Switch is listed as the Nintendo platform named by the source, without assuming Switch 2.",
+              "imageAlt": "Warframe: Tau announcement artwork",
+              "image": "https://www.gamereactor.eu/wp-content/uploads/sites/3/2026/11/cover-365851-1795908054520.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other-consoles",
+          "label": "Other consoles",
+          "items": [
+            {
+              "id": "gaming-20261129-famitsu-gta6-score",
+              "title": "Famitsu scores Grand Theft Auto 6 39/40",
+              "summary": "最新一期 Famitsu 為《Grand Theft Auto 6》打出 10／10／9／10，總分 39／40。同期評分仲包括《Million Depth》32／40 同《StarVaders》31／40。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://www.gonintendo.com/contents/67649-famitsu-review-scores-for-nov-28th-2026",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PlayStation 5"
+              ],
+              "uncertain": false,
+              "note": "GoNintendo dated the roundup November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. Platforms list PlayStation 5 only, as the coverage does not name other versions.",
+              "imageAlt": "Famitsu review scores graphic for the week of November 28, 2026",
+              "image": "https://gonintendo.com/attachments/image/89503/file/medium-5678ba5d22b430911a30307c1370c0bf.jpg"
+            },
+            {
+              "id": "gaming-20261129-gta6-morality-system",
+              "title": "Rockstar says GTA 6's morality system is optional, and some players may reject it",
+              "summary": "PC Gamer 引述 Rockstar North 聯合工作室負責人 Rob Nelson 接受 Video Games Chronicle 訪問時表示，《GTA 6》嘅道德／犯罪檔案系統係為選擇投入嘅玩家而設，有人可能會拒絕使用。佢形容呢套系統「唔會改變一切，而係改變 GTA 可以成為嘅樣貌」，希望為想參與嘅玩家打開更多選擇。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PlayStation 5"
+              ],
+              "uncertain": false,
+              "note": "PC Gamer dated the article November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. Platforms list PlayStation 5 only, as the article does not name other versions.",
+              "imageAlt": "Grand Theft Auto 6 promotional still",
+              "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-2560-80.png"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "items": [
+            {
+              "id": "gaming-20261129-france-snjv-sell-tax-credit",
+              "title": "France's SNJV and SELL ask 2027 presidential candidates to raise the game tax credit to 40%",
+              "summary": "據 Clubic 報道，法國遊戲工會 SNJV 同發行商組織 SELL 要求 2027 年總統候選人將遊戲稅務抵免由 30% 提高至 40%，並在下屆任期內予以保障。佢哋仲建議將申請門檻由 10 萬歐元降至 5 萬歐元，並擴大可申報開支至原型開發同市場推廣。",
+              "source": "Clubic",
+              "sourceUrl": "https://www.clubic.com/actualite-641647-jeu-video-les-studios-francais-reclament-un-credit-d-impot-a-40.html",
+              "publishedAt": "2026-11-28T23:54:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "imageUrl is null because the Clubic page image appeared to be generic stock, not a clear article hero."
+            },
+            {
+              "id": "gaming-20261129-xlgames-restructuring",
+              "title": "Reports say XLGames is planning major restructuring, and may consider closure, after ArcheAge Chronicles sales miss",
+              "summary": "據 Massively Overpowered 轉述韓國 MTN 報道，《ArcheAge Chronicles》開發商 XLGames 正計劃大幅精簡業務，CEO 崔官鎬致員工信甚至提到要考慮停業。報道引述早期銷量約 10 萬套、約 40 億韓元，低於預期；公司希望 12 月更新能改善情況。以上數字同停業可能均屬轉述，仍有待官方確認。",
+              "source": "Massively Overpowered",
+              "sourceUrl": "https://massivelyop.com/2026/11/27/xlgames-faces-extensive-restructuring-and-possible-closure-as-archeage-chronicles-sales-fall-short/",
+              "publishedAt": "2026-11-27T23:30:00+08:00",
+              "category": "other",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": true,
+              "note": "Figures and the possibility of closure come from a Korean MTN report via English coverage and translation, not a direct official announcement. publishedAt assumes Massively Overpowered's 10:30 AM timestamp is US Eastern.",
+              "imageAlt": "ArcheAge Chronicles key art",
+              "image": "https://massivelyop.com/wp-content/uploads/2024/10/archeage-chronicles-key-art.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
