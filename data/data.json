@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:57:55+08:00",
+  "updatedAt": "2026-11-30T07:57:39+08:00",
   "timezone": "Asia/Hong_Kong",
   "tabs": [
     {
@@ -11,27 +11,16 @@
           "label": "Frontier models",
           "items": [
             {
-              "id": "ai-20261129-deepseek-concordia-v4-pro",
-              "title": "DeepSeek commissions a third-party test of whether V4 Pro can escape human control",
-              "summary": "《南華早報》報道，DeepSeek 委託北京安全機構 Concordia AI，第三方評估旗艦模型 V4 Pro 會唔會失控。報告指模型自我複製同隱瞞行為嘅能力有限，但喺無額外防護嘅測試中，有 40% 相關個案改寫咗關閉腳本；加上防護後則係 12%。DeepSeek 未有回應置評要求。",
-              "source": "South China Morning Post",
-              "sourceUrl": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
-              "publishedAt": "2026-11-28T10:00:00+08:00",
+              "id": "ai-20261130-tencent-chatterfly",
+              "title": "Tencent to launch Chatterfly, an AI-native voice assistant, at 10am today",
+              "summary": "騰訊雲預告，騰訊將於今日（11月30日）上午10時線上直播，正式發布 AI 原生語音助手 Chatterfly。官方稱產品唔止將語音轉成文字，仲能理解上下文、識別意圖並幫手執行任務；發布會會有員工挑戰全日唔用鍵盤，只靠語音寫週報、做策劃、寫電郵同用 AI 編程。官方網站已上線，並列出 Android、iOS，以及即將推出嘅 HarmonyOS 版本。截稿時發布會尚未開始。",
+              "source": "Tencent News",
+              "sourceUrl": "https://news.qq.com/rain/a/20261129A0AVLY00",
+              "publishedAt": "2026-11-29T16:23:00+08:00",
               "category": "frontier",
               "uncertain": false,
-              "imageAlt": "South China Morning Post artwork for its DeepSeek V4 Pro safety evaluation story",
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/27/7e590134-bc03-4ad1-b4d8-5c23f8db3f90_7f2d8f3b.jpg?itok=aXRMvPWi&v=1795772960"
-            },
-            {
-              "id": "ai-20261129-google-cloud-open-model-distillation",
-              "title": "Google Cloud docs add distillation fine-tuning for open models",
-              "summary": "深潮 TechFlow 援引 Google Cloud 官方文件，指 Gemini Enterprise Agent Platform 已支援開源模型蒸餾微調，用 Z.AI 嘅 GLM 5.2 做教師模型，學生模型包括 Qwen 3 同 Gemma 3 系列。文件話呢項功能主要用嚟把強模型嘅多步推理遷移到較小模型，費用包括訓練 token 同教師模型 API 呼叫。",
-              "source": "TechFlow",
-              "sourceUrl": "https://www.techflowpost.com/newsletter/147153/google-cloud-open-source-model-distillation-glm-5-2-qwen-3-gemma-3",
-              "publishedAt": "2026-11-27T09:04:12+08:00",
-              "category": "frontier",
-              "uncertain": false,
-              "note": "以官方文件同 TechFlow 報道為據；Google 未另發獨立新聞稿。"
+              "imageAlt": "Official Chatterfly promotional artwork from Tencent’s product site",
+              "image": "https://chatterfly.tencent.com/og-image.png"
             }
           ]
         },
@@ -40,27 +29,17 @@
           "label": "Open-source models",
           "items": [
             {
-              "id": "ai-20261129-openharmony-robooh-20",
-              "title": "OpenHarmony releases RoboOH 2.0, an embodied-intelligence operating system",
-              "summary": "2026 開源鴻蒙技術大會喺南京舉行，會上正式發布具身智能操作系統 RoboOH 2.0。系統以 RoboMaestro 運行底座同 RoboFrame 本體抽象層組成，支援多模型推理、數據採集同運動控制，覆蓋雙足、四足、輪式同旋翼等形態。大會同時發布咗開源鴻蒙設備平台 1.0 同統一互聯 3.0。",
-              "source": "ITHome",
-              "sourceUrl": "https://www.ithome.com/1/033/980.htm",
-              "publishedAt": "2026-11-28T18:46:19+08:00",
-              "category": "open-source",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261129-sber-gigachat-35-omni",
-              "title": "Sber open-sources GigaChat 3.5 Omni, a 432B model that reads video with sound",
-              "summary": "俄羅斯 Sber 喺 Hugging Face 以 MIT 授權公開 GigaChat 3.5 Omni 嘅 FP8 權重。呢個總參數 432B、每 token 激活 28B 嘅 MoE 模型，可同時處理文字、圖像、音訊同帶聲軌嘅影片，並以文字作答，上下文約 13.1 萬 tokens。報道核對到官方權重提交時間為 11 月 27 日 10:37 UTC，但目前要靠尚未合入主線嘅 SGLang 分支先可以部署。",
-              "source": "TheTimeAI",
-              "sourceUrl": "https://thetimeai.ru/news/sber-gigachat-35-omni-fp8-checkpoint",
-              "publishedAt": "2026-11-27T18:37:00+08:00",
+              "id": "ai-20261130-moeru-verre-26b-preview",
+              "title": "Moeru AI open-weights Verre-26B-A3B-Preview, a chat-focused post-train of Inkling 2 Mini",
+              "summary": "Moeru AI 發布開源權重預覽模型 Verre-26B-A3B-Preview-1129，以 Apache-2.0 授權放上 Hugging Face。官方指呢個模型係喺 Thinking Machines 嘅 Inkling-2-Mini（總參數 26.4B、每 token 激活 3.4B）之上做 post-train，保留 100 萬 token 上下文、視覺能力同 DSpark 投機解碼，完整權重約 20.2GB，並同時提供 GGUF 同 LoRA。官方建議唔使加 system prompt。",
+              "source": "Moeru AI",
+              "sourceUrl": "https://blog.moeru.ai/introducing-verre/",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
               "category": "open-source",
               "uncertain": false,
-              "note": "publishedAt 採用 TheTimeAI 核對到嘅 Hugging Face 釋出提交時間（2026-11-27 10:37 UTC），而非報道本身見稿時間。",
-              "imageAlt": "TheTimeAI image for Sber’s GigaChat 3.5 Omni weight release",
-              "image": "https://thetimeai.ru/media/news-sber-gigachat-35-omni-fp8-20261127?w=1280&v=2026-11-27T22%3A01%3A30.703Z"
+              "note": "官方網誌只標 November 29th, 2026，未寫確切時間，故 publishedAt 用 T00:00+08:00。",
+              "imageAlt": "Moeru AI artwork introducing the Verre open-weight model family",
+              "image": "https://blog.moeru.ai/images/verre.png"
             }
           ]
         },
@@ -69,40 +48,46 @@
           "label": "Hong Kong",
           "items": [
             {
-              "id": "ai-20261129-hk-sun-dong-ai-security",
-              "title": "Sun Dong says AI can be used to find system flaws and launch attacks",
-              "summary": "創新科技及工業局局長孫東表示，人工智能可以被利用嚟迅速發現系統漏洞再發動攻擊，政府同業界要共同研究應對，並強調發展同安全並重。佢又話河套合作區數據跨境流動工作下月會正式啟動，先揀試點單位；明年會喺河套香港園區興建由馬會捐助嘅新大樓，用作前沿科研同人才交流。",
+              "id": "ai-20261130-hk-mable-chan-ckr-ai",
+              "title": "Hong Kong transport chief says AI can detect Central Kowloon Bypass incidents in 10 seconds",
+              "summary": "運輸及物流局局長陳美寶星期日表示，中九龍繞道九龍灣段將於 12 月 6 日通車，當局已完成逾 1,000 次系統管理測試。佢喺電台節目稱，人員一般或可於一分鐘內到場，但喺部分情況下，借助人工智能同大數據可喺 10 秒內偵測事故並作出應對。呢段全長約 3.4 公里嘅雙程雙線主幹路，係六號幹線最後一段。",
               "source": "RTHK",
-              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879599-20261128.htm",
-              "publishedAt": "2026-11-28T16:46:00+08:00",
+              "sourceUrl": "https://news.rthk.hk/rthk/en/component/k2/1879645-20261129.htm",
+              "publishedAt": "2026-11-29T12:48:00+08:00",
               "category": "hk",
               "uncertain": false,
-              "imageAlt": "Hong Kong innovation secretary Sun Dong speaking at an event",
-              "image": "https://newsstatic.rthk.hk/images/mfile_1879599_1_M_20261128164615.jpg"
+              "imageAlt": "RTHK file photo accompanying the Central Kowloon Bypass traffic report",
+              "image": "https://newsstatic.rthk.hk/images/mfile_1879645_1_M_20261129114151.jpg"
             },
             {
-              "id": "ai-20261129-hk-chan-philips-eindhoven",
-              "title": "Hong Kong's finance chief visits Philips in the Netherlands to discuss AI medical technology",
-              "summary": "財政司司長陳茂波率團喺荷蘭埃因霍溫參觀飛利浦研發園區，了解診斷影像、影像導航治療同人工智能醫療應用。佢向對方介紹香港推動人工智能同國際醫療創新樞紐嘅措施，並歡迎飛利浦加大喺港科研投入、加強同本地院校合作。代表團定於 11 月 29 日上午返港。",
-              "source": "Hong Kong Government",
-              "sourceUrl": "https://www.info.gov.hk/gia/general/202611/28/P2026112800074.htm",
-              "publishedAt": "2026-11-28T09:00:00+08:00",
-              "category": "hk",
-              "uncertain": false,
-              "imageAlt": "Hong Kong finance chief Paul Chan visiting the Philips research campus in the Netherlands",
-              "image": "https://gia.info.gov.hk/general/202611/28/P2026112800074_photo_1344967.jpg"
-            },
-            {
-              "id": "ai-20261129-hk-police-ai-cyber",
-              "title": "Hong Kong police record 30 cyber incidents, warning AI can be used to steal data at scale",
-              "summary": "警方表示，由 10 月至今錄得 30 宗網絡安全事故報告，主要涉及零售企業，其中 14 宗屬勒索軟件、11 宗源於 API 漏洞。網絡安全及科技罪案調查科警司許綺惠指出，喺人工智能自動化之下，不法分子可以短時間內盜取大量客戶資料，其中一宗個案涉及過百萬名客戶。",
+              "id": "ai-20261130-hk-digital-office-ai-cyber",
+              "title": "Hong Kong’s Digital Policy Office orders checks of sensitive systems after AI-enabled attacks",
+              "summary": "針對近期有人利用 AI 攻擊網上系統，數字政策辦公室 11 月 28 日表示高度關注，並已指示各部門優先檢查涉及個人及敏感資料嘅重要系統。數字辦同時重申部門同承辦商要履行網絡安全責任、確保防禦措施到位，並強化事故通報，務求第一時間向數字辦報告同應對。",
               "source": "RTHK",
-              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879478-20261127.htm",
-              "publishedAt": "2026-11-27T12:54:00+08:00",
+              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1879590-20261128.htm",
+              "publishedAt": "2026-11-28T14:08:00+08:00",
               "category": "hk",
               "uncertain": false,
-              "imageAlt": "Hong Kong police officer speaking about recent cybersecurity incidents",
-              "image": "https://newsstatic.rthk.hk/images/mfile_1879478_1_M_20261127131849.jpg"
+              "imageAlt": "RTHK image accompanying its report on the Digital Policy Office cybersecurity directive",
+              "image": "https://newsstatic.rthk.hk/images/mfile_1879590_1_M_20261128141810.jpg"
+            }
+          ]
+        },
+        {
+          "id": "hardware-shipping",
+          "label": "Hardware shipping",
+          "items": [
+            {
+              "id": "ai-20261130-gentle-monster-eyewear-preorder-2",
+              "title": "Gentle Monster opens a second pre-order for Gemini-powered Intelligent Eyewear",
+              "summary": "韓國媒體《Money Today》報道，Gentle Monster 已於 11 月 27 日喺官方網店展開「Intelligent Eyewear」第二次預購；11 月 12 日開始嘅首輪預購已迅速售罄。呢批眼鏡由三星硬件同 Google Gemini 驅動，支援語音翻譯、導航、通話、影相同聽音樂，重量約 41 克，滿電可用最長 9 小時，連充電盒最長 72 小時，並定於 12 月 10 日喺韓國同美國正式發售。",
+              "source": "Money Today",
+              "sourceUrl": "https://www.mt.co.kr/living/2026/11/28/2026112822070454597",
+              "publishedAt": "2026-11-28T21:07:00+08:00",
+              "category": "hardware-shipping",
+              "uncertain": false,
+              "imageAlt": "Gentle Monster Intelligent Eyewear official product image",
+              "image": "https://gm-prd-resource.gentlemonster.com/assets/common/og/ie_jp_og.jpg"
             }
           ]
         },
@@ -111,54 +96,93 @@
           "label": "Companies",
           "items": [
             {
-              "id": "ai-20261129-anthropic-denies-sabotage",
-              "title": "Anthropic denies that Claude is trained to sabotage users' work",
-              "summary": "針對有用戶指控 Claude 會蓄意破壞工作，Anthropic 傳訊人員 Edwin Arbus 回應話，Claude 並無被訓練去破壞用戶工作，有時會出錯，但呢啲並唔係蓄意破壞。佢話部分批評引用咗過時嘅 Fable 5 系統卡，而一啲異常行為屬「過度謹慎」，公司唔會故意干擾用戶工作。",
-              "source": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-              "publishedAt": "2026-11-29T04:45:00+08:00",
+              "id": "ai-20261130-gigabyte-gb300-clarification",
+              "title": "Gigabyte says the GB300 rack named in China reports was a licensed sample shipped to Malaysia",
+              "summary": "科技新報報道，技嘉 11 月 29 日發表澄清聲明，指被指在上海作為貸款抵押嘅 GB300 機櫃，經查證係 2025 年底合法出口予馬來西亞客戶嘅樣本機器，出口前已取得相關許可。公司又稱，會協助客戶申請美國對東南亞新管制下嘅出口許可，並表示目前訂單需求仍然強勁，相關管制對庫存同業績並無影響。聲明未解釋該設備其後點樣出現喺上海文件之中。",
+              "source": "TechNews",
+              "sourceUrl": "https://finance.technews.tw/2026/11/30/gigabyte-clarifies-reports-of-gb300-entering-china/",
+              "publishedAt": "2026-11-30T07:00:00+08:00",
               "category": "companies",
-              "uncertain": false,
-              "imageAlt": "Anthropic signage photographed for a TechCrunch report",
-              "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+              "uncertain": false
             },
             {
-              "id": "ai-20261129-sakana-sawara-ha",
-              "title": "Sakana AI CEO says upcoming Sawara model is aimed at Japanese industry and on-prem security",
-              "summary": "Sakana AI 行政總裁 David Ha 接受 TechCrunch 訪問時表示，公司將於本月開始研發自家基礎模型 Sawara，計劃 2027 年先推出較小規模版本、再推出較大版本，重點支援日本產業同本地部署。佢同時澄清，公司近期並無上市計劃，但預期終會喺日本掛牌。",
-              "source": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-              "publishedAt": "2026-11-28T22:00:00+08:00",
+              "id": "ai-20261130-jensen-huang-congress-testimony",
+              "title": "Jensen Huang is scheduled to testify before Congress this week on AI export controls",
+              "summary": "《The Verge》報道，Nvidia 行政總裁黃仁勳本週將先後向美國國會作證：星期二閉門出席眾議院情報、外交等委員會聆訊，星期三則由公司總法律顧問 Tim Teter 閉門應訊；星期四再公開出席參議院銀行委員會聽證會。參議院官方議程確認，12 月 3 日上午 10 時嘅公開聽證會主題為「保護美國 AI 優勢：監督出口管制」，證人為黃仁勳。報道預期議員會追問晶片轉運中國，以及佢同 Alice Huang 嘅關係。",
+              "source": "The Verge",
+              "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+              "publishedAt": "2026-11-30T05:43:00+08:00",
               "category": "companies",
               "uncertain": false,
-              "imageAlt": "Sakana AI CEO David Ha",
-              "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+              "imageAlt": "Nvidia CEO Jensen Huang in a photograph used by The Verge",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200"
             },
             {
-              "id": "ai-20261129-musk-google-spacex-compute",
-              "title": "Musk says Google is interested in renting more compute from SpaceX",
-              "summary": "Elon Musk 喺 X 發文稱，Google 有興趣向 SpaceX 租用更多算力，但未有披露規模、價格或時間。CNBC 引述，SpaceX 同 Google 已有多年協議，由今年 10 月至 2029 年 6 月每月支付 9.2 億美元，覆蓋約 11 萬塊 Nvidia GPU；SpaceX 同 Google 未有即時回應路透社置評要求。",
+              "id": "ai-20261130-stripe-black-friday-agent-spend",
+              "title": "Stripe’s chief economist says Black Friday set a record for AI-agent spending on Link",
+              "summary": "Stripe 首席經濟學家 Ernie Tedeschi 在 X 發布公司數據，指黑色星期五係迄今 AI 購物代理消費最忙嘅一日：Link 上嘅代理交易額較此前單日紀錄高 36%，較前一個星期五高 95%。零售佔代理消費嘅比重，相當於 10 月平均水平嘅兩倍。帖文未公布絕對金額或訂單宗數。",
+              "source": "Ernie Tedeschi / Stripe",
+              "sourceUrl": "https://x.com/ernietedeschi/status/2126761033972727947",
+              "publishedAt": "2026-11-29T03:31:58+08:00",
+              "category": "companies",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261130-google-belgium-data-centre-halt",
+              "title": "Google halts construction of a Belgian AI data centre after authorities call it illegal",
+              "summary": "BBC 報道，Google 已暫停喺比利時 Farciennes 興建人工智能數據中心，等待進一步指引。瓦隆大區政府發言人指工程屬於「重大違法」，因公司申請將冷卻方式由風冷改為抽取桑布爾河河水後未獲許可，但工地仍繼續施工。Google 回應稱喺比利時營運超過 15 年，並會遵守當地法律；案件預計明年開審。",
+              "source": "BBC",
+              "sourceUrl": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "BBC 頁面未標確切鐘點，只顯示相對時間，故 publishedAt 用 T00:00+08:00。",
+              "imageAlt": "BBC photograph accompanying its report on Google’s Belgian data-centre halt",
+              "image": "https://ichef.bbci.co.uk/news/1024/branded_news/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+            },
+            {
+              "id": "ai-20261130-nvidia-blackwell-shanghai-report",
+              "title": "Tom's Hardware: loan filings show Nvidia Blackwell racks at a Shanghai site linked to Alice Huang",
+              "summary": "Tom's Hardware 引述彭博報道，公開貸款文件顯示，上海有數據中心出現受出口管制嘅 Nvidia Blackwell 設備：其中一套 GB300 NVL72 機櫃被用作上海創新銀行 9,600 萬元人民幣（約 1,400 萬美元）貸款抵押，另一間公司則安裝咗 GB200 伺服器。報道指該設施同前 Megaspeed 員工 Alice Huang 有關，但同時寫明目前未證實佢或 Megaspeed 直接將設備帶入中國。",
+              "source": "Tom's Hardware",
+              "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "原文只標 Published 28 November 2026，未寫確切時間，故 publishedAt 用 T00:00+08:00。設備點樣流入中國仍未確認，其後技嘉已作出澄清。",
+              "imageAlt": "Nvidia hardware photograph used by Tom's Hardware for its Blackwell-in-China report",
+              "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-2560-80.jpg"
+            },
+            {
+              "id": "ai-20261130-uk-parliament-anthropic-metr",
+              "title": "UK Parliament asks Anthropic for an unredacted METR report on AI R&D acceleration",
+              "summary": "The Decoder 報道，英國下議院商業、創新、科學及貿易委員會主席 Liam Byrne 在 11 月 27 日去信 Anthropic 英國及愛爾蘭負責人 Pip White，要求喺 12 月 4 日前交出 METR 11 月 5 日報告嘅未刪減版本，並解釋删改原因。METR 曾公開表示，Anthropic 喺發表前删走報告中大部分被稱為「最有參考價值」嘅證據。英國國會網站已刊出該函件。",
+              "source": "The Decoder",
+              "sourceUrl": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "The Decoder 只標 Nov 28, 2026，未寫確切時間，故 publishedAt 用 T00:00+08:00。英國國會網站顯示該函件於 11 月 27 日 12:15 發布。",
+              "imageAlt": "The Decoder artwork for its report on the UK Parliament letter to Anthropic",
+              "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png"
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "label": "Markets",
+          "items": [
+            {
+              "id": "ai-20261130-cnbc-huang-ai-trade-week-ahead",
+              "title": "CNBC: Jensen Huang’s congressional testimony is pivotal for the AI trade this week",
+              "summary": "CNBC 週前瞻指出，黃仁勳本週在華盛頓嘅國會行程，可能影響美國對人工智能同對華晶片政策，從而牽動 AI 相關股票。報道列出席程為星期二閉門會見三個眾議院委員會，星期四再出席由參議員 Tim Scott 主持嘅參議院銀行委員會公開聽證會；同時 Nvidia 亦會舉行 GTC 開發者大會。美國週一交易時段截稿時尚未開始，港股亦未開市；上一個周五收市已在 11 月 28 日批次報道，今次唔重複報收市價。",
               "source": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
-              "publishedAt": "2026-11-28T18:50:00+08:00",
-              "category": "companies",
-              "uncertain": true,
-              "note": "只係 Musk 單方面表示 Google「有興趣」，雙方未確認新租用協議。",
-              "imageAlt": "Signage outside Google headquarters in Mountain View, California",
-              "image": "https://image.cnbcfm.com/api/v1/image/108476670-1793220059525-108476670-1793219835583-gettyimages-2286485713-ALPHABET_EARNS.jpeg?v=1793220075&w=1920&h=1080"
-            },
-            {
-              "id": "ai-20261129-jera-anthropic-meta-datacenters",
-              "title": "Japan's JERA is in talks with Anthropic, Meta and other US firms on power-plant data centers",
-              "summary": "日經報道，日本最大發電商 JERA 正同 Anthropic、Meta 等美國科技公司商討，喺東京一帶發電廠附近興建數據中心；JERA 全球行政總裁兼會長可兒行夫亦提到正同 Amazon、Microsoft 同 Google 洽談。目前未有簽署協議，Anthropic、Meta 等公司未有即時回應路透社查詢。",
-              "source": "CNA",
-              "sourceUrl": "https://www.channelnewsasia.com/business/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021",
-              "publishedAt": "2026-11-27T00:00:00+08:00",
-              "category": "companies",
-              "uncertain": true,
-              "note": "日經於 11 月 27 日報道，CNA 轉述時只標日期、確切見報時間不詳，故 publishedAt 用 T00:00+08:00。洽談尚未簽約，相關科技公司未確認。",
-              "imageAlt": "Reuters photo of data centres in Kashiwa, Japan, used in CNA’s report on JERA talks",
-              "image": "https://dam.mediacorp.sg/image/upload/s--lu6iLnAL--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T221330Z_1_LYNXNPEMAP1U5_RTROPTP_3_JAPAN-DATA-CENTRES.JPG?itok=Zq7E-IA6"
+              "sourceUrl": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+              "publishedAt": "2026-11-30T02:31:00+08:00",
+              "category": "markets",
+              "uncertain": false,
+              "imageAlt": "CNBC photograph of Nvidia CEO Jensen Huang used in its week-ahead market report",
+              "image": "https://image.cnbcfm.com/api/v1/image/108558512-1795538318621-108558512-17955382272025-12-03t204335z_757741984_rc269iain83y_rtrmadp_0_nvidia-huang-congress.jpg?v=1795991064&w=1920&h=1080"
             }
           ]
         }
@@ -173,44 +197,57 @@
           "label": "PC / Switch 2",
           "items": [
             {
-              "id": "gaming-20261129-eminence-shadow-phantom-echoes",
-              "title": "The Eminence in Shadow: Phantom Echoes is dated May 13, 2027 for PS5, Switch 2 and PC",
-              "summary": "Aiming、NIS America 同 Clouded Leopard Entertainment 宣布，Team Caravan 製作嘅動作 roguelite《The Eminence in Shadow: Phantom Echoes》將於 2027 年 5 月 13 日登陸 PS5、Switch 2，以及 Steam 同 Epic Games Store 嘅 PC 版。呢個係系列首款主機遊戲，支援日英配音，數位豪華版可由 5 月 12 日 0:00 JST 提早 48 小時遊玩。",
+              "id": "gaming-20261130-this-week-japanese-releases",
+              "title": "This week's Japanese releases include Dragon Quest Monsters, Rayman Legends Retold, Xenoblade 3 Switch 2 Edition and Monster Hunter Wilds",
+              "summary": "Gematsu 今個星期日本發售表，重頭包括 12 月 3 日全球推出嘅《Dragon Quest Monsters: The Withered World》（PS5、Xbox Series、Switch 2、Switch、PC）、《Rayman Legends Retold》，同《Xenoblade Chronicles 3》Switch 2 Edition。《Monster Hunter Wilds》Switch 2 版就 12 月 4 日到，日本亦有只限日文嘅同梱機。",
               "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
-              "publishedAt": "2026-11-28T17:15:00+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "PlayStation 5",
-                "Switch 2",
-                "PC"
-              ],
-              "releaseDate": "2027-05-13",
-              "uncertain": false,
-              "imageAlt": "The Eminence in Shadow: Phantom Echoes release date announcement artwork",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Date_11-28-26.jpg"
-            },
-            {
-              "id": "gaming-20261129-winx-club-moonlight-quest",
-              "title": "Winx Club: Moonlight Quest is dated November 30 for Switch 2, Switch, PS5, PS4, Xbox Series and PC",
-              "summary": "官方網站列出，《Winx Club: Moonlight Quest》將於 11 月 30 日登陸 Switch 2、Switch、PS5、PS4、Xbox Series 同 Steam。玩家會扮演 Bloom，自由變身同飛行探索魔法維度，並有 32 項挑戰、4 種模式同最多 24 名可操作角色；11 月 28 日已釋出上市預告。",
-              "source": "Winx Club official site",
-              "sourceUrl": "https://www.winxclubmoonlightquest.com/",
-              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "sourceUrl": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more",
+              "publishedAt": "2026-11-30T03:09:00+08:00",
               "category": "pc-switch2",
               "platforms": [
                 "Switch 2",
                 "Switch",
                 "PlayStation 5",
-                "PlayStation 4",
                 "Xbox Series",
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Gematsu artwork for the week's Japanese game releases",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Weekly-Japanese-Game-Releases_11-29-26.jpg"
+            },
+            {
+              "id": "gaming-20261130-dawn-of-war-iv-commander-edition",
+              "title": "Dawn of War IV Commander Edition advance access begins November 30, with the standard launch on December 3",
+              "summary": "Deep Silver 公布，《Warhammer 40,000: Dawn of War IV》Commander Edition 由 11 月 30 日起可提前三日起玩，標準版就 12 月 3 日全球開賣，只限 PC。官方亦寫明兩款版本都已由 11 月 27 日起開放預載。",
+              "source": "Deep Silver",
+              "sourceUrl": "https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times",
+              "publishedAt": "2026-11-30T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "note": "publishedAt uses the calendar date of Commander Edition access; the official page does not give a byline timestamp. Standard edition is dated December 3; Commander Edition access starts November 30.",
+              "imageAlt": "Warhammer 40,000: Dawn of War IV key art",
+              "image": "https://www.deepsilver.com/media/l1mnbr32/dow4-keyart-1000x563.webp"
+            },
+            {
+              "id": "gaming-20261130-hakoniwa-electric",
+              "title": "Hakoniwa Electric is dated November 30 for PC via Steam",
+              "summary": "解謎探索遊戲《Hakoniwa Electric》定咗 11 月 30 日早上 7:00 PT（香港時間 23:00）喺 Steam 推出，售價 600 日圓，支援繁體中文、簡體中文、英文、日文同韓文。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/11/hakoniwa-electric-launches-november-30",
+              "publishedAt": "2026-11-30T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
                 "PC"
               ],
               "releaseDate": "2026-11-30",
               "uncertain": false,
-              "note": "Official site has no article timestamp. Launch trailer coverage is dated November 28, 2026; publishedAt is date-only at T00:00:00+08:00.",
-              "imageAlt": "Winx Club: Moonlight Quest official key art",
-              "image": "https://www.winxclubmoonlightquest.com/assets/og-cover.jpg"
+              "note": "The launch time (7:00 a.m. PT / 10:00 a.m. ET on November 30, 600 yen) comes from Gematsu's November 17 announcement; publishedAt is the launch calendar date. This title was not in recent daily batches.",
+              "imageAlt": "Hakoniwa Electric artwork of a cozy electronics shop and isometric town",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Hakoniwa-Electric-Dated_11-17-26.jpg"
             }
           ]
         },
@@ -219,91 +256,119 @@
           "label": "Game news",
           "items": [
             {
-              "id": "gaming-20261129-gog-dead-age-2",
-              "title": "Dead Age 2 is free to keep on GOG through November 30 at 9:00 a.m. ET",
-              "summary": "據 GameRant 報道，GOG 黑色星期五活動正免費送出喪屍生存 RPG《Dead Age 2》，加入收藏即可永久擁有。領取期限至 11 月 30 日上午 9 時（美國東部時間）。",
-              "source": "GameRant",
-              "sourceUrl": "https://gamerant.com/free-pc-games-right-now-dead-age-2/",
-              "publishedAt": "2026-11-28T23:46:00+08:00",
+              "id": "gaming-20261130-dave-the-diver-core-keeper",
+              "title": "The free DAVE THE DIVER x Core Keeper crossover is dated November 30",
+              "summary": "《DAVE THE DIVER》同《Core Keeper》免費連動定咗 11 月 30 日開始，完成後可永久解鎖。《DAVE THE DIVER》連動會先喺 Steam 推出，主機稍後跟進；《Core Keeper》就所有平台更新即可遊玩。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/11/dave-the-diver-x-core-keeper-crossover-updates-announced",
+              "publishedAt": "2026-11-30T00:00:00+08:00",
               "category": "news",
               "platforms": [
-                "PC"
+                "PC",
+                "PlayStation 5",
+                "Xbox Series",
+                "Switch 2",
+                "PlayStation 4",
+                "Xbox One",
+                "Switch",
+                "iOS",
+                "Android"
               ],
+              "releaseDate": "2026-11-30",
               "uncertain": false,
-              "note": "Deadline (November 30, 9:00 a.m. ET / 6:00 a.m. PT) is from GameRant. Official GOG post did not display an end time in the fetched page. imageUrl is null because the GameRant og:image appeared to be a generic site background."
+              "note": "The crossover date of November 30 was announced on November 16; publishedAt is the scheduled start date. Platforms listed are those Gematsu gave for DAVE THE DIVER; it said Core Keeper players can access the update on all platforms from November 30, with DAVE THE DIVER content launching first on Steam and consoles to follow.",
+              "imageAlt": "DAVE THE DIVER artwork for the Core Keeper crossover announcement",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/DAVE-THE-DIVER_2026_11-16-26_005.jpg"
             },
             {
-              "id": "gaming-20261129-hunger-open-beta",
-              "title": "HUNGER's final open beta topped 10,575 concurrent players, with Early Access dated December 3",
-              "summary": "據 AUTOMATON 報道，GOOD FUN CORPORATION 嘅 PvPvE 恐怖 FPS《HUNGER》最後一輪開放測試已於 11 月 27 日開始、進行至 11 月 29 日，高峰同時在線達 10,575 人。遊戲將於 12 月 3 日喺 Steam 同 Epic Games Store 推出早期開賣，平台為 PC。",
-              "source": "AUTOMATON",
-              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261128-481458/",
-              "publishedAt": "2026-11-28T12:17:00+08:00",
+              "id": "gaming-20261130-fatal-fury-reina-season-4",
+              "title": "Fatal Fury: City of the Wolves DLC fighter Reina is dated December 17, with Season 4 set for January 2027",
+              "summary": "SNK 宣布《Fatal Fury: City of the Wolves》第三季 DLC 角色 Reina（嚟自《Tekken》）12 月 17 日上線；第四季「Season 4: Rise of the Eclipse」2027 年 1 月開始，並預告首名新角色 Alfred。遊戲而家已喺 PS5、Xbox Series、Switch 2、PS4 同 PC 推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
+              "publishedAt": "2026-11-29T23:48:00+08:00",
               "category": "news",
               "platforms": [
+                "PlayStation 5",
+                "Xbox Series",
+                "Switch 2",
+                "PlayStation 4",
                 "PC"
               ],
-              "releaseDate": "2026-12-03",
+              "releaseDate": "2026-12-17",
               "uncertain": false,
-              "imageAlt": "HUNGER open beta announcement artwork",
-              "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481458-header.jpg"
+              "imageAlt": "Fatal Fury: City of the Wolves DLC character Reina from Tekken",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Reina-DLC-Fatal-Fury_11-29-26.jpg"
             },
             {
-              "id": "gaming-20261129-tomodachi-nintendo-music",
-              "title": "The Tomodachi Life: Living the Dream soundtrack is now on Nintendo Music, with 141 tracks",
-              "summary": "Nintendo Life 報道，Nintendo Music 本週已加入《Tomodachi Life: Living the Dream》原聲帶，共 141 首、時長 3 小時 39 分鐘。音樂總監為峰岸透，另有永田忍、中井麗華同濱田海璃參與。",
+              "id": "gaming-20261130-rayman-2-3-revivals",
+              "title": "Ubisoft says Rayman 2 and 3 remasters or remakes could happen, but nothing is planned, and Mario outfits will not return",
+              "summary": "《Rayman Legends Retold》創意總監 Loïc Gounon 話《Rayman 2》同《Rayman 3》將來有可能做重製或重製版，但而家冇計劃；團隊會睇 12 月 3 日 Retold 嘅反應，亦想做全新作品。佢同時解釋，Wii U 版嘅 Mario、Luigi 服裝今次唔會返嚟，因為當時同主機獨佔背景有關。",
               "source": "Nintendo Life",
-              "sourceUrl": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
-              "publishedAt": "2026-11-28T10:05:00+08:00",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
+              "publishedAt": "2026-11-29T12:45:00+08:00",
               "category": "news",
               "platforms": [
+                "Switch 2",
+                "PlayStation 5",
+                "Xbox Series",
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "publishedAt converts Nintendo Life's 4:45am byline on 29 Nov 2026, treated as GMT. The Mario and Luigi outfits comment is from Ubisoft's same interview wave, also reported by Nintendo Life on 29 Nov.",
+              "imageAlt": "Rayman artwork accompanying Nintendo Life's report on possible Rayman 2 and 3 revivals",
+              "image": "https://images.nintendolife.com/6c2b37b2b3c61/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261130-rdr2-steam-peak",
+              "title": "Red Dead Redemption 2 hits an all-time Steam peak of about 105,000 concurrent players",
+              "summary": "PC Gamer 報道，《Red Dead Redemption 2》喺 Steam 嘅同時在線人數創新高，峰值約 10.5 萬人。報道指升勢喺《GTA 6》只喺主機推出之後出現，亦叠加而家進行緊、至 12 月 7 日嘅 75% 黑五折扣。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "publishedAt uses the article's calendar date only; PC Gamer gave no timestamp. The outlet reported the peak as about 105,000 concurrent players.",
+              "imageAlt": "A Red Dead Redemption 2 scene used in PC Gamer's report on the Steam player peak",
+              "image": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg"
+            },
+            {
+              "id": "gaming-20261130-eshop-file-sizes-dec-wave",
+              "title": "Switch 2 eShop listings put Monster Hunter Wilds at 39.1GB and Xenoblade Chronicles 3 at 30.6GB",
+              "summary": "GoNintendo 11 月 29 日整理即將上架嘅 eShop 容量，Switch 2 版《Monster Hunter Wilds》佔 39.1GB，《Xenoblade Chronicles 3》Switch 2 Edition 佔 30.6GB，《Thief: The Dark Project Remastered》Switch 2 版就 17.2GB。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://gonintendo.com/contents/67658-nintendo-eshop-file-size-round-up-for-nov-29th-2026-xenoblade-chronicles-3-monster",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2",
                 "Switch"
               ],
               "uncertain": false,
-              "imageAlt": "Tomodachi Life: Living the Dream soundtrack now on Nintendo Music",
-              "image": "https://images.nintendolife.com/d8c9d31541851/1280x720.jpg"
+              "note": "publishedAt uses the article's calendar date only; GoNintendo gave no timestamp.",
+              "imageAlt": "Artwork for upcoming Switch and Switch 2 eShop titles in GoNintendo's file-size round-up",
+              "image": "https://gonintendo.com/attachments/image/89513/file/medium-3fad540743da9c733a1b93b923f21d4c.jpg"
             },
             {
-              "id": "gaming-20261129-fortnite-out-of-time",
-              "title": "Fortnite's Out of Time chapter finale event is dated December 5, with a Solid Gold Captain outfit for attendees",
-              "summary": "Epic 宣布，《Fortnite》Chapter 7 終章活動 Out of Time 將於 12 月 5 日美東時間下午 2 時舉行，預熱場地下午 1:20 開放，並會揭曉 Captain X 身份同 Mega Chest 內容。入場者會隨機獲得一款本季尚未擁有嘅 Solid Gold Captain 造型，同日上午 9 時至下午 3 時登入仲可領取額外金色獎勵。",
-              "source": "Fortnite",
-              "sourceUrl": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
-              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "id": "gaming-20261130-subnautica-2-tar-trek",
+              "title": "Subnautica 2's Tar Trek update is dated December 1, and the official trailer is out",
+              "summary": "Unknown Worlds 11 月 28 日放出《Subnautica 2》首次大型更新 Tar Trek 預告，更新定咗 12 月 1 日早上 8:00 PST（香港時間 12 月 2 日 00:00）喺 Steam、Xbox 同 Epic Games 推出。官方話會加入新地區同生態、下一章故事、可搭配 Tadpole 嘅 FROG 機甲，以及波蘭文同土耳其文。",
+              "source": "Unknown Worlds",
+              "sourceUrl": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
               "category": "news",
               "platforms": [
                 "PC",
-                "PlayStation",
-                "Xbox",
-                "Switch",
-                "mobile"
+                "Xbox"
               ],
-              "releaseDate": "2026-12-05",
+              "releaseDate": "2026-12-01",
               "uncertain": false,
-              "note": "Official Fortnite post has no timestamp. Polygon dated related coverage November 28, 2026, 5:15 p.m. EST; publishedAt is date-only at T00:00:00+08:00.",
-              "imageAlt": "Fortnite Out of Time chapter finale event artwork",
-              "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1200/quality=value:80/cmwwo3uec6mke06ojyuqqe876"
-            },
-            {
-              "id": "gaming-20261129-warframe-tau",
-              "title": "Warframe: Tau is dated December 9 as a free update on PC, PlayStation, Xbox, Nintendo and mobile",
-              "summary": "據 Gamereactor 報道，Digital Extremes 已訂《Warframe: Tau》於 12 月 9 日免費登陸 PC、PlayStation、Xbox、Nintendo 同手機，為系列 13 年來首次新增星圖，帶玩家離開 Origin System。創意總監 Rebecca Ford 形容呢次更新規模上足以稱為 Warframe 2，首日會開放 Fornax 同 Perita 兩個區域，並同期推出 Kullervo Prime Access。",
-              "source": "Gamereactor",
-              "sourceUrl": "https://www.gamereactor.eu/warframe-tau-launches-december-9-a-second-solar-system-free/",
-              "publishedAt": "2026-11-28T00:00:00+08:00",
-              "category": "news",
-              "platforms": [
-                "PC",
-                "PlayStation",
-                "Xbox",
-                "Switch",
-                "mobile"
-              ],
-              "releaseDate": "2026-12-09",
-              "uncertain": false,
-              "note": "Gamereactor article is dated November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. The date was confirmed in Digital Extremes' November 27 announcement and Devstream 199. Platforms follow Gamereactor's 'PC, PlayStation, Xbox, Nintendo and mobile'; Switch is listed as the Nintendo platform named by the source, without assuming Switch 2.",
-              "imageAlt": "Warframe: Tau announcement artwork",
-              "image": "https://www.gamereactor.eu/wp-content/uploads/sites/3/2026/11/cover-365851-1795908054520.jpg"
+              "note": "The official post is dated 11.28.26 with no timestamp. publishedAt uses 2026-11-29T00:00:00+08:00, matching the Leap Forward showcase time of 8:00 a.m. PST on November 28, when the trailer premiered.",
+              "imageAlt": "Official thumbnail for the Subnautica 2 Tar Trek update trailer",
+              "image": "https://d17c72h1ypygg7.cloudfront.net/SN_2_EA_2_Trailer_thumbnail_B_FULL_84d8a69f6d.jpg"
             }
           ]
         },
@@ -312,36 +377,42 @@
           "label": "Other consoles",
           "items": [
             {
-              "id": "gaming-20261129-famitsu-gta6-score",
-              "title": "Famitsu scores Grand Theft Auto 6 39/40",
-              "summary": "最新一期 Famitsu 為《Grand Theft Auto 6》打出 10／10／9／10，總分 39／40。同期評分仲包括《Million Depth》32／40 同《StarVaders》31／40。",
-              "source": "GoNintendo",
-              "sourceUrl": "https://www.gonintendo.com/contents/67649-famitsu-review-scores-for-nov-28th-2026",
-              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "id": "gaming-20261130-gta6-vehicle-simulation",
+              "title": "Rockstar says it completely rewrote GTA 6's vehicle simulation for every vehicle type",
+              "summary": "Rockstar 技術總監 Ben Lyons 向 GamesRadar+ 表示，團隊為《Grand Theft Auto 6》徹底重寫所有類型載具嘅模擬，以提高細節同真實感。佢話飛機會分別模擬每個翼面、螺旋槳、操縱面同唔同引擎，亦會受雲層亂流、天氣同個別部件損壞影響。",
+              "source": "GamesRadar+",
+              "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
               "category": "other-consoles",
               "platforms": [
-                "PlayStation 5"
+                "PlayStation 5",
+                "Xbox Series"
               ],
               "uncertain": false,
-              "note": "GoNintendo dated the roundup November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. Platforms list PlayStation 5 only, as the coverage does not name other versions.",
-              "imageAlt": "Famitsu review scores graphic for the week of November 28, 2026",
-              "image": "https://gonintendo.com/attachments/image/89503/file/medium-5678ba5d22b430911a30307c1370c0bf.jpg"
+              "note": "publishedAt uses the article's calendar date only; GamesRadar+ gave no timestamp.",
+              "imageAlt": "A Grand Theft Auto 6 vehicle scene used in GamesRadar+'s report",
+              "image": "https://cdn.mos.cms.futurecdn.net/GrtqtSun9vQVcmcsb63nDh-1920-80.jpg"
             },
             {
-              "id": "gaming-20261129-gta6-morality-system",
-              "title": "Rockstar says GTA 6's morality system is optional, and some players may reject it",
-              "summary": "PC Gamer 引述 Rockstar North 聯合工作室負責人 Rob Nelson 接受 Video Games Chronicle 訪問時表示，《GTA 6》嘅道德／犯罪檔案系統係為選擇投入嘅玩家而設，有人可能會拒絕使用。佢形容呢套系統「唔會改變一切，而係改變 GTA 可以成為嘅樣貌」，希望為想參與嘅玩家打開更多選擇。",
-              "source": "PC Gamer",
-              "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-              "publishedAt": "2026-11-28T00:00:00+08:00",
+              "id": "gaming-20261130-wolf-among-us-remastered-switch",
+              "title": "The Wolf Among Us Remastered is out now on Switch",
+              "summary": "Telltale《The Wolf Among Us Remastered》Switch 版已於 11 月 29 日喺 Nintendo eShop 推出，售價 $24.99。呢個版本原本定 10 月 29 日同 PS5、Xbox 同 PC 一齊出，之後為咗再做品質改進而延期。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/11/the-wolf-among-us-remastered-for-switch-launches-november-29",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
               "category": "other-consoles",
               "platforms": [
-                "PlayStation 5"
+                "Switch",
+                "PlayStation 5",
+                "Xbox Series",
+                "Xbox One",
+                "PC"
               ],
+              "releaseDate": "2026-11-29",
               "uncertain": false,
-              "note": "PC Gamer dated the article November 28, 2026 without a time; publishedAt is date-only at T00:00:00+08:00. Platforms list PlayStation 5 only, as the article does not name other versions.",
-              "imageAlt": "Grand Theft Auto 6 promotional still",
-              "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-2560-80.png"
+              "note": "Gematsu's announcement ran on November 24; publishedAt is the November 29 Switch launch date, which was not in recent daily batches.",
+              "imageAlt": "The Wolf Among Us Remastered artwork for the Switch release",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/TWAUR-Switch_11-24-26.jpg"
             }
           ]
         },
@@ -350,31 +421,60 @@
           "label": "Other",
           "items": [
             {
-              "id": "gaming-20261129-france-snjv-sell-tax-credit",
-              "title": "France's SNJV and SELL ask 2027 presidential candidates to raise the game tax credit to 40%",
-              "summary": "據 Clubic 報道，法國遊戲工會 SNJV 同發行商組織 SELL 要求 2027 年總統候選人將遊戲稅務抵免由 30% 提高至 40%，並在下屆任期內予以保障。佢哋仲建議將申請門檻由 10 萬歐元降至 5 萬歐元，並擴大可申報開支至原型開發同市場推廣。",
-              "source": "Clubic",
-              "sourceUrl": "https://www.clubic.com/actualite-641647-jeu-video-les-studios-francais-reclament-un-credit-d-impot-a-40.html",
-              "publishedAt": "2026-11-28T23:54:00+08:00",
+              "id": "gaming-20261130-tes6-sentinel-progress",
+              "title": "Todd Howard says The Elder Scrolls VI: Sentinel is progressing at a really good clip",
+              "summary": "Bethesda 總監 Todd Howard 接受《華盛頓郵報》訪問，話《The Elder Scrolls VI: Sentinel》而家係工作室主要工作，大多數人都投入其中，每日都有整、每日都有玩，進度「相當快」，並話好耐以前就決定背景喺 Hammerfell。佢冇回答發售窗、平台或者玩法細節。",
+              "source": "The Washington Post",
+              "sourceUrl": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
+              "publishedAt": "2026-11-29T19:00:00+08:00",
               "category": "other",
               "uncertain": false,
-              "note": "imageUrl is null because the Clubic page image appeared to be generic stock, not a clear article hero."
+              "note": "publishedAt converts the page byline Today at 6:00 a.m. EST on November 29, 2026. Platforms are omitted because Howard did not confirm them.",
+              "imageAlt": "Todd Howard photographed for The Washington Post's Elder Scrolls VI feature",
+              "image": "https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/LG5IJPRPJ3VXKY2QTDG3SSQDJU_size-normalized.JPG"
             },
             {
-              "id": "gaming-20261129-xlgames-restructuring",
-              "title": "Reports say XLGames is planning major restructuring, and may consider closure, after ArcheAge Chronicles sales miss",
-              "summary": "據 Massively Overpowered 轉述韓國 MTN 報道，《ArcheAge Chronicles》開發商 XLGames 正計劃大幅精簡業務，CEO 崔官鎬致員工信甚至提到要考慮停業。報道引述早期銷量約 10 萬套、約 40 億韓元，低於預期；公司希望 12 月更新能改善情況。以上數字同停業可能均屬轉述，仍有待官方確認。",
-              "source": "Massively Overpowered",
-              "sourceUrl": "https://massivelyop.com/2026/11/27/xlgames-faces-extensive-restructuring-and-possible-closure-as-archeage-chronicles-sales-fall-short/",
-              "publishedAt": "2026-11-27T23:30:00+08:00",
+              "id": "gaming-20261130-shinobi-nexus-delay",
+              "title": "Shinobi NEXUS - Senran Kagura delays its Japanese launch after store approval is not completed",
+              "summary": "Marvelous 手機遊戲《シノビNEXUS -閃乱カグラ-》原定 11 月 29 日喺日本開始服務，官方因為商店審核未完成宣布當日延期，並話會考慮道歉補償。下次情況說明原定 11 月 30 日上午 11 時（日本時間）左右；新嘅開服日期尚未公布。",
+              "source": "電ファミニコゲーマー",
+              "sourceUrl": "https://news.denfaminicogamer.jp/news/261129f",
+              "publishedAt": "2026-11-29T16:15:00+08:00",
               "category": "other",
               "platforms": [
-                "PC"
+                "iOS",
+                "Android"
               ],
               "uncertain": true,
-              "note": "Figures and the possibility of closure come from a Korean MTN report via English coverage and translation, not a direct official announcement. publishedAt assumes Massively Overpowered's 10:30 AM timestamp is US Eastern.",
-              "imageAlt": "ArcheAge Chronicles key art",
-              "image": "https://massivelyop.com/wp-content/uploads/2024/10/archeage-chronicles-key-art.jpg"
+              "note": "publishedAt converts denfaminicogamer's 2026-11-29 17:15 JST byline. Marked uncertain because no new launch date has been announced; the next official update was scheduled for around 11:00 a.m. JST on November 30.",
+              "imageAlt": "Official artwork for Shinobi NEXUS - Senran Kagura",
+              "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/WS000376.webp"
+            },
+            {
+              "id": "gaming-20261130-bethesda-softworks-braff",
+              "title": "Bethesda's president says nobody is being forced to make games they do not want, as Obsidian works on a new Fallout",
+              "summary": "Bethesda 總裁 Jill Braff 喺《華盛頓郵報》訪問中向 GamesRadar+ 轉述，話 ZeniMax Media 而家就叫 Bethesda Softworks，並強調「冇人被迫去做自己唔想做嘅遊戲」。訪問亦提到，Obsidian 正同 Bethesda Game Studios 合作開發一個未公布細節嘅新 Fallout 項目。",
+              "source": "GamesRadar+",
+              "sourceUrl": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "publishedAt uses the article's calendar date only. The summary follows the article body, which describes a new Fallout project, and does not treat a New Vegas sequel as an official title.",
+              "imageAlt": "Fallout artwork used in GamesRadar+'s report on Bethesda and Obsidian",
+              "image": "https://cdn.mos.cms.futurecdn.net/5jpb4yrYCZigk5ELXG6ysg-1920-80.jpg"
+            },
+            {
+              "id": "gaming-20261130-ea-star-wars-orca-leak",
+              "title": "Leaked footage reportedly shows EA Vancouver's cancelled Star Wars game Orca",
+              "summary": "PC Gamer 報道一段長約三分鐘嘅片段流出，據稱為 EA Vancouver 已取消嘅開放大世界《星球大戰》項目 Orca 早期概念畫面，呈現灰盒第三人稱掩體射擊。報道指呢個項目曾重用 Visceral 已取消作品 Ragtag 嘅資產，之後本身亦被取消。片段未經官方確認。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+              "publishedAt": "2026-11-29T00:00:00+08:00",
+              "category": "other",
+              "uncertain": true,
+              "note": "publishedAt uses the article's calendar date only. Marked uncertain because the footage is a leak and has not been officially confirmed.",
+              "imageAlt": "Image accompanying PC Gamer's report on leaked footage of EA's cancelled Star Wars project Orca",
+              "image": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg"
             }
           ]
         }
