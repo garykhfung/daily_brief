@@ -1,0 +1,806 @@
+{
+  "updatedAt": "2026-12-04T07:51:41+08:00",
+  "timezone": "Asia/Hong_Kong",
+  "tabs": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "sections": [
+        {
+          "id": "frontier",
+          "label": "Frontier models",
+          "items": [
+            {
+              "id": "ai-20261204-gemini-api-mid-conversation",
+              "title": "Google adds mid-conversation system instructions to the Gemini API",
+              "summary": "Google 喺 Gemini API 以預覽形式推出對話中途更新系統指令同工具嘅功能，開發者可以改規則或工具，又唔會令 prompt cache 失效。呢項能力經 Interactions API 向所有 Gemini 4 模型開放。",
+              "source": "Google Blog",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Google blog header for mid-conversation system instructions in the Gemini API",
+              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png"
+            },
+            {
+              "id": "ai-20261204-google-pillowfort",
+              "title": "Google Labs launches Pillowfort, an AI canvas for making 2D and 3D games",
+              "summary": "Google Labs 推出實驗性遊戲創作工具 Pillowfort，用 Gemini 4 幫手製作、修改同 remix 2D 同 3D 遊戲，唔使寫 code。即日起先喺美國、印度、日本、墨西哥、尼日利亞、巴基斯坦同菲律賓向 18 歲或以上用戶開放，其他地區要輪候。",
+              "source": "Google Blog",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Still image from Google Labs’ Pillowfort game-creation canvas",
+              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png"
+            },
+            {
+              "id": "ai-20261204-openai-alignment-measurement",
+              "title": "OpenAI explains how it measures model alignment",
+              "summary": "OpenAI 發表文章，說明公司點樣衡量模型 alignment，包括靜態評估、生產環境監察，以及用 AI agent 對抗式找出偏差。公司話三種方法一齊用，先至比較能證明模型有幾可靠。",
+              "source": "OpenAI",
+              "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "OpenAI social card for its post on how it measures alignment",
+              "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+            },
+            {
+              "id": "ai-20261204-anthropic-terraform-provider",
+              "title": "Anthropic launches a Terraform provider for the Claude platform in beta",
+              "summary": "Anthropic 推出官方 Terraform provider 公開測試版，用嚟以程式碼管理 Claude 平台資源，包括 workspace、service account，以至 Claude Managed Agents。公司喺 12 月 3 日嘅平台更新說明確認呢項發布。",
+              "source": "Claude Platform Docs",
+              "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。"
+            }
+          ]
+        },
+        {
+          "id": "open-source",
+          "label": "Open-source models",
+          "items": [
+            {
+              "id": "ai-20261204-paddleocr-vl-18",
+              "title": "Baidu open-releases PaddleOCR-VL-1.8 as the default parser in PaddleOCR 3.8.0",
+              "summary": "百度飛槳開源發布 PaddleOCR-VL-1.8，並將其列為 PaddleOCR 3.8.0 嘅預設文件解析產線。官方稱模型喺 OmniDocBench v1.6 取得 97.44 分，生僻字識別由 47.92% 提升至 98.91%，並加強少數民族文字支援。",
+              "source": "PaddleOCR GitHub",
+              "sourceUrl": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0",
+              "publishedAt": "2026-12-03T14:06:06+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "imageAlt": "Hugging Face social thumbnail for the PaddleOCR-VL-1.8 model card",
+              "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/PaddlePaddle/PaddleOCR-VL-1.8.png"
+            },
+            {
+              "id": "ai-20261204-ai2-molmo-3",
+              "title": "Ai2 open-releases Molmo 3, adding 3D understanding to its vision-language models",
+              "summary": "Allen Institute for AI 開源發布 Molmo 3 嘅 4B 同 8B 視覺語言模型，支援 3D 理解、空間定位同分割，並一齊公開訓練數據同程式碼。Ai2 稱模型喺部分深度同法線預測測試上，表現好過 Gemini 4 Argon 同 GPT-6 Astra。",
+              "source": "Hugging Face Blog",
+              "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Hugging Face blog graphic introducing Ai2’s Molmo 3 models",
+              "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+            },
+            {
+              "id": "ai-20261204-tether-visionpsy2",
+              "title": "Tether AI Research open-releases VisionPsy2 on-device vision-language models",
+              "summary": "Tether AI Research 開源發布面向裝置端嘅視覺語言模型 VisionPsy2，包括約 8.5 億參數嘅 850M 同約 4.9 億參數嘅 490M，並提供 GGUF 量化權重。公司稱模型專為手機等邊緣裝置而設。",
+              "source": "Hugging Face Blog",
+              "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Hugging Face blog graphic for Tether’s VisionPsy2 on-device models",
+              "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
+            }
+          ]
+        },
+        {
+          "id": "hk",
+          "label": "Hong Kong",
+          "items": [
+            {
+              "id": "ai-20261204-interpol-hk-ai-cybercrime",
+              "title": "Interpol’s Hong Kong assembly adopts a resolution on AI-driven cybercrime",
+              "summary": "國際刑警組織第94屆全體大會喺香港閉幕，代表通過多項決議，其中包括應對人工智能驅動嘅網絡犯罪同恐怖主義。呢次係大會首次喺香港舉行。",
+              "source": "Hong Kong Government",
+              "sourceUrl": "https://www.info.gov.hk/gia/general/202612/03/P2026120300618.htm",
+              "publishedAt": "2026-12-03T19:18:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Closing of the 94th Interpol General Assembly in Hong Kong",
+              "image": "https://gia.info.gov.hk/general/202612/03/P2026120300618_photo_1345386.jpg"
+            },
+            {
+              "id": "ai-20261204-hk-ai-rdi-opens",
+              "title": "John Lee says Hong Kong’s AI R&D Institute will begin operations this month",
+              "summary": "行政長官李家超喺香港總商會商業高峰會議表示，香港人工智能研發院將於本月開始運作，推動研究成果應用同產業賦能。發言亦提到會加強河套香港園區、新田科技城同沙嶺數據設施集群等基建。",
+              "source": "Hong Kong Government",
+              "sourceUrl": "https://www.info.gov.hk/gia/general/202612/03/P2026120300289.htm",
+              "publishedAt": "2026-12-03T11:45:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Chief Executive John Lee speaking at the Hong Kong General Chamber of Commerce Business Summit 2026",
+              "image": "https://gia.info.gov.hk/general/202612/03/P2026120300289_photo_1345341.jpg"
+            }
+          ]
+        },
+        {
+          "id": "hardware-gadgets",
+          "label": "Hardware gadgets",
+          "items": [
+            {
+              "id": "ai-20261204-muse-charm-meta-lab",
+              "title": "Meta starts selling the $299 Muse Charm at Meta Lab stores",
+              "summary": "Meta 宣布 Muse Charm 即日起喺美國 Meta Lab 門市有售，售價 299 美元，並指首批數量有限。呢款口袋裝置配 2 吋 OLED 屏幕、指紋掣同前後鏡頭，用嚟喺出街時呼叫 Muse AI 助理。",
+              "source": "Meta Newsroom",
+              "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。"
+            }
+          ]
+        },
+        {
+          "id": "companies",
+          "label": "Companies",
+          "items": [
+            {
+              "id": "ai-20261204-aikido-series-c",
+              "title": "Aikido Security raises $370 million at a $4 billion valuation",
+              "summary": "比利時 AI 保安初創 Aikido Security 宣布獲得 3.7 億美元 C 輪融資，估值 40 億美元，成為歐洲估值最高嘅網絡安全初創。本輪由現有投資者 PSG Equity 領投。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+              "publishedAt": "2026-12-04T00:27:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Aikido Security founders in a TechCrunch photo",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
+            },
+            {
+              "id": "ai-20261204-cognition-78b",
+              "title": "Cognition raises more than $3 billion at a $78 billion valuation",
+              "summary": "Cognition 宣布新一輪融資逾 30 億美元，估值達 780 億美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 同 Avenir 領投。公司稱自 9 月上一輪融資以嚟，年化收入已由近 9 億增至超過 14 億美元。",
+              "source": "Cognition",
+              "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Cover image from Cognition’s $78 billion funding announcement",
+              "image": "https://cognition.com/images/cognition-at-78b/cover.png"
+            },
+            {
+              "id": "ai-20261204-baseten-series-g",
+              "title": "Baseten raises a $3 billion Series G at a $30 billion valuation",
+              "summary": "Baseten 宣布完成 30 億美元 G 輪融資，估值 300 億美元，由 Sands Capital 同 Altimeter Capital 領投，NVIDIA 等亦有參與。公司話會用資金擴展企業推論同訓練基礎設施。",
+              "source": "Baseten",
+              "sourceUrl": "https://www.baseten.co/blog/announcing-our-series-g/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Baseten blog graphic announcing its Series G funding",
+              "image": "https://www.datocms-assets.com/104802/1796268518-blog.png?auto=format&w=1600"
+            },
+            {
+              "id": "ai-20261204-zeta-tealium",
+              "title": "Zeta Global agrees to buy Tealium for $525 million, or up to $725 million with earnout",
+              "summary": "Zeta Global 宣布達成協議，以 5.25 億美元先行代價收購企業數據公司 Tealium，其中 1.75 億為現金、3.5 億為公司股票，另有最多 2 億美元業績對賭，總代價最高 7.25 億美元。交易預計 2026 年第四季完成，尚待慣常交割條件。",
+              "source": "Zeta Global",
+              "sourceUrl": "https://www.zetaglobal.com/news/zeta-global-to-acquire-tealium-strengthening-intelligent-ai-infrastructure-advancing-enterprise-data-sovereignty/",
+              "publishedAt": "2026-12-02T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Zeta Global graphic accompanying its Tealium acquisition announcement",
+              "image": "https://images.prismic.io/zeta-global/aj6ZA1bRV8_Qf64k_ai-marketing-cloud-meta-image.jpg?auto=format%2Ccompress&rect=0%2C0%2C1196%2C628&w=2400&h=1260"
+            },
+            {
+              "id": "ai-20261204-automattic-miles",
+              "title": "Automattic acquires Miles, an AI design agent for WordPress",
+              "summary": "Automattic 收購 WordPress AI 設計代理工具 Miles，由前 BuddyPress 創辦人 Andy Peatling 開發，可將提示或現有網站建成可繼續編輯嘅 WordPress 區塊主題。公司未有公布收購金額。",
+              "source": "Matt Mullenweg",
+              "sourceUrl": "https://ma.tt/2026/12/miles/",
+              "publishedAt": "2026-12-02T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。"
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "label": "Markets",
+          "items": [
+            {
+              "id": "ai-20261204-nasdaq-dec03",
+              "title": "Nasdaq Composite closes Dec 3 at 24,773.02, up 0.34%",
+              "summary": "納斯達克綜合指數 12 月 3 日收報 24,773.02 點，升 0.34%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+              "publishedAt": "2026-12-04T06:15:59+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-sp500-dec03",
+              "title": "S&P 500 closes Dec 3 at 7,405.98, up 0.06%",
+              "summary": "標普 500 指數 12 月 3 日收報 7,405.98 點，升 0.06%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+              "publishedAt": "2026-12-04T05:39:21+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-ant-dec03",
+              "title": "ANT closes Dec 3 at $121.04, up 8.28%",
+              "summary": "Anthropic 12 月 3 日收報 121.04 美元，升 8.28%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/ANT/history/",
+              "publishedAt": "2026-12-04T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-googl-dec03",
+              "title": "GOOGL closes Dec 3 at $291.71, up 0.03%",
+              "summary": "Alphabet A 股 12 月 3 日收報 291.71 美元，升 0.03%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
+              "publishedAt": "2026-12-04T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-msft-dec03",
+              "title": "MSFT closes Dec 3 at $467.11, down 1.98%",
+              "summary": "微軟 12 月 3 日收報 467.11 美元，跌 1.98%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
+              "publishedAt": "2026-12-04T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-nvda-dec03",
+              "title": "NVDA closes Dec 3 at $150.57, down 0.76%",
+              "summary": "英偉達 12 月 3 日收報 150.57 美元，跌 0.76%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
+              "publishedAt": "2026-12-04T05:00:00+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-hang-seng-dec03",
+              "title": "Hang Seng closes 0.56% lower; Hang Seng Tech falls 0.64%",
+              "summary": "恒生指數 12 月 3 日收報 22,536.62 點，跌 0.56%；恒生科技指數收報 3,517.81 點，跌 0.64%。",
+              "source": "Xinhua",
+              "sourceUrl": "https://www.xinhuanet.com/gangao/20261203/14db00ea76604a8b8ecf66d66de61045/c.html",
+              "publishedAt": "2026-12-03T18:05:42+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-minimax-dec03",
+              "title": "MiniMax closes Dec 3 at HK$132.60, up 19.14%",
+              "summary": "MiniMax（0100.HK）12 月 3 日收報 132.60 港元，升 19.14%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/0100.HK/history/",
+              "publishedAt": "2026-12-03T16:08:18+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261204-zai-dec03",
+              "title": "Z.AI closes Dec 3 at HK$353.00, up 3.04%",
+              "summary": "Z.AI（2513.HK）12 月 3 日收報 353.00 港元，升 3.04%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/2513.HK/history/",
+              "publishedAt": "2026-12-03T16:08:18+08:00",
+              "category": "markets",
+              "uncertain": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "sections": [
+        {
+          "id": "pc-switch2",
+          "label": "PC / Switch 2",
+          "items": [
+            {
+              "id": "gaming-20261204-petit-planet-launch",
+              "title": "HoYoverse's Petit Planet launches December 4 at 09:00 HKT on PC, iOS and Android",
+              "summary": "HoYoverse 首款慢生活銀河模擬《Petit Planet》將於 12 月 4 日 09:00（香港時間）喺 PC、iOS 同 Android 全球上線，係免費遊玩。官方 FAQ 列出 America、Asia、Europe 同 TW/HK/MO 四組伺服器，現有 HoYoverse 帳號可用，但開服時不支援轉伺服器。",
+              "source": "Notebookcheck",
+              "sourceUrl": "https://www.notebookcheck.net/Petit-Planet-pre-loads-live-with-release-times-and-PC-specs.1464521.0.html",
+              "publishedAt": "2026-12-04T09:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "iOS",
+                "Android"
+              ],
+              "releaseDate": "2026-12-04",
+              "uncertain": false,
+              "note": "publishedAt is the official worldwide launch time (09:00 UTC+8 on December 4, 2026) reported from HoYoverse's launch FAQ, not the older pre-download article's byline.",
+              "imageAlt": "Official promotional artwork for HoYoverse life sim Petit Planet",
+              "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Petite-Planet.jpg"
+            },
+            {
+              "id": "gaming-20261204-cassette-beasts-2002-date",
+              "title": "Cassette Beasts 2002 is dated March 4, 2027 for PS5, Xbox, Switch 2 and PC",
+              "summary": "Raw Fury 同 Bytten Studio 宣布《Cassette Beasts 2002》將於 2027 年 3 月 4 日登陸 PS5、Xbox Series、Switch 2，以及 Steam 同 Microsoft Store。呢款生物收集 RPG 係前作續篇，強調奇特生物、深度戰鬥同解謎。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027",
+              "publishedAt": "2026-12-04T05:29:27+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2"
+              ],
+              "releaseDate": "2027-03-04",
+              "uncertain": false,
+              "imageAlt": "Key art for creature-collector RPG Cassette Beasts 2002",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Cassette-Beasts-2002_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-talos-principle-iii-date",
+              "title": "The Talos Principle III is dated March 11, 2027, and adds Xbox Series",
+              "summary": "Devolver Digital 同 Croteam 宣布哲學解謎續作《The Talos Principle III》將於 2027 年 3 月 11 日登陸 PS5、Xbox Series 同 Steam，並新增 Xbox 版本。呢作被定位為系列終章，玩家會喺物理法則失常嘅 Anomaly 裡解謎，回顧探險者生涯同人類世界嘅歷史。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/the-talos-principle-iii-adds-xbox-series-version-launches-march-11-2027",
+              "publishedAt": "2026-12-04T05:09:04+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series"
+              ],
+              "releaseDate": "2027-03-11",
+              "uncertain": false,
+              "imageAlt": "Artwork for The Talos Principle III",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Talos-III_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-fate-extra-record-demo-preorder",
+              "title": "Fate/EXTRA Record demo is dated December 18; digital pre-orders open December 4",
+              "summary": "Aniplex、Meteorise 同 TYPE-MOON 宣布《Fate/EXTRA Record》試玩版將於 12 月 18 日推出，內容由開場玩到第一輪結束，存檔可帶入正式版。全平台數位預購於 12 月 4 日開始；遊戲將於 2027 年 1 月 28 日登陸 PS5、Switch 2、PS4、Switch 同 Steam。另外 12 月 13 日會有 Fate/EXTRA Record TIMES Vol. 2 節目。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/fate-extra-record-demo-launches-december-18-digital-pre-orders-open-december-4",
+              "publishedAt": "2026-12-04T05:01:58+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Switch 2",
+                "PS4",
+                "Switch"
+              ],
+              "releaseDate": "2027-01-28",
+              "uncertain": false,
+              "imageAlt": "Promotional art for the Fate/EXTRA Record demo and pre-order announcement",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Demo_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-blighted-spring-2027",
+              "title": "DrinkBox's Blighted is dated spring 2027 for Switch 2 and PC, with a new demo out now",
+              "summary": "Guacamelee 製作組 DrinkBox Studios 宣布 Metroidvania 動作 RPG《Blighted》將於 2027 年春季登陸 Switch 2 同 Steam。新試玩已喺 PC 推出，展示遊戲最開頭；完整版亦會支援合作多人。故事設定喺迷幻西部，玩家要靠改變現實嘅 Blight 力量取回族人記憶。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/blighted-launches-in-spring-2027",
+              "publishedAt": "2026-12-04T04:30:41+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "Switch 2"
+              ],
+              "releaseDate": "2027 spring",
+              "uncertain": false,
+              "imageAlt": "Artwork for DrinkBox Studios Metroidvania Blighted",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Blighted_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-holstin-switch-2-summer-2027",
+              "title": "Holstin adds a Switch 2 version and is dated summer 2027, including Game Pass",
+              "summary": "Team17 同 Sonka 宣布心理生存恐怖遊戲《Holstin》將於 2027 年夏季登陸 PS5、Xbox Series、Switch 2、Switch，以及 Steam、Epic、GOG 同 Microsoft Store，並且會上架 Game Pass。遊戲用 2XD 渲染同多角度鏡頭，Steam 版試玩而家已經可下載。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/holstin-adds-switch-2-version-launches-in-summer-2027",
+              "publishedAt": "2026-12-04T04:19:33+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "Switch"
+              ],
+              "releaseDate": "2027 summer",
+              "uncertain": false,
+              "imageAlt": "A scene from psychological horror game Holstin",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Holstin_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-alien-trilogy-definitive-edition",
+              "title": "Alien Trilogy: Definitive Edition is announced for 2027, including Switch 2 and PC",
+              "summary": "Atari 同 Nightdive 宣布 1996 年經典射擊《Alien Trilogy: Definitive Edition》將於 2027 年登陸 PS5、Xbox Series、Switch 2、PS4、Xbox One、Switch，以及 Steam、Epic Games Store 同 GOG。Nightdive CEO 指會保留原作恐怖氣氛，同時加入現代畫面同操作改善；玩家會扮演 Ellen Ripley。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+              "publishedAt": "2026-12-04T04:16:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "PS4",
+                "Xbox One",
+                "Switch"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "note": "publishedAt converted from Gematsu's byline of December 3, 2026, 3:16 PM EST. Release year is 2027 with no exact calendar date given.",
+              "imageAlt": "Key art for Alien Trilogy: Definitive Edition",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Alien-Trilogy-Ann_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-broken-sword-smoking-mirror-date",
+              "title": "Broken Sword: The Smoking Mirror – Reforged is dated January 21, 2027, including Switch 2",
+              "summary": "Revolution Software 宣布重製版《Broken Sword: The Smoking Mirror – Reforged》將於 2027 年 1 月 21 日登陸 PS5、Xbox Series、Switch 2、Xbox One、Switch 同 Steam。呢套 90 年代經典點擊冒險而家有咗明確日期，內容圍繞 George 同 Nico 調查一場同瑪雅神秘主義有關嘅陰謀。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027",
+              "publishedAt": "2026-12-03T22:00:10+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "Xbox One",
+                "Switch"
+              ],
+              "releaseDate": "2027-01-21",
+              "uncertain": false,
+              "imageAlt": "George and Nico in a scene from Broken Sword: The Smoking Mirror – Reforged",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Broken-Sword-The-Smoking-Mirror-Reforged_2026_12-03-26_019.jpg"
+            },
+            {
+              "id": "gaming-20261204-xenoblade-3-switch-2-edition",
+              "title": "Xenoblade Chronicles 3 Switch 2 Edition is out, with a strong 4K/60 campaign and mixed Heroes' Vault impressions",
+              "summary": "Monolith Soft 嘅《Xenoblade Chronicles 3 – Nintendo Switch 2 Edition》已於 12 月 3 日推出，官方指電視模式可達 4K、掌機 Full HD，並以 60fps 運行，仲有新英雄 Shimmer 同 Heroes’ Vault 模式。Nintendo Life 讚主線畫面同流暢度比起原版明顯改善，但指 Heroes’ Vault 喺掌機同敵人密集時會明顯掉 frame。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/previews/impressions-xenoblade-chronicles-3-gets-a-stellar-upgrade-on-switch-2-but-heroes-vault-lets-it-down",
+              "publishedAt": "2026-12-03T21:45:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "imageAlt": "Xenoblade Chronicles 3 party exploring a large landscape on Switch 2",
+              "image": "https://images.nintendolife.com/20fcc6f5b54a9/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261204-monster-hunter-wilds-switch-2",
+              "title": "Monster Hunter Wilds launches December 4 on Switch 2; Nintendo Life scores the port 8/10",
+              "summary": "Capcom 嘅《Monster Hunter Wilds》將於 12 月 4 日登陸 Switch 2，包含至今所有更新，並支援跨平台連線同最多 4 人本地多人。Nintendo Life 畀 8/10，認為 Switch 2 係而家最合適嘅玩法，但掌機畫面有明顯妥協；Nintendo Everything 則畀 4/5，話掌機解像度好低，不過可以隨身帶出值得。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
+              "publishedAt": "2026-12-03T11:14:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2"
+              ],
+              "releaseDate": "2026-12-04",
+              "uncertain": false,
+              "imageAlt": "A hunter facing a large monster in Monster Hunter Wilds on Switch 2",
+              "image": "https://images.nintendolife.com/7ca739b8a5a8f/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261204-funghi-days-switch-2",
+              "title": "Funghi Days is dated April 22, 2027 for Switch 2",
+              "summary": "SUCCESS 同 Beeworks 宣布蘑菇角色系列 15 周年作品《Funghi Days》將於 2027 年 4 月 22 日登陸 Switch 2，支援英文同日文。日本實體版係 Game-Key Card，定價 6,380 日圓；12,980 日圓限定版會附送耳機、原聲 CD 同布海報。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2",
+              "publishedAt": "2026-12-03T10:30:22+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2"
+              ],
+              "releaseDate": "2027-04-22",
+              "uncertain": false,
+              "imageAlt": "Artwork for cozy Switch 2 game Funghi Days",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Funghi-Days-Date_12-02-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-dq-monsters-withered-world-launch",
+              "title": "Dragon Quest Monsters: The Withered World is out on consoles, with Steam due December 4",
+              "summary": "Square Enix 宣布《Dragon Quest Monsters: The Withered World》已於 12 月 3 日喺 Switch 2、Switch、PS5、Xbox Series 同 Xbox on PC 推出；官方日本網站註明 Steam 版預定 12 月 4 日發售。玩家會扮演《Dragon Quest V》嘅比安卡同芙蘿拉，喺枯木世界裡收集同配合怪物。",
+              "source": "Square Enix",
+              "sourceUrl": "https://www.dragonquest.jp/news/detail/4314/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "Switch"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "note": "publishedAt is the official post's date only (2026-12-03 JST/HKT), as no exact time was given. Official Japanese site says Steam launches December 4; the North America press release dated December 3 listed Steam among platforms available that day.",
+              "imageAlt": "Key art for Dragon Quest Monsters: The Withered World",
+              "image": "https://cache-www.dragonquest.jp/thumb/image/T2/Tj/T2TjCOCOUfSNIaH4.jpeg"
+            },
+            {
+              "id": "gaming-20261204-dawn-of-war-iv-launch",
+              "title": "Warhammer 40,000: Dawn of War IV is out now on Steam",
+              "summary": "KING Art 開發、Deep Silver 發行嘅《Warhammer 40,000: Dawn of War IV》已於 12 月 3 日喺 Steam 推出，係系列近十年首款新作。遊戲有四個陣營（包括首次參戰嘅機械神教）、70 多個戰役任務，以及 Last Stand、遭遇戰同多人模式；Commander Edition 玩家已由 11 月 30 日起搶先遊玩。",
+              "source": "PLAION / Deep Silver",
+              "sourceUrl": "https://press.kochmedia.com/en-US/WARHAMMER-40000-DAWN-OF-WAR-IV-OUT-NOW",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "note": "publishedAt uses the press release date only (December 3, 2026), as no exact time was given. imageUrl is official Steam capsule art, because the press page og:image is a logo.",
+              "imageAlt": "Official key art for Warhammer 40,000: Dawn of War IV",
+              "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "label": "Game news",
+          "items": [
+            {
+              "id": "gaming-20261204-devolver-direct-six-games",
+              "title": "Devolver Direct reveals six new PC games, including North Shore, INARI and Apomo District",
+              "summary": "Devolver Direct: Volvy’s Game Factory 公布六款新 PC 遊戲：2027 年有 match-3 肉鴿《Basalt: The Cursed Vein》、物理桌球《Snailshock: Grand Supreme Tournament》同顏色匹配肉鴿《Huedini》；檔期未定嘅包括吉卜力風舒適 Soulslike《Apomo District》、苦無動作平台《INARI: The Seven Daughters》，以及冰上滑行冒險《North Shore》。Basalt 同 INARI 而家已有 Steam playtest 或試玩。",
+              "source": "TheSixthAxis",
+              "sourceUrl": "https://www.thesixthaxis.com/2026/12/03/the-devolver-direct-2026-had-six-new-indie-game-reveals/",
+              "publishedAt": "2026-12-04T07:00:34+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Artwork for Devolver-published cozy Soulslike Apomo District",
+              "image": "https://www.thesixthaxis.com/wp-content/uploads/2026/12/ApomoDistrict-hero500.jpg"
+            },
+            {
+              "id": "gaming-20261204-thief-reign-of-ash",
+              "title": "Original Thief co-creators announce Thief: Reign of Ash, a PC roguelike deckbuilder for summer 2027",
+              "summary": "由原版《Thief》三部曲共同創作者 Randy Smith Evergreen 同 Daniel Thron 組成嘅 Waves All Day，聯同發行商 Big Fan Games，宣布《Thief: Reign of Ash》將於 2027 年夏季登陸 Steam。呢款肉鴿卡牌遊戲讓玩家扮演 Garrett 嘅學徒 Ash，用格子潛行關卡同能力卡滲入、偷竊同逃脫。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/roguelike-deckbuilder-thief-reign-of-ash-announced-for-pc",
+              "publishedAt": "2026-12-04T05:35:24+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2027 summer",
+              "uncertain": false,
+              "imageAlt": "Stealth artwork for Thief: Reign of Ash",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Thief-Reign-of-Ash_2026_12-03-26_007.jpg"
+            },
+            {
+              "id": "gaming-20261204-activision-methodical-halo",
+              "title": "Activision acquires Methodical Games to develop the next Halo",
+              "summary": "Activision 宣布收購北卡羅來納州 Raleigh 嘅 Methodical Games，並由呢支團隊負責開發下一部 Halo。工作室成員來自 Fortnite、Titanfall、Call of Duty、Apex Legends 等項目；總監 Frank Gigliotti 曾任 Infinity Ward 同 Respawn。公司未公布發售日期，亦未喺公告中新列平台。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/activision-acquires-methodical-games-to-develop-next-halo-game",
+              "publishedAt": "2026-12-04T01:20:46+08:00",
+              "category": "news",
+              "platforms": [
+                "Xbox Series",
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "platforms lists Halo's current Xbox/PC ecosystem; the announcement did not newly specify platforms or a release date for the next game.",
+              "imageAlt": "Promotional image for Activision's acquisition of Methodical Games",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Methodical-Activision_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-marvel-iron-man-trailer-2027",
+              "title": "Marvel's Iron Man reveal trailer is out, dated 2027, with a gameplay showcase on January 20",
+              "summary": "EA Motive 公開《Marvel's Iron Man》首條預告，確認遊戲將於 2027 年登陸 PS5、Xbox Series 同 PC，並定於 2027 年 1 月 20 日舉行玩法展示。故事係原創早期 Tony Stark 旅程，舞台包括芝加哥；玩家可以喺實驗室自訂多套盔甲，同 J.A.R.V.I.S. 一齊飛行同戰鬥。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
+              "publishedAt": "2026-12-04T00:07:48+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "note": "This updates yesterday's announcement item: the December 3 reveal trailer is now out, the 2027 window is confirmed, and a January 20, 2027 gameplay showcase is dated.",
+              "imageAlt": "Tony Stark in armor from the Marvel's Iron Man reveal trailer",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marvels-Iron-Man-PV_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-arc-raiders-game-pass",
+              "title": "ARC Raiders drops into Xbox Game Pass on December 3",
+              "summary": "《ARC Raiders》已於 12 月 3 日加入 Xbox Game Pass，Xbox Series 同 PC 玩家可以用 Game Pass Ultimate、Premium 同 PC Game Pass 遊玩。官方指支援 Xbox Play Anywhere，同一份資格可以喺主機同 PC 玩，唔使額外付費。",
+              "source": "Xbox Wire",
+              "sourceUrl": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+              "publishedAt": "2026-12-03T23:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "Xbox Series"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "imageAlt": "Key art for ARC Raiders",
+              "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg"
+            },
+            {
+              "id": "gaming-20261204-kuro-burn-nor-blaze",
+              "title": "Wuthering Waves studio Kuro Games announces multiplayer action game Burn Nor Blaze",
+              "summary": "《鳴潮》開發商 Kuro Games 宣布首款內部自研多人動作遊戲《Burn Nor Blaze》，暫時未公布平台同發售日。玩家可以化身不同 Ignitus 角色，以 Assault、Aegis、Support 等職責組隊，喺奇幻工業風世界進行全 3D 戰鬥。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
+              "publishedAt": "2026-12-03T10:53:41+08:00",
+              "category": "news",
+              "uncertain": false,
+              "note": "Source states platforms and a release date were not announced, so those fields are omitted.",
+              "imageAlt": "Key art for Kuro Games multiplayer action game Burn Nor Blaze",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Burn-Nor-Blaze-Ann_12-02-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-layton-new-world-famitsu",
+              "title": "Famitsu scores Professor Layton and the New World of Steam 32/40 ahead of the December 10 launch",
+              "summary": "《雷頓教授與蒸汽的新世界》得到 Famitsu 四名評審各 8 分，總分 32/40。評審讚小鎮同場景、QuizKnock 參與嘅謎題同故事連繫得好，但覺得基盤同過往作品相近，「新意不多」。遊戲將於 12 月 10 日登陸 Switch 2 同 Switch。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
+              "publishedAt": "2026-12-03T09:55:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2",
+                "Switch"
+              ],
+              "releaseDate": "2026-12-10",
+              "uncertain": false,
+              "imageAlt": "Professor Layton and Luke in The New World of Steam",
+              "image": "https://images.nintendolife.com/352f7f90ab7b8/1280x720.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other-consoles",
+          "label": "Other consoles",
+          "items": [
+            {
+              "id": "gaming-20261204-europa-ps5-xbox",
+              "title": "Adventure game Europa is coming to PS5 and Xbox Series",
+              "summary": "Future Friends Games、Seashell Studio 同開發者 Helder Pinto 宣布探險遊戲《Europa》將登陸 PS5 同 Xbox Series，發售日未公布。遊戲已於 2024 年 10 月 11 日喺 Switch 同 Steam 推出，玩家扮演機械人 Zee，喺木衛二嘅改造樂園裡奔跑、滑翔同解謎。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
+              "publishedAt": "2026-12-04T01:05:57+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch",
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "The android Zee gliding across the landscape in Europa",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Europa_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261204-japan-famitsu-charts",
+              "title": "GTA 6 tops Japan's physical charts for a second week, while Switch 2 retakes the hardware lead",
+              "summary": "Famitsu 週銷（11 月 23 至 29 日）顯示，《GTA 6》PS5 實體版以 48,124 套再佔軟件冠軍，兩週累計 248,883 套；《薩爾達傳說：時之笛》Switch 2 版以 29,647 套居次，累計 688,080 套。硬件方面 Switch 2 以 45,182 部重返第一，PS5 Digital Edition 則賣出 27,412 部。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
+              "publishedAt": "2026-12-03T22:45:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5",
+                "Switch 2",
+                "Switch"
+              ],
+              "uncertain": false,
+              "imageAlt": "Japanese weekly software and hardware chart graphic",
+              "image": "https://images.nintendolife.com/7f56c856d20b2/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261204-zaleste-delayed-2027",
+              "title": "Zaleste is delayed to 2027 in Japan, its third major postponement",
+              "summary": "Compile Heart 同 M2 再將射擊遊戲《Zaleste》由原定 2026 年檔期延至 2027 年日本發售，理由係要再做品質改善，暫時未有新日期。遊戲計劃登陸 PS5、PS4 同 Switch。呢已係第三次大延期，先前先後由 2024 年夏末延到 2025 年夏，再延到 2026 年。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
+              "publishedAt": "2026-12-03T11:12:11+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5",
+                "PS4",
+                "Switch"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "imageAlt": "Artwork for Compile Heart shoot 'em up Zaleste",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zaleste-Delay_12-02-26.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "items": [
+            {
+              "id": "gaming-20261204-wotc-acquires-hero-forge",
+              "title": "Wizards of the Coast agrees to acquire Hero Forge, aiming to close in Q1 2027",
+              "summary": "《龍與地下城》發行商 Wizards of the Coast 宣布，已簽署協議收購 Hero Forge 營運商 Sky Castle Studios 嘅絕大部分資產，金額未披露，預期 2027 年第一季完成，共同負責人 Teagan Morrison 同 David Lenna 將加入 WotC。公司計劃把 Hero Forge 同 D&D Beyond 更加整合，並指平台暫時會照常運作。",
+              "source": "Polygon",
+              "sourceUrl": "https://www.polygon.com/wizards-of-the-coast-acquires-hero-forge-dnd-miniatures/",
+              "publishedAt": "2026-12-04T05:10:16+08:00",
+              "category": "other",
+              "uncertain": false,
+              "imageAlt": "Custom character miniatures on the Hero Forge platform",
+              "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hero-forge.jpg?w=1600&h=900&fit=crop"
+            },
+            {
+              "id": "gaming-20261204-activision-qa-union-contract",
+              "title": "Activision QA testers ratify their first union contract, covering more than 260 workers",
+              "summary": "Activision 品質保證測試員工已通過一份三年集體談判合約，覆蓋超過 260 人。The Verge 引述聲明指，合約包括保證加薪、限制強制加班（crunch），以及對工作場所單方面引入 AI 設下防護；Blizzard QA 員工今年較早前亦已通過工會合約。",
+              "source": "The Verge",
+              "sourceUrl": "https://www.theverge.com/games/1049016/activision-qa-workers-have-ratified-a-union-contract",
+              "publishedAt": "2026-12-03T22:00:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "imageUrl is null because The Verge page used a generic placeholder image rather than a usable article hero."
+            },
+            {
+              "id": "gaming-20261204-app-store-awards-2026",
+              "title": "Apple names BALL x PIT, Arknights: Endfield and Big Walk among 2026 App Store Award game winners",
+              "summary": "Apple 公布 2026 年 App Store Awards，共 17 個 App 同遊戲得獎。遊戲部門方面，iPhone 年度遊戲係 Devolver 嘅《BALL x PIT》，iPad 係《明日方舟：終末地》，Mac 係 House House 嘅《Big Walk》，Vision Pro 係《Cueva de las Manos》，Apple Arcade 則係《PowerWash Simulator》。",
+              "source": "Apple",
+              "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "other",
+              "platforms": [
+                "iPhone",
+                "iPad",
+                "Mac",
+                "Apple Vision Pro",
+                "Apple Arcade"
+              ],
+              "uncertain": false,
+              "note": "publishedAt uses the press release date only (December 3, 2026), as no exact time was given.",
+              "imageAlt": "Official artwork for the 2026 Apple App Store Awards",
+              "image": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031359"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
