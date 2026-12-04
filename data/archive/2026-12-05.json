@@ -1,0 +1,832 @@
+{
+  "updatedAt": "2026-12-05T07:54:36+08:00",
+  "timezone": "Asia/Hong_Kong",
+  "tabs": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "sections": [
+        {
+          "id": "frontier",
+          "label": "Frontier models",
+          "items": [
+            {
+              "id": "ai-20261205-anthropic-pacing-frontier",
+              "title": "Anthropic shares its pretraining loss curve and critiques loss-only AI pacing",
+              "summary": "Anthropic 首席科學家 Jared Kaplan 發表文章，公開公司預訓練 loss 曲線，回應 OpenAI 以 loss 作為控制前沿節奏嘅建議。文章指單靠預訓練 loss 容易被鑽空子，亦會鼓勵實驗室把更多資源投去強化學習。",
+              "source": "Anthropic",
+              "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Anthropic social image for its post on measuring capabilities to pace the frontier",
+              "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
+            },
+            {
+              "id": "ai-20261205-mistral-crashtral",
+              "title": "Mistral unveils Crashtral, a physics model for vehicle crash simulation",
+              "summary": "Mistral 宣布推出物理基礎模型 Mistral Crash Dynamics（又名 Crashtral），可喺數秒內預測車輛正面碰撞時嘅結構變形。模型現以早期預覽提供，官方話權重計劃 2027 年 1 月喺 Hugging Face 開源。",
+              "source": "Mistral",
+              "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+              "publishedAt": "2026-12-03T22:00:58+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "Mistral 官方頁未列發布時間；publishedAt 依 SiliconANGLE 頁面 datePublished（2026-12-03T14:00:58+00:00）轉換為 HKT。",
+              "imageAlt": "Mistral Crash Dynamics announcement thumbnail",
+              "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png"
+            },
+            {
+              "id": "ai-20261205-minimax-m4",
+              "title": "MiniMax launches M4, a 2.74-trillion-parameter multimodal model",
+              "summary": "MiniMax 推出旗艦模型 M4，原生多模態，總參數約 2.74 萬億、每 token 啟用 660 億參數，上下文長達 100 萬 tokens。官方稱佢係公司至今最聰明嘅模型，並強調架構同訓練都為咗喺算力同 HBM 受限下運作，包括用華為同平頭哥芯片。",
+              "source": "MiniMax",
+              "sourceUrl": "https://www.minimax.io/blog/m4",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "官方模型發布說明只列 Dec. 3, 2026，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "MiniMax M4 research blog hero image",
+              "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp"
+            },
+            {
+              "id": "ai-20261205-flux-3-1",
+              "title": "Black Forest Labs launches FLUX 3.1 Image for faster generation and editing",
+              "summary": "Black Forest Labs 推出 FLUX 3.1 Image，官方稱可喺 3 秒內生成 100 萬像素圖像，最高支援 1600 萬像素並喺 15 秒內完成。模型提供 fast 同 quality 兩種模式，公司話第三方排名高過之前嘅 FLUX 3 Image 同 Nano Banana 2.1。",
+              "source": "Black Forest Labs",
+              "sourceUrl": "https://bfl.ai/blog/flux-3-1",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Hero collage from the FLUX 3.1 Image announcement",
+              "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp"
+            }
+          ]
+        },
+        {
+          "id": "open-source",
+          "label": "Open-source models",
+          "items": [
+            {
+              "id": "ai-20261205-medgemma-2",
+              "title": "Google releases MedGemma 2, an open model for health AI developers",
+              "summary": "Google 發布最先進開源醫療模型 MedGemma 2，建基於 Gemma 4，加入原生醫療工具呼叫同引述能力。模型有面向伺服器嘅 260 億參數 MoE 版本，同可喺手機或離線設備運行嘅 E4B 版本，已可喺 Hugging Face、Ollama 等平台取得。",
+              "source": "Google Blog",
+              "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+              "publishedAt": "2026-12-04T01:00:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "imageAlt": "Google blog hero image for the MedGemma 2 announcement",
+              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png"
+            },
+            {
+              "id": "ai-20261205-qwen4-35b-a3b",
+              "title": "Alibaba’s Qwen team open-releases Qwen4-35B-A3B",
+              "summary": "阿里通義千問團隊喺 Hugging Face 開源 Qwen4-35B-A3B，呢個原生多模態 MoE 模型約有 350 億主參數、每 token 啟用約 38 億參數，支援文字、圖像同視像輸入，上下文長達 100 萬 tokens，以 Apache-2.0 授權。Hugging Face 稱已同團隊合作，喺 transformers、llama.cpp、vLLM 等提供首日支援。",
+              "source": "Hugging Face Blog",
+              "sourceUrl": "https://huggingface.co/blog/qwen4",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Hugging Face blog thumbnail for the Qwen 4 release",
+              "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+            },
+            {
+              "id": "ai-20261205-salesforce-sov-omni-1-mini",
+              "title": "Salesforce open-releases SOV-Omni-1-Mini, a speech-to-action voice model",
+              "summary": "Salesforce 嘅 Missionforce 團隊以 Apache-2.0 開源 SOV-Omni-1-Mini，呢個語音理解同推理模型把語音編碼器同 Gemma 4 31B 骨幹結合，可將口語指令轉成工具操作。權重已上 Hugging Face，官方稱佢喺多項開源語音基準排第一。",
+              "source": "Hugging Face Blog",
+              "sourceUrl": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Hugging Face blog image for Salesforce SOV-Omni-1-Mini",
+              "image": "https://cdn-uploads.huggingface.co/production/uploads/6962d3267513fcf314118d5f/PynIfcn1MpeyAeugOKFjk.png"
+            }
+          ]
+        },
+        {
+          "id": "hk",
+          "label": "Hong Kong",
+          "items": [
+            {
+              "id": "ai-20261205-hk-ehealth-ai-scan",
+              "title": "Hong Kong Health Bureau plans AI security scans for high-risk eHealth providers",
+              "summary": "醫務衞生局公布五項措施加強醫健通同相關醫療系統嘅網絡安全，其中包括聯同創新科技及工業局，探討同香港電腦保安事故協調中心合作，為高風險醫健通機構提供一次性人工智能安全掃描。局方強調早前事故並無涉及醫健通，系統運作正常、未有資料外洩。",
+              "source": "HKSAR Government",
+              "sourceUrl": "https://www.info.gov.hk/gia/general/202612/04/P2026120400629.htm",
+              "publishedAt": "2026-12-04T19:53:00+08:00",
+              "category": "hk",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-hk-ai-city-brain",
+              "title": "Hong Kong convenes first meeting of the AI City Brain task force",
+              "summary": "政務司司長陳國基主持「人工智能城市大腦系統」工作組首次會議，目標用跨部門數據同大數據分析提升城市管理同應急能力。政府計劃喺 2027 年風季前推出極端天氣操作界面，第一階段系統目標 2028 年第一季完成。",
+              "source": "HKSAR Government",
+              "sourceUrl": "https://www.info.gov.hk/gia/general/202612/04/P2026120400470.htm",
+              "publishedAt": "2026-12-04T17:00:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Official photo from the first meeting of Hong Kong’s AI City Brain task force",
+              "image": "https://gia.info.gov.hk/general/202612/04/P2026120400470_photo_1345414.jpg"
+            }
+          ]
+        },
+        {
+          "id": "hardware-gadgets",
+          "label": "Hardware gadgets",
+          "items": [
+            {
+              "id": "ai-20261205-snap-specs-shipping",
+              "title": "Snap begins shipping SPECS AR glasses to pre-order customers",
+              "summary": "Snap 宣布預購客戶嘅 SPECS 擴增實境眼鏡開始出貨，眼鏡係獨立運算裝置，用手勢同語音操作，視場角 51 度。The Verge 報道美國售價為 2,195 美元；52 mm 尺碼先行寄出，新訂單預計 2027 年先開始出貨。",
+              "source": "The Verge",
+              "sourceUrl": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+              "publishedAt": "2026-12-03T23:21:00+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "imageAlt": "Official product photo of Snap SPECS AR glasses",
+              "image": "https://mms.businesswire.com/media/20261203101926/en/2988832/4/SPECS_CORE_267693.jpg"
+            }
+          ]
+        },
+        {
+          "id": "companies",
+          "label": "Companies",
+          "items": [
+            {
+              "id": "ai-20261205-tsmc-arizona-100b",
+              "title": "TSMC breaks ground on a fifth Arizona fab and reportedly adds $100 billion",
+              "summary": "台積電喺亞利桑那州為第五座晶圓廠舉行動土典禮，並公布擴大南校園規劃；官方形容呢項美國擴產係數以千億美元計。TechCrunch 報道行政總裁魏哲家宣布再增資 1,000 億美元，而公司美國總投資先前已達 2,650 億美元；其他傳媒對最新總額嘅講法並不一致。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+              "publishedAt": "2026-12-05T06:07:35+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "台積電官方新聞稿確認第五廠動土同南校園擴建，但未寫 1,000 億美元或總投資數字；金額依 TechCrunch 報道，且與部分傳媒嘅總額計算有出入。",
+              "imageAlt": "TSMC CEO C.C. Wei, in a photo used with the TechCrunch report",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+            },
+            {
+              "id": "ai-20261205-openai-evaluators-apollo",
+              "title": "OpenAI is restricting access for independent evaluators, Apollo Research says",
+              "summary": "TechCrunch 報道，安全研究機構 Apollo Research 指 OpenAI 將其嵌入式評估權限收窄到單一模型訓練嘅一部分，限制咗評估模型會唔會暗中違規嘅能力。OpenAI 則表示 Apollo 已可接觸最高算力嘅強化學習訓練、記錄同員工討論，並可以再提出要求。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+              "publishedAt": "2026-12-05T05:02:42+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "雙方說法不一，OpenAI 並未承認「限制評估」呢個表述。"
+            },
+            {
+              "id": "ai-20261205-poetic-acquires-aneta",
+              "title": "Poetic acquires Aneta, a lab building long-horizon research agents",
+              "summary": "Poetic 宣布收購打造多日深度研究代理嘅實驗室 Aneta，創辦人 Yasyf Mohamedali 會加入出任創始工程師，團隊亦一併加入。交易條款未有披露。",
+              "source": "PR Newswire",
+              "sourceUrl": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
+              "publishedAt": "2026-12-05T02:38:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Poetic announcement graphic for its acquisition of Aneta",
+              "image": "https://mmx.prnewswire.com/media/MS2047906/poetic-acquires-aneta-dark.jpg?id=OA3115046&p=facebook"
+            },
+            {
+              "id": "ai-20261205-openai-revenue-wsj",
+              "title": "OpenAI’s annualized revenue stalled near $50 billion, WSJ reports",
+              "summary": "CNBC 引述《華爾街日報》報道，OpenAI 11 月底年化收入約 500 億美元，同 9 月底大致持平，較內部第四季目標低近兩成，並指 GPT-6.2 推出反應較淡。OpenAI 發言人向 CNBC 強調企業收入同廣告業務仍然強勁，但未有直接否認呢個數字。",
+              "source": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+              "publishedAt": "2026-12-04T17:13:00+08:00",
+              "category": "companies",
+              "uncertain": true,
+              "note": "數字來自 WSJ 引述知情人士，經 CNBC 轉述；OpenAI 未有正式確認。",
+              "imageAlt": "Photo accompanying CNBC’s report on OpenAI revenue",
+              "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080"
+            },
+            {
+              "id": "ai-20261205-openai-california-gov",
+              "title": "OpenAI offers California agencies discounted ChatGPT Enterprise",
+              "summary": "OpenAI 宣布同加州達成全州協議，合資格嘅州同地方政府機構可使用 ChatGPT Enterprise，毋須繳交每用戶每月平台費，用量有 50% 折扣，亦無最低席位數或消費承諾。公司話呢項安排屬 OneGov 2.0 計劃一部分。",
+              "source": "OpenAI",
+              "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "OpenAI social card for its California government access announcement",
+              "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+            },
+            {
+              "id": "ai-20261205-pangram-series-a",
+              "title": "Pangram raises $50 million Series A led by Andreessen Horowitz",
+              "summary": "AI 內容檢測公司 Pangram 宣布完成 5,000 萬美元 A 輪融資，由 Andreessen Horowitz 領投，FirstMark、Menlo Ventures、ScOp Venture Capital 同 Haystack 參投。公司話資金會用來推進文字、圖像同影片嘅 AI 檢測技術。",
+              "source": "Pangram",
+              "sourceUrl": "https://www.pangram.com/blog/series-a",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "來源只提供日期，未有具體時間；publishedAt 用當日 00:00 HKT。",
+              "imageAlt": "Pangram Series A announcement image",
+              "image": "https://cdn.sanity.io/images/6vunltag/production/906c968c885df0dfa4d4a5d75508f1e820a6a0a6-1600x900.png"
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "label": "Markets",
+          "items": [
+            {
+              "id": "ai-20261205-nasdaq-dec04",
+              "title": "Nasdaq Composite closes Dec 4 at 24,186.78, down 2.37%",
+              "summary": "納斯達克綜合指數 12 月 4 日收報 24,186.78 點，跌 2.37%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/history/",
+              "publishedAt": "2026-12-05T06:15:59+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-sp500-dec04",
+              "title": "S&P 500 closes Dec 4 at 7,297.07, down 1.47%",
+              "summary": "標普 500 指數 12 月 4 日收報 7,297.07 點，跌 1.47%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+              "publishedAt": "2026-12-05T05:45:25+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-nvda-dec04",
+              "title": "NVDA closes Dec 4 at $138.81, down 7.81%",
+              "summary": "英偉達 12 月 4 日收報 138.81 美元，跌 7.81%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
+              "publishedAt": "2026-12-05T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-ant-dec04",
+              "title": "ANT closes Dec 4 at $126.00, up 4.10%",
+              "summary": "Anthropic 12 月 4 日收報 126.00 美元，升 4.10%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/ANT/history/",
+              "publishedAt": "2026-12-05T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-googl-dec04",
+              "title": "GOOGL closes Dec 4 at $285.39, down 2.17%",
+              "summary": "Alphabet A 股 12 月 4 日收報 285.39 美元，跌 2.17%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
+              "publishedAt": "2026-12-05T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-msft-dec04",
+              "title": "MSFT closes Dec 4 at $450.00, down 3.66%",
+              "summary": "微軟 12 月 4 日收報 450.00 美元，跌 3.66%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
+              "publishedAt": "2026-12-05T05:00:01+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-hang-seng-dec04",
+              "title": "Hang Seng closes 1.17% lower; Hang Seng Tech falls 1.38%",
+              "summary": "恒生指數 12 月 4 日收報 22,272.52 點，跌 1.17%；恒生科技指數收報 3,469.14 點，跌 1.38%。",
+              "source": "Xinhua",
+              "sourceUrl": "https://english.news.cn/20261204/5249d8ff78e7430b852bbd2dbef26973/c.html",
+              "publishedAt": "2026-12-04T17:19:15+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-minimax-stock-dec04",
+              "title": "MiniMax closes Dec 4 at HK$155.40, up 17.19%",
+              "summary": "MiniMax 12 月 4 日收報 155.40 港元，升 17.19%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/0100.HK/history/",
+              "publishedAt": "2026-12-04T16:08:12+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261205-zai-dec04",
+              "title": "Z.AI closes Dec 4 at HK$362.60, up 2.72%",
+              "summary": "Z.AI 12 月 4 日收報 362.60 港元，升 2.72%。",
+              "source": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/quote/2513.HK/history/",
+              "publishedAt": "2026-12-04T16:08:12+08:00",
+              "category": "markets",
+              "uncertain": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "sections": [
+        {
+          "id": "pc-switch2",
+          "label": "PC / Switch 2",
+          "items": [
+            {
+              "id": "gaming-20261205-prison-architect-2-spring-2027",
+              "title": "Prison Architect 2 is dated spring 2027, and has changed developer again",
+              "summary": "Paradox Interactive 宣布，已無限期延期兩年嘅《Prison Architect 2》預定 2027 年春季登陸 PS5、Xbox Series 同 PC，售價 $39.99。遊戲而家改由波蘭工作室 Mataboo 開發，係已知第三間接手嘅公司；新預告展示多層 3D 監獄同 Career Mode。",
+              "source": "Eurogamer",
+              "sourceUrl": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+              "publishedAt": "2026-12-05T00:26:50+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series"
+              ],
+              "releaseDate": "2027-spring",
+              "uncertain": false,
+              "note": "releaseDate is the announced window 'spring 2027', not a specific day.",
+              "imageAlt": "Promotional art for Prison Architect 2",
+              "image": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            },
+            {
+              "id": "gaming-20261205-sanitarium-enhanced-date",
+              "title": "Sanitarium Enhanced is dated December 15 for PS5, Xbox, PS4 and PC, with Switch to follow",
+              "summary": "Ziggurat Interactive 宣布，1998 年經典恐怖冒險《Sanitarium》嘅現代化版本《Sanitarium Enhanced》將於 12 月 15 日登陸 PS5、Xbox Series、PS4 同 PC（Steam、Epic、GOG），之後不久登陸 Switch。新版本加入寬螢幕、提示模式、手掣操作同 Steam Deck 優化，並且係首次登陸主機。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
+              "publishedAt": "2026-12-04T22:40:17+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "PS4",
+                "Switch"
+              ],
+              "releaseDate": "2026-12-15",
+              "uncertain": false,
+              "note": "The December 15 date applies to PS5, Xbox Series, PS4 and PC; the Switch version is described only as arriving shortly after.",
+              "imageAlt": "Key art for Sanitarium Enhanced",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sanitarium-Enhanced_12-04-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-doom-breaker-announced",
+              "title": "Doom Breaker is announced for PS5, Xbox Series, Switch 2 and PC",
+              "summary": "首爾工作室 Offbeat 宣布，根據 NAVER WEBTOON 漫畫改編嘅動作 roguelike《Doom Breaker》將登陸 PS5、Xbox Series、Switch 2 同 PC（Steam）。玩家扮演被送返過去嘅 Zephyr，可單人或者最多 4 人合作闖地牢；發售日尚未公布。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-04T14:42:06+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2"
+              ],
+              "releaseDate": "TBA",
+              "uncertain": false,
+              "imageAlt": "Announcement art for the roguelike action game Doom Breaker",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-palworld-side-by-side",
+              "title": "Palworld's version 1.1 update 'Side by Side' is dated December 15",
+              "summary": "Pocketpair 宣布《Palworld》版本 1.1 更新「Side by Side」將於 12 月 15 日推出，其中可以招募塔樓頭目作為同伴。遊戲而家已喺 PS5、Xbox Series、Xbox One 同 PC 推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15",
+              "publishedAt": "2026-12-04T09:06:55+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Xbox One"
+              ],
+              "releaseDate": "2026-12-15",
+              "uncertain": false,
+              "imageAlt": "Trailer still from Palworld's Side by Side update",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Update_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-maximum-thunderness-date",
+              "title": "Maximum Thunderness is dated January 12, 2027 for PC",
+              "summary": "Berzerk Studio 宣布，橫向卷軸 roguelike 合作動作遊戲《Maximum Thunderness》將於 2027 年 1 月 12 日登陸 Steam。玩家要對抗入侵嘅外星人組織 S.K.U.L.L.，支援線上或者本地最多 4 人合作。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
+              "publishedAt": "2026-12-04T05:51:20+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2027-01-12",
+              "uncertain": false,
+              "imageAlt": "Action artwork for Maximum Thunderness",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Max-Thunder_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-echoranch-announced",
+              "title": "Post-apocalyptic ranch sim Echoranch is announced for Steam Early Access in 2027",
+              "summary": "XD 同 WILDERTEK 宣布開放世界農耕狩獵生存遊戲《Echoranch》將於 2027 年登陸 Steam Early Access。玩家喺機械統治嘅末日地球上，喺能量護盾下經營牧場，並外出狩獵變異生物、躲避 White Tower 機械部隊。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/post-apocalyptic-farming-survival-game-echoranch-announced-for-pc",
+              "publishedAt": "2026-12-04T05:42:29+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "note": "Only an Early Access year (2027) has been announced, not a specific day.",
+              "imageAlt": "Announcement art for the post-apocalyptic ranch sim Echoranch",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Echoranch-Announce_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-wardens-of-avalon-date",
+              "title": "Wardens of Avalon is dated February 9, 2027 for PC",
+              "summary": "The Arcade Crew、Dotemu 同 Runes Studio 宣布，亞瑟王題材俯視動作 RPG《Wardens of Avalon》將於 2027 年 2 月 9 日登陸 Steam。玩家以 Twilight Knight 身分重建 Camelot，可單人或者最多 4 人合作遊玩。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/wardens-of-avalon-launches-february-9-2027",
+              "publishedAt": "2026-12-04T05:40:04+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2027-02-09",
+              "uncertain": false,
+              "imageAlt": "Key art for the Arthurian action RPG Wardens of Avalon",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wardens-Avalon-Date_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-acornia-mirror-worlds-date",
+              "title": "Acornia: Mirror Worlds is dated March 4, 2027 for Switch 2, PS5, Xbox and PC",
+              "summary": "The Arcade Crew 同 Splashteam 宣布，甜品店經營結合地牢探索嘅《Acornia: Mirror Worlds》將於 2027 年 3 月 4 日登陸 PS5、Xbox Series、Switch 2 同 PC。玩家扮演松鼠 Alva，喺現實世界經營甜品店，並喺鏡像次元用糕點作武器對抗靈魂。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/acornia-mirror-worlds-launches-march-4-2027",
+              "publishedAt": "2026-12-04T05:23:05+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "Switch 2"
+              ],
+              "releaseDate": "2027-03-04",
+              "uncertain": false,
+              "imageAlt": "A squirrel character in a dessert shop from Acornia: Mirror Worlds",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Acornia-Date_12-03-26.jpg"
+            },
+            {
+              "id": "gaming-20261205-minecraft-deep-freeze",
+              "title": "Minecraft's Deep Freeze game drop is dated December 8",
+              "summary": "Mojang 宣布《Minecraft》冬季遊戲掉落「Deep Freeze」將於 12 月 8 日推出，加入冰之洞窟、會投擲冰球嘅凍結殭屍變種 Frostbite，以及冰磚、雪磚同方解石建築方塊。官方公布嘅全球日期係 12 月 8 日。",
+              "source": "Minecraft.net",
+              "sourceUrl": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "PS4",
+                "Xbox Series",
+                "Xbox One",
+                "Switch 2",
+                "Switch",
+                "iOS",
+                "Android"
+              ],
+              "releaseDate": "2026-12-08",
+              "uncertain": false,
+              "note": "publishedAt uses the official article date only (2026-12-04), as no exact time was given. The official post does not list platforms; the platforms field follows Automaton's account of Java and Bedrock availability. Automaton also notes that, because of time zones, the update may arrive in Japan around December 9.",
+              "imageAlt": "A snowy Minecraft ice cave from the Deep Freeze update",
+              "image": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.png"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "label": "Game news",
+          "items": [
+            {
+              "id": "gaming-20261205-arkham-horror-card-game-digital",
+              "title": "Arkham Horror: The Card Game is coming to PC and Mac in 2027",
+              "summary": "Fantasy Flight Games 喺 PAX Unplugged 宣布，由 Tree Fort Games 開發嘅《Arkham Horror: The Card Game》數碼版將於 2027 年登陸 PC 同 Mac。初版會包括 Revised Core Set 嘅「Night of the Zealot」、擴充「Dunwich Legacy」同對應嘅「Return to…」重混內容，並支援完整牌組構築。",
+              "source": "IGN",
+              "sourceUrl": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+              "publishedAt": "2026-12-05T04:30:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "Mac"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "note": "Only a 2027 window has been announced, not a specific day.",
+              "imageAlt": "A screenshot of the digital Arkham Horror card game on PC",
+              "image": "https://assets-prd.ignimgs.com/2026/12/04/arkham-horror-tcg-de-screenshot-pc-mac-01-1920x1080-1796408776166.png?width=1280&format=jpg&auto=webp&quality=80"
+            },
+            {
+              "id": "gaming-20261205-nintendo-klarna-switch-2",
+              "title": "Nintendo adds Klarna installment payments for Switch 2 in the US and Canada",
+              "summary": "Nintendo 同 Klarna 宣布喺美國同加拿大合作，玩家可以將 Switch 2 主機分拆成四期免息付款。較大嘅套裝例如 Switch 2 + Mario Kart World 則另有分期選項，條款會預先顯示，並可能包含利息。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
+              "publishedAt": "2026-12-05T00:45:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2"
+              ],
+              "uncertain": false,
+              "imageAlt": "A Nintendo Switch 2 console",
+              "image": "https://images.nintendolife.com/5b81d0178f3c2/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261205-layton-puzzle-spoiler-policy",
+              "title": "Level-5 says posting new Professor Layton puzzle solutions is prohibited",
+              "summary": "就快於 12 月 10 日發售嘅《雷頓教授與蒸汽的新世界》，Level-5 更新指引，禁止喺攻略網站、博客同社交媒體發佈謎題、提示或者答案。指引又話，只要唔聚焦謎題同答案，仍然可以分享遊玩提示或者流程。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+              "publishedAt": "2026-12-04T23:30:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2",
+                "Switch"
+              ],
+              "uncertain": false,
+              "imageAlt": "Professor Layton and the New World of Steam key art",
+              "image": "https://images.nintendolife.com/92e2dbe984b43/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261205-steam-releases-under-10-ccu",
+              "title": "More than 9,000 new Steam releases failed to reach 10 concurrent players last month",
+              "summary": "Alinea Analytics 市場分析主管 Rhys Elliott 指出，上個月 Steam 有 11,127 款新遊戲、試玩同 DLC 推出，當中約 83%（超過 9,000 款）同時在線人數未能超過 10 人。今年發行量已逾 74,000，預計年底達 80,000，高於 2025 年嘅 47,000；Valve 稱數週內會交代如何處理 Steam Direct 合作夥伴急增。",
+              "source": "GameSpot",
+              "sourceUrl": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
+              "publishedAt": "2026-12-04T22:14:40+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "imageUrl is null because the GameSpot page image appears to be a generic Steam graphic rather than a clear article hero."
+            },
+            {
+              "id": "gaming-20261205-genshin-impact-7-3",
+              "title": "Genshin Impact version 7.3 'The World She Loves' is dated December 16",
+              "summary": "miHoYo 宣布《原神》版本 7.3「她所愛的世界」將於 12 月 16 日推出，魔神任務會將提瓦特同天理嘅衝突推向最終對決。冰之女皇 Anastasya 將以五星冰弓角色加入，可在支援同伴同自身爆發之間切換；其女僕長 Danica 亦會成為可玩角色。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+              "publishedAt": "2026-12-04T21:17:52+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "iOS",
+                "Android"
+              ],
+              "releaseDate": "2026-12-16",
+              "uncertain": false,
+              "imageAlt": "Key art for Genshin Impact version 7.3, The World She Loves",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Genshin-Impact_2026_12-04-26_012.jpg"
+            },
+            {
+              "id": "gaming-20261205-switch-2-game-card-memory-prices",
+              "title": "Switch 2 game-card memory prices have risen sharply, widening the gap with Game-Key Cards",
+              "summary": "調查機構 TrendForce 數據顯示，據報用於 Switch 2 64GB 遊戲卡嘅 512Gb TLC 晶圓現貨價，由 2025 年 9 月約 2.86 美元升至 2026 年 9 月約 20.08 美元，接近 7 倍，11 月底仍約 12.66 美元。Automaton 引述 Game File，指完整 64GB 卡製造成本約 17 至 20 美元，比 Game-Key Card 更貴；《Metroid Ravenous》則仍計劃以完整遊戲卡發售。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261204-482873/",
+              "publishedAt": "2026-12-04T18:20:27+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2"
+              ],
+              "uncertain": true,
+              "note": "TrendForce figures are spot wafer prices, which may differ from Nintendo's contract prices. The $17–20 full-card manufacturing cost is attributed by Automaton to Game File and anonymous sources.",
+              "imageAlt": "Nintendo Switch 2 game cards and related reporting graphic",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482873-header.jpg"
+            },
+            {
+              "id": "gaming-20261205-octopath-traveler-0-anniversary",
+              "title": "Octopath Traveler 0's first-anniversary update adds crossover residents",
+              "summary": "Square Enix 推出《Octopath Traveler 0》ver. 1.0.9.0 週年更新，城鎮達到 8 級後可邀請《Octopath Traveler II》、《Champions of the Continent》同《The Adventures of Elliot》角色成為居民。更新仲加入高難度魔物競技場戰鬥，以及新裝飾同功能改良。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
+              "publishedAt": "2026-12-04T18:15:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "Switch 2",
+                "Switch"
+              ],
+              "uncertain": false,
+              "note": "Nintendo Life covers the Nintendo versions; the patch notes it reproduces were also posted on Steam, so platforms include PC.",
+              "imageAlt": "Townsfolk and travelers in Octopath Traveler 0",
+              "image": "https://images.nintendolife.com/6fba00070dfef/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261205-dispatch-season-2",
+              "title": "Dispatch Season 2 is confirmed, with Season 1 choices carrying over",
+              "summary": "AdHoc Studio 喺一週年活動上宣布《Dispatch》第二季已確定製作，目前仍處於早期階段，發售日同平台尚未公布。第一季嘅選擇會影響第二季，Aaron Paul 將繼續為主角 Robert Robertson III 配音；工作室會繼續自行開發同發行。",
+              "source": "AdHoc Studio",
+              "sourceUrl": "https://adhocstudio.com/news/dispatch-season-2-confirmed/",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "news",
+              "uncertain": false,
+              "note": "The official post is dated December 3, 2026 in Los Angeles and gives no exact timestamp; publishedAt is date-only, recorded as December 4 HKT. Season 2 platforms are unannounced. Season 1 is out on PS5, Xbox Series, Switch 2, Switch and PC, with iOS and Android due December 9.",
+              "imageAlt": "Promotional art announcing Dispatch Season 2",
+              "image": "https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/1414dcdee6d6610d484459314e7d71d9.png"
+            },
+            {
+              "id": "gaming-20261205-godot-w4-consoles-donation",
+              "title": "W4 Games donates its console-porting tools to the Godot Foundation, to be free in 2027",
+              "summary": "Godot Foundation 同 W4 Games 宣布，W4 將其商用主機移植技術捐贈給基金會，計劃於 2027 年向已取得主機廠商授權嘅開發者免費提供。基金會表示會先支援 PS5 同 Xbox Series，並正在處理 Nintendo Switch 支援；W4 仍會作為企業技術服務夥伴。",
+              "source": "Godot Foundation",
+              "sourceUrl": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch"
+              ],
+              "uncertain": false,
+              "note": "publishedAt uses the official article date only (4 December 2026), as no exact time was given. The official post names PlayStation 5, Xbox Series X|S and Nintendo Switch; it does not mention Switch 2.",
+              "imageAlt": "Godot Foundation announcement art about donated console porting tools",
+              "image": "https://godotengine.org/storage/blog/covers/godot-foundation-w4-games-consoles.jpg"
+            },
+            {
+              "id": "gaming-20261205-where-winds-meet-jiangnan-roadmap",
+              "title": "Where Winds Meet's Jiangnan expansion is dated December 25, with a 2027 crossover roadmap",
+              "summary": "NetEase 同 Everstone Studio 公布《Where Winds Meet》2027 路線圖，史上最大更新「江南」將於 12 月 25 日展開，首個區域杭州有 12 個分區、逾 15,000 名 NPC，規模同現有開封相若。2027 年仲會有楊紫瓊合作，以及同《Detroit: Become Human》、《Kingdom Come: Deliverance II》、《The Blood of Dawnwalker》嘅聯動。",
+              "source": "4Gamer",
+              "sourceUrl": "https://www.4gamer.net/games/651/G065198/20261204074/",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series",
+                "iOS",
+                "Android"
+              ],
+              "releaseDate": "2026-12-25",
+              "uncertain": false,
+              "note": "publishedAt uses the 4Gamer article date only (December 4, 2026), as no exact time was given. This updates the earlier December 25 dating with Hangzhou details and the 2027 crossover roadmap.",
+              "imageAlt": "A misty canal city scene from Where Winds Meet's Jiangnan expansion",
+              "image": "https://www.4gamer.net/games/651/G065198/20261204074/SS/001.jpg"
+            },
+            {
+              "id": "gaming-20261205-rimworld-1-7-waylith",
+              "title": "RimWorld 1.7 is out, moving the game from Unity to Ludeon's Waylith Engine",
+              "summary": "Ludeon Studios 宣布《RimWorld》更新 1.7 已推出，遊戲由 Unity 轉用自家基於 BRUTAL 框架嘅 Waylith Engine。官方測試指後期殖民地效能提升約 2.2 倍，載入 1,500 個 Mod 由 14 分鐘減至 6 分鐘；1.6 存檔同大部分 Mod 都可沿用，但逾 12 年、不支援 Vulkan 嘅舊電腦可能無法運行 1.7。",
+              "source": "Ludeon Studios",
+              "sourceUrl": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/",
+              "publishedAt": "2026-12-03T00:00:00+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-03",
+              "uncertain": false,
+              "note": "publishedAt uses the official blog date only (December 3, 2026), as no exact time was given. imageUrl is null because the official page og:image is a generic studio logo."
+            }
+          ]
+        },
+        {
+          "id": "other-consoles",
+          "label": "Other consoles",
+          "items": [
+            {
+              "id": "gaming-20261205-survival-machine-xbox",
+              "title": "Survival Machine launches on Xbox Series X|S",
+              "summary": "波蘭工作室 Grape Pickers 嘅生存遊戲《Survival Machine》已於 12 月 4 日登陸 Xbox Series，並有九折優惠。玩家可單人或者最多 4 人線上合作，駕駛兼防守作為移動基地嘅巨型輪式機械，夜間要抵擋喪屍潮。",
+              "source": "Xbox Wire",
+              "sourceUrl": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+              "publishedAt": "2026-12-05T07:00:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Xbox Series"
+              ],
+              "releaseDate": "2026-12-04",
+              "uncertain": false,
+              "imageAlt": "A wheeled mobile base under attack in Survival Machine",
+              "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Survival-hero-Wire1-8b0cf71b23067523828b.jpg"
+            },
+            {
+              "id": "gaming-20261205-marvels-wolverine-december-update",
+              "title": "Marvel's Wolverine December update adds permadeath, new trials and an X-Men '97 suit",
+              "summary": "Insomniac Games 為 PS5 嘅《Marvel's Wolverine》推出免費 12 月更新，加入永久死亡模式「The Death of Wolverine」、四項新 Nightmare Trials（包括無盡擂台同頭目連戰），以及靈感來自《X-Men '97》第二季嘅 Bone Claw Animated 服裝。更新仲擴展戰鬥系統，並加入多項品質改善。",
+              "source": "PlayStation Blog",
+              "sourceUrl": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+              "publishedAt": "2026-12-05T00:00:45+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5"
+              ],
+              "uncertain": false,
+              "imageAlt": "Wolverine in the new Bone Claw Animated suit",
+              "image": "https://blog.playstation.com/tachyon/2026/12/587949dba444d75dd5ce9d42a2b69988c1359edf.png"
+            },
+            {
+              "id": "gaming-20261205-playstation-partner-awards-2026",
+              "title": "PlayStation Partner Awards 2026 Japan Asia name Arc Raiders, Crimson Desert and Resident Evil Requiem",
+              "summary": "SIE 於 12 月 3 日頒發 PlayStation Partner Awards 2026 Japan Asia，大獎得主係《ARC Raiders》、《Crimson Desert》同《Resident Evil Requiem》。新設獎項包括 Ongoing Game、Independent Creators 同 PS5 Pro Integration；Partner Award 則包括《Onimusha: Way of the Sword》、《Nioh 3》、《Phantom Blade Zero》同《Pragmata》等。",
+              "source": "PlayStation Blog",
+              "sourceUrl": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/",
+              "publishedAt": "2026-12-03T21:00:09+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5"
+              ],
+              "uncertain": false,
+              "imageAlt": "PlayStation Partner Awards 2026 Japan Asia ceremony branding",
+              "image": "https://blog.playstation.com/tachyon/2026/12/c2ca073e43d80186da1c4baa7d3a19b75854a1e2.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "items": [
+            {
+              "id": "gaming-20261205-playerunknown-productions-bankruptcy",
+              "title": "PUBG creator Brendan Greene's PlayerUnknown Productions filed for bankruptcy in August",
+              "summary": "荷蘭政府文件顯示，PUBG 創作者 Brendan Greene 創立嘅 PlayerUnknown Productions 已於 8 月 18 日宣告破產，而且此前業務已實際停止，當時約有 25 名員工。其行星規模計畫 Artemis 據報只完成約 30%；《Prologue: Go Wayback!》同技術展示 Preface 仍可喺 Steam 免費遊玩，但已無後續更新。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+              "publishedAt": "2026-12-05T06:13:26+08:00",
+              "category": "other",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Artwork related to PlayerUnknown Productions and its survival projects",
+              "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1464-80.jpg"
+            },
+            {
+              "id": "gaming-20261205-gamestop-game-informer-vault",
+              "title": "Game Informer veterans criticize GameStop's plan to auction the GI Vault",
+              "summary": "GameStop 計劃喺 eBay 拍賣 Game Informer Vault 嘅收藏，並向 GameSpot 表示宣傳品成為收藏並出售並無問題。前職員 Ben Hanson 批評呢次拍賣「不知羞恥」，前總編 Andy McNamara 亦話 GameStop 以前並不重視呢批收藏，只係而家先聞到價值。",
+              "source": "GameSpot",
+              "sourceUrl": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
+              "publishedAt": "2026-12-04T23:05:27+08:00",
+              "category": "other",
+              "uncertain": false,
+              "imageAlt": "Items from the Game Informer Vault collection",
+              "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Inofrmer-Vault.png"
+            },
+            {
+              "id": "gaming-20261205-amazon-prime-december-games",
+              "title": "Amazon Prime's December PC games include Warhammer 40,000: Space Marine",
+              "summary": "Amazon 公布 12 月供 Prime 會員領取並可永久保留嘅 PC 遊戲，12 月 3 日起可喺 Epic Games Store 領取《Warhammer 40,000: Space Marine – Master Crafted Edition》同《Bloodshed》。其後仲有《Abriss: Build to Destroy》、《The Coma 2B: Catacomb》、《Unrailed!》，以及 12 月 29 日喺 GOG 領取嘅《Construction Simulator 3》。",
+              "source": "Video Games Chronicle",
+              "sourceUrl": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+              "publishedAt": "2026-12-04T22:03:19+08:00",
+              "category": "other",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Warhammer 40,000: Space Marine promotional artwork",
+              "image": "https://www.videogameschronicle.com/files/2026/12/ss_9d33a17ab1d49067fceee6ee9bdee75744e0b702.1920x1080.jpg"
+            },
+            {
+              "id": "gaming-20261205-twitch-ceo-stephen-gillett",
+              "title": "Twitch names Discord chairman Stephen Gillett as its next CEO",
+              "summary": "Twitch 宣布現任 Discord 董事長、Verily CEO Stephen Gillett 將於明年初出任新 CEO，接替剛宣布離任嘅 Dan Clancy。Gillett 表示 1 月首要工作係聆聽創作者同觀眾，並會辭任 Discord 董事長職務。",
+              "source": "The Verge",
+              "sourceUrl": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+              "publishedAt": "2026-12-04T05:33:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "This updates yesterday's item that Dan Clancy was stepping down with no successor named. imageUrl is null because the article image is a Getty/Bloomberg portrait."
+            },
+            {
+              "id": "gaming-20261205-uk-loot-box-protections",
+              "title": "UK government tells the games industry it must strengthen loot-box protections",
+              "summary": "英國政府公布委託研究，發現 45% 受訪兒童曾經為戰利品箱花錢，三分一家長仍然缺乏基本理解，認為現行業界保護措施未能充分保護兒童。創意產業部長 Ian Murray 要求業界加強保障，並同業界組織 Ukie 達成四項計劃，包括加強年齡驗證、風險宣傳、更透明資訊，以及監察同匯報責任。",
+              "source": "GOV.UK",
+              "sourceUrl": "https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections",
+              "publishedAt": "2026-12-04T00:00:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "publishedAt uses the official GOV.UK publication date only (4 December 2026), as no exact time was given. imageUrl is null because the page og:image is a generic GOV.UK logo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
