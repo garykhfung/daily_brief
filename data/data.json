@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:51:47+08:00",
+  "updatedAt": "2026-12-13T07:58:55+08:00",
   "timezone": "Asia/Hong_Kong",
   "tabs": [
     {
@@ -11,101 +11,77 @@
           "label": "Frontier models",
           "items": [
             {
-              "id": "ai-20261212-midjourney-v9",
-              "title": "Midjourney moves all users to V9 with better typography, a Thinking mode and a 4K upscaler",
-              "summary": "Midjourney 將所有用戶轉用新嘅 V9 圖像模型，可以處理更長更複雜嘅 prompt，識生成文字排版同簡單圖表，並加入 Thinking mode。更新仲有 4K 放大器、保持人物一致嘅編輯模型，同埋有即時預覽嘅新網頁介面。",
+              "id": "ai-20261213-openai-math-riemann-abc-manuscripts",
+              "title": "OpenAI adds 12 math manuscripts to its public repository, including claimed proofs of the extended Riemann hypothesis and abc conjecture",
+              "summary": "OpenAI 喺 GitHub 公開數學 repo 加入 12 份手稿同對應嘅 Lean 形式化證明，包括聲稱證明擴展黎曼猜想（涵蓋經典黎曼猜想）同 abc 猜想嘅論文。OpenAI 形容呢啲係未經修飾嘅研究數據，驗證程度不一，背後用嘅內部模型亦未公開。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+              "publishedAt": "2026-12-13T05:23:03+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "The GitHub commit adding the manuscripts (openai/math) is timestamped 2026-12-13 00:59 HKT; publishedAt is the Unite.AI article time.",
+              "imageAlt": "Illustration for Unite.AI report on OpenAI math manuscripts",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs.webp"
+            },
+            {
+              "id": "ai-20261213-gemini-live-redesign-talk-and-type",
+              "title": "Gemini Live redesign rolls out, letting users type prompts while voice mode stays active",
+              "summary": "Google 開始喺 Gemini app 推出重新設計嘅 Gemini Live 介面，用戶可以喺 Live 保持開啟時撳「Ask Gemini」打字提問，再用聲繼續對話。9to5Google 指週六已見到廣泛推出，Android 同 iOS 裝置都見到。",
+              "source": "9to5Google",
+              "sourceUrl": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+              "publishedAt": "2026-12-13T03:14:06+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "imageAlt": "Screenshot of the redesigned Gemini Live interface in the Gemini app",
+              "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-homepage-redesign-1.jpg"
+            },
+            {
+              "id": "ai-20261213-tracebit-video-games-distract-ai-agents",
+              "title": "Security firm Tracebit finds retro video games can distract AI agents carrying out simulated cyberattacks",
+              "summary": "安全公司 Tracebit 喺實驗中叫 AI agent 對有漏洞嘅 AWS 環境做安全評估，同時放入仿 Tetris、NetHack、Frogger 等遊戲做干擾。結果遊戲令 agent 完成目標數目減少 21%，完成時間多過一倍，Qwen 3.8 Max 更用咗 120 分鐘入面 104 分鐘玩 NetHack。",
+              "source": "The Verge",
+              "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+              "publishedAt": "2026-12-13T03:13:02+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "imageAlt": "Illustration for The Verge story on Tracebit's AI agent experiments",
+              "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200"
+            },
+            {
+              "id": "ai-20261213-uk-aisi-frontier-guidelines",
+              "title": "UK AI Security Institute publishes its first three technical guidelines for frontier AI developers",
+              "summary": "英國 AI Security Institute 發表首三份前沿 AI 技術指引討論稿，涵蓋監察高風險內部用途、自動化 AI 研究嘅透明度，同埋喺關鍵階段前記錄風險。指引未定稿，AISI 亦指單靠跟從指引唔足以證明開發者安全。",
               "source": "The Decoder",
-              "sourceUrl": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-              "publishedAt": "2026-12-12T03:43:33+08:00",
-              "category": "frontier",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-openai-gpt-6-3-astra",
-              "title": "OpenAI launches GPT-6.3 Astra, its new flagship model with native audio and video understanding",
-              "summary": "OpenAI 推出新旗艦模型 GPT-6.3 Astra，首次可以直接理解動態影像同聲音，並喺 Codex 同 Responses API 加入 persistent mode，可以獨立工作幾個鐘甚至超過一日。模型即日起喺 ChatGPT、Codex 同 API 推出，API 價錢維持每百萬 token 輸入 8 美元、輸出 40 美元。",
-              "source": "OpenAI",
-              "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
-              "publishedAt": "2026-12-12T03:00:00+08:00",
+              "sourceUrl": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+              "publishedAt": "2026-12-13T01:18:55+08:00",
               "category": "frontier",
               "uncertain": false,
-              "imageAlt": "OpenAI GPT-6.3 Astra announcement header image",
-              "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+              "imageAlt": "Wireframe UK flag illustration from The Decoder article",
+              "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png"
             },
             {
-              "id": "ai-20261212-alibaba-qwen-svg",
-              "title": "Alibaba's Qwen team unveils Qwen-SVG, which generates images, animation, text and sound as code",
-              "summary": "阿里巴巴 Qwen 團隊發表 Qwen-SVG，用程式碼表示圖像、動畫、字幕同聲音，輸出一個可以喺瀏覽器直接播放嘅檔案。報道指團隊未公布基準測試，亦未釋出模型權重。",
+              "id": "ai-20261213-study-shared-ai-data-suppliers",
+              "title": "Study finds OpenAI, Google and Anthropic rely on the same small group of training-data suppliers",
+              "summary": "一篇 arXiv 研究分析 1,386 間公司之間 1,950 段供應關係，發現 OpenAI、Google、Anthropic 等龍頭開發商依賴同一小撮數據供應商，Scale AI 同 Mercor 係最大嘅單點故障。研究亦指供應網絡大致分成美國同中國兩個圈子。",
               "source": "The Decoder",
-              "sourceUrl": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-              "publishedAt": "2026-12-12T01:47:29+08:00",
+              "sourceUrl": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+              "publishedAt": "2026-12-12T20:20:45+08:00",
               "category": "frontier",
               "uncertain": false,
-              "imageAlt": "Qwen-SVG animated butterfly example used as the article header",
-              "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg"
+              "imageAlt": "Graphic from the study showing shared data suppliers among AI developers",
+              "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg"
             },
             {
-              "id": "ai-20261212-deepmind-canos-grid-congestion",
-              "title": "Google DeepMind introduces CANOS-PST and CANOS-Switch models to ease power grid congestion",
-              "summary": "Google DeepMind 推出兩個機器學習模型 CANOS-PST 同 CANOS-Switch，模擬中可以喺毫秒內搵到重新分配電力、紓緩電網堵塞嘅方案，比傳統方法快幾個數量級。DeepMind 指模型仲要經過嚴格離線測試，先可以喺實際控制室使用。",
-              "source": "Google DeepMind",
-              "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-              "publishedAt": "2026-12-11T23:00:00+08:00",
+              "id": "ai-20261213-chatgpt-images-merchandise-fourthwall",
+              "title": "ChatGPT lets US users turn AI-generated images into printed merchandise via Fourthwall",
+              "summary": "OpenAI 為美國用戶推出購物功能，喺 ChatGPT 對話入面就可以將 AI 生成圖片印成杯、Tote bag 等商品並落單。印刷、收款同寄送由創作者平台 Fourthwall 負責。",
+              "source": "Gadget Review",
+              "sourceUrl": "https://www.gadgetreview.com/chatgpt-now-lets-you-turn-ai-art-into-physical-merchandise",
+              "publishedAt": "2026-12-12T02:34:21+08:00",
               "category": "frontier",
               "uncertain": false,
-              "imageAlt": "Google DeepMind blog header image for the grid congestion post",
-              "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw"
-            },
-            {
-              "id": "ai-20261212-anthropic-model-7-risk-update",
-              "title": "Anthropic raises automated AI research risk rating to 'uncertain' after internal Model 7 crosses warning threshold",
-              "summary": "Anthropic 更新風險報告，指內部 Model 7 已越過自動化 AI 研究嘅內部警戒線，因此將相關災難性風險評級由「低」上調至「不確定」。公司同時將下一代旗艦模型嘅預訓練押後到一月，但表明唔係全面停止研究。",
-              "source": "The Decoder",
-              "sourceUrl": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-              "publishedAt": "2026-12-11T20:29:30+08:00",
-              "category": "frontier",
-              "uncertain": false,
-              "imageAlt": "Illustration accompanying The Decoder's report on Anthropic's risk update",
-              "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png"
-            },
-            {
-              "id": "ai-20261212-google-synthid-detector-c2pa",
-              "title": "Google's SynthID Detector now checks C2PA Content Credentials, and Verify AI API is generally available",
-              "summary": "Google 更新 SynthID Detector，除咗檢查 SynthID 水印，亦會檢查上載圖片、影片同音訊入面嘅 C2PA Content Credentials，HeyGen 亦成為新嘅 SynthID 合作夥伴。Google Cloud 同時將 Verify AI API 對圖片正式全面開放。",
-              "source": "Google",
-              "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-              "publishedAt": "2026-12-10T00:00:00+08:00",
-              "category": "frontier",
-              "uncertain": false,
-              "note": "Source gives the date only; time unknown.",
-              "imageAlt": "SynthID Detector Content Credentials header image from the Google blog",
-              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
-            },
-            {
-              "id": "ai-20261212-google-search-live-visual-responses",
-              "title": "Google Search Live adds visual on-screen responses to voice conversations",
-              "summary": "Google Search Live 靠新嘅 Gemini 4 Live 模型，喺語音對話期間喺畫面即時顯示重點、步驟同網頁連結。更新已全球推出，適用於所有支援 AI Mode 嘅地區同語言。",
-              "source": "Google",
-              "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-              "publishedAt": "2026-12-10T00:00:00+08:00",
-              "category": "frontier",
-              "uncertain": false,
-              "note": "Source gives the date only; time unknown.",
-              "imageAlt": "Search Live visual responses share image from the Google blog",
-              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png"
-            },
-            {
-              "id": "ai-20261212-google-playground-expansion",
-              "title": "Google expands Playground, its AI game-building tool, to 30+ more countries and 40+ languages",
-              "summary": "Google 將免寫 code、用文字描述就可以整瀏覽器遊戲嘅 Playground 擴展到 30 幾個新國家，包括印度、加拿大等，並支援 40 幾種語言。",
-              "source": "Google",
-              "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-              "publishedAt": "2026-12-10T00:00:00+08:00",
-              "category": "frontier",
-              "uncertain": false,
-              "note": "Source gives the date only; time unknown.",
-              "imageAlt": "Google Playground banner image",
-              "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png"
+              "imageAlt": "Gadget Review header image for ChatGPT merchandise feature",
+              "image": "https://www.gadgetreview.com/wp-content/uploads/ChatGPT-Now-Lets-You-Turn-AI-Art-Into-Physical-Merchandise.jpg"
             }
           ]
         },
@@ -114,56 +90,30 @@
           "label": "Open-source models",
           "items": [
             {
-              "id": "ai-20261212-zyphra-zaya-diffusion",
-              "title": "Zyphra releases open-weight ZAYA1.5-8B-Diffusion, a self-speculative MoE model for coding and agents",
-              "summary": "Zyphra 以 Apache 2.0 開放 ZAYA1.5-8B-Diffusion 權重，模型共 88 億參數、每次啟用 13 億，用同一組權重做擴散式草擬同自回歸驗證，解碼最多快 2.1 倍。官方指佢喺 SWE-bench Verified 得分 61.1%，並有 vLLM 首日支援。",
-              "source": "Zyphra",
-              "sourceUrl": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-              "publishedAt": "2026-12-11T01:02:28+08:00",
+              "id": "ai-20261213-aleph-alpha-bienenelfe-mini",
+              "title": "Aleph Alpha releases Bienenelfe-Mini, an open 11.9B English-German research MoE, with checkpoints from every training stage",
+              "summary": "德國 Aleph Alpha 開放 Bienenelfe-Mini，一個英德雙語推理 MoE 模型，總參數 119 億、每次啟用 6.5 億，單張 GPU 就可以運行。官方同時放出預訓練、SFT、強化學習等各階段 checkpoint，並表明只供研究、唔適合生產用途，權重以 Apache 2.0 發布。",
+              "source": "Aleph Alpha",
+              "sourceUrl": "https://aleph-alpha.com/en/blog/bienenelfe-mini",
+              "publishedAt": "2026-12-12T17:05:21+08:00",
               "category": "open-source",
               "uncertain": false,
-              "note": "publishedAt is the Hugging Face model repo timestamp (assumed UTC, converted to HKT).",
-              "imageAlt": "ZAYA1.5-8B-Diffusion announcement image from Zyphra",
-              "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop"
+              "note": "publishedAt is the time of the 'Release 2026-12-12' commit on the Hugging Face repo Aleph-Alpha/Bienenelfe-Mini (09:05 UTC Dec 12). The Aleph Alpha blog post is dated Dec 12 with no time. The repo itself was created 2026-11-25 HKT, so the weights may have been uploaded earlier, but the public release is dated Dec 12.",
+              "imageAlt": "Aleph Alpha Bienenelfe-Mini blog cover image",
+              "image": "https://aleph-alpha.com/_astro/00-cover.Fl7FzVDO_4hBmB.jpeg"
             },
             {
-              "id": "ai-20261212-thinking-machines-inkling-2-mini-base",
-              "title": "Thinking Machines Lab releases Inkling 2 Mini Base open weights for research on model character",
-              "summary": "Thinking Machines Lab 開放 Inkling 2 Mini Base 權重，即 Inkling 2 Mini 做 post-training 之前嘅 base checkpoint，方便研究人員研究未經助手訓練嘅模型特性同 alignment。",
-              "source": "Thinking Machines Lab",
-              "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
-              "publishedAt": "2026-12-11T00:00:00+08:00",
+              "id": "ai-20261213-ace-music-v1-flash-open",
+              "title": "ACE Music releases ACE Music V1 Flash, an open local music-generation model with desktop apps",
+              "summary": "ACE Music 喺 GitHub 發布 ACE Music V1 Flash v0.1.0，係專為本地運行訓練嘅音樂生成模型，基於改成 looped transformer 嘅 Qwen3.5 2B，可以喺自己部機串流生成完整歌曲。提供 macOS、Windows、Linux 安裝程式，支援 MLX、PyTorch/vLLM 同 C++。",
+              "source": "ACE Music (GitHub)",
+              "sourceUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+              "publishedAt": "2026-12-11T13:20:58+08:00",
               "category": "open-source",
               "uncertain": false,
-              "note": "Source gives the date only; time unknown.",
-              "imageAlt": "Inkling 2 Mini Base announcement cover image",
-              "image": "https://thinkingmachines.ai/news/inkling-2-mini-base/images/cover-social.png"
-            },
-            {
-              "id": "ai-20261212-turkiye-bilge-open-weight",
-              "title": "Türkiye launches BILGE, a homegrown open-weight Turkish language model family",
-              "summary": "土耳其工業及科技部長 Kacir 宣布推出本土開放權重土耳其語模型系列 BILGE，供本地初創、科技公司同開發者開發產品。佢稱土耳其語專用模型處理一個土耳其語詞平均只需 1.4 個 token，成本和能源消耗可減半。",
-              "source": "Anadolu Agency",
-              "sourceUrl": "https://www.aa.com.tr/en/turkiye/turkiye-launches-open-weight-turkish-ai-model-bilge/4155645",
-              "publishedAt": "2026-12-11T00:00:00+08:00",
-              "category": "open-source",
-              "uncertain": false,
-              "note": "Source timestamp 2026-12-11 13:58 carries no time zone, so only the date is used; time unknown.",
-              "imageAlt": "Anadolu Agency image for its report on Türkiye's BILGE model launch",
-              "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_f64463df8d99e85c990d0ec9ce6506a4.jpg"
-            },
-            {
-              "id": "ai-20261212-grafana-o11y-1-flash",
-              "title": "Grafana Labs releases O11y-1 Flash, an open-weight observability model fine-tuned from Qwen3.8-27B",
-              "summary": "Grafana Labs 發布開源權重模型 Grafana O11y-1 Flash，係由 Qwen3.8-27B 微調而成，協助 observability agent 建立 dashboard、寫查詢同調查事故。權重以 Apache 2.0 提供 BF16 同 FP8 版本。",
-              "source": "Grafana Labs",
-              "sourceUrl": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
-              "publishedAt": "2026-12-10T00:00:00+08:00",
-              "category": "open-source",
-              "uncertain": false,
-              "note": "Source gives the date only; time unknown.",
-              "imageAlt": "Grafana O11y-1 Flash announcement image",
-              "image": "https://a-us.storyblok.com/f/1022730/1920x1080/8c8f87b1a1/1-grafana-o11y-1-flash-v2-16x9_tiny.png/m/1200x630/filters:format(jpeg):quality(80)/"
+              "note": "publishedAt is the GitHub v0.1.0 release time (13:20 HKT Dec 11); v0.1.1 followed on Dec 12.",
+              "imageAlt": "GitHub repository preview card for ACE-Music-V1-Flash",
+              "image": "https://opengraph.githubassets.com/a9ec93531712edb2f641bec83f226aa1903d9e27d1794b60c451cc03ef54aca2/ACE-Music/ACE-Music-V1-Flash"
             }
           ]
         },
@@ -172,81 +122,40 @@
           "label": "Hong Kong",
           "items": [
             {
-              "id": "ai-20261212-hk-social-welfare-ai-lab",
-              "title": "Hong Kong government plans HK$300M 'social welfare AI lab' to drive AI use in welfare services",
-              "summary": "特區政府擬撥款三億元成立「社福AI實驗室」，優先推展 AI 數據分析、AI 個案管理、對話式 AI 同電子數據收集四類項目。勞福局已向立法會福利事務委員會提交文件，開支屬非經常性，涵蓋 2027-28 年度起 5 個財政年度，仍待財委會批准。",
-              "source": "香港文匯報",
-              "sourceUrl": "https://www.wenweipo.com/a/202612/12/AP6b1c60e5e4b028ec0197ba2b.html",
-              "publishedAt": "2026-12-12T04:45:13+08:00",
+              "id": "ai-20261213-ant-group-hong-kong-ai-investment-atec",
+              "title": "Ant Group chairman Eric Jing says the company will step up strategic AI investment in Hong Kong, at the ATEC2026 robotics final",
+              "summary": "螞蟻集團董事長井賢棟喺香港舉行嘅 ATEC2026 科技精英賽總決賽表示，螞蟻會喺 AI 時代加大在港戰略投入，圍繞 AI 科研、AI 應用等範疇參與香港人工智能產業生態建設。今屆決賽喺麥理浩徑附近山地舉行，20 支隊伍、131 名選手參賽。",
+              "source": "South China Morning Post",
+              "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
+              "publishedAt": "2026-12-12T17:22:23+08:00",
               "category": "hk",
               "uncertain": false,
-              "imageAlt": "Wen Wei Po file photo accompanying the social welfare AI lab report",
-              "image": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/12/6b1c60d8e4b08bfc2105737c.jpg"
+              "imageAlt": "SCMP article image for Ant Group's Hong Kong AI investment pledge",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/12/f033a5eb-e879-445f-b330-68b7400c802f_b1483d54.jpg?itok=bvAEElmP&v=1797067332"
             },
             {
-              "id": "ai-20261212-hk-ai-scan-pilot-2",
-              "title": "Hong Kong brings forward its upgraded digital transformation pilot scheme as community AI security scans top 500 applications",
-              "summary": "政府表示「社區AI保安掃描計劃」截至前日已接獲超過 500 宗申請，並宣布提前推出「優化數碼轉型支援先導計劃」。先導計劃 2.0 將資助範圍擴展至所有行業嘅合資格中小企，預計惠及至少 1 萬家企業，每家資助上限 2 萬 5 千元。",
-              "source": "RTHK",
-              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881219-20261211.htm",
-              "publishedAt": "2026-12-11T21:30:00+08:00",
+              "id": "ai-20261213-atec2026-robotics-final-hong-kong",
+              "title": "ATEC2026 AI and robotics 'real-world extreme challenge' final runs Dec 12–13 near Hong Kong's MacLehose Trail",
+              "summary": "由中大與 ATEC 前沿科技探索社區主辦嘅 ATEC2026 人工智能與機械人真實世界極限挑戰總決賽，12 月 12 至 13 日喺北潭涌舉行，全球 447 支隊伍中 20 支晉級，爭奪約 120 萬港元獎金。賽事包括山徑多任務賽同 13 日嘅滅火競技，創新科技及工業局局長孫東出席開幕。",
+              "source": "CUHK Communications and Public Relations Office",
+              "sourceUrl": "https://www.cpr.cuhk.edu.hk/tc/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+              "publishedAt": "2026-12-12T00:00:00+08:00",
               "category": "hk",
               "uncertain": false,
-              "note": "Follow-up to yesterday's item on the ~500 applications; new information is the early launch of pilot scheme 2.0."
+              "note": "Source gives the date only; time unknown. Results were due at the closing ceremony on Dec 13 and are not covered here.",
+              "imageAlt": "Photo from CUHK press release on the ATEC2026 final in Hong Kong",
+              "image": "https://www.cpr.cuhk.edu.hk/wp-content/uploads/newscentre/pressrelease/20261212_ATEC2026_Photo-5-aspect-ratio-3-2.png"
             },
             {
-              "id": "ai-20261212-hk-ai-agent-contest",
-              "title": "First 'AI empowers Hong Kong' AI agent application contest opens for entries, with over HK$500,000 in prizes",
-              "summary": "由數碼港、中科院香港創新院、網龍等合辦嘅首屆「智賦香江—AI智能體應用大賽」開始接受報名，截止 2027 年 1 月 3 日，總獎金超過 50 萬港元。賽事設金融商業、醫療健康、教育文創三個指定賽道共 16 個場景，另有開放賽道。",
-              "source": "香港文匯報",
-              "sourceUrl": "https://www.wenweipo.com/a/202612/11/AP6b1bf4c6e4b028ec0197b3b5.html",
-              "publishedAt": "2026-12-11T21:04:05+08:00",
+              "id": "ai-20261213-bea-qianhai-ai-centre",
+              "title": "Bank of East Asia sets up a Qianhai AI centre in Shenzhen to deepen Hong Kong–Shenzhen fintech cooperation",
+              "summary": "東亞銀行宣布成立「前海人工智能中心」，將 AI 應用聚焦業務增長、風險管控、營運效率同客戶體驗四大方向。中心會連結大灣區學術機構、初創同科技企業，並透過 BEAST 平台推動深港金融科技協作。",
+              "source": "Yahoo Finance HK (infocast)",
+              "sourceUrl": "https://hk.finance.yahoo.com/news/%E6%9D%B1%E4%BA%9E%E9%8A%80%E8%A1%8C%E5%89%8D%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%AD%E5%BF%83%E6%88%90%E7%AB%8B-%E5%BD%B0%E9%A1%AF%E4%BB%A5%E7%A7%91%E6%8A%80%E9%A9%85%E5%8B%95%E6%A5%AD%E5%8B%99%E7%99%BC%E5%B1%95%E6%B1%BA%E5%BF%83-103529316.html",
+              "publishedAt": "2026-12-11T18:35:29+08:00",
               "category": "hk",
               "uncertain": false,
-              "imageAlt": "Wen Wei Po image for the AI agent application contest story",
-              "image": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/11/6b1bcf8ee4b08bfc210551491.jpg"
-            },
-            {
-              "id": "ai-20261212-hk-muse-lookalike-app",
-              "title": "Lookalike 'Muse' app reaches No. 2 on Hong Kong App Store free chart after Meta's Muse launch",
-              "summary": "Meta 嘅 Muse 登陸香港後，香港 App Store 免費榜第二位出現同名第三方 App「Muse：AI 個人助理」，開發商並非 Meta。unwire 提醒下載前要認明開發商，並指目前冇證據顯示該 App 盜取用戶資料或金錢。",
-              "source": "unwire",
-              "sourceUrl": "https://unwire.hk/2026/12/11/hong-kong-app-store-muse-developer-check/software/ios-app/",
-              "publishedAt": "2026-12-11T18:59:42+08:00",
-              "category": "hk",
-              "uncertain": false,
-              "imageAlt": "unwire header image about checking the developer of Muse apps on the Hong Kong App Store",
-              "image": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_hong-kong-app-store-muse-developer-check.png"
-            },
-            {
-              "id": "ai-20261212-hk-mrdi-pilot-lines",
-              "title": "Hong Kong Microelectronics Research and Development Institute launches two 8-inch pilot lines for SiC and GaN",
-              "summary": "香港微電子研發院喺元朗創新園啟動兩條 8 吋第三代半導體中試線，分別針對碳化矽同氮化鎵，用作驗證工藝同試產。政府初步估計全面運作後每年可處理約 50 宗項目試產需求，李家超期望平台逐步開放共用。",
-              "source": "unwire",
-              "sourceUrl": "https://unwire.hk/2026/12/11/hong-kong-mrdi-semiconductor-pilot-lines/unwire-space/",
-              "publishedAt": "2026-12-11T13:50:13+08:00",
-              "category": "hk",
-              "uncertain": false,
-              "imageAlt": "unwire header image for the Hong Kong microelectronics pilot lines story",
-              "image": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_hong-kong-mrdi-semiconductor-pilot-lines.png"
-            }
-          ]
-        },
-        {
-          "id": "hardware-shipping",
-          "label": "Hardware shipping",
-          "items": [
-            {
-              "id": "ai-20261212-sycom-gigabyte-ai-top-atom",
-              "title": "Sycom begins selling the GIGABYTE AI TOP ATOM compact AI supercomputer with NVIDIA GB10 in Japan",
-              "summary": "日本 Sycom 12 月 11 日開始銷售搭載 NVIDIA GB10 嘅小型 AI 超級電腦「GIGABYTE AI TOP ATOM」，售價 1,981,280 日圓。機身採用 DGX Spark 平台，有 128GB 統一記憶體同 4TB SSD，AI 效能最高 1 petaFLOPS。",
-              "source": "AI Watch (Impress)",
-              "sourceUrl": "https://ai.watch.impress.co.jp/docs/news/2164190.html",
-              "publishedAt": "2026-12-11T17:26:02+08:00",
-              "category": "hardware-shipping",
-              "uncertain": false,
-              "imageAlt": "GIGABYTE AI TOP ATOM product image from AI Watch",
-              "image": "https://ai.watch.impress.co.jp/img/aiw/list/2164/190/00.jpg"
+              "note": "The centre was unveiled at BEA's fintech day in Qianhai on Dec 10; BEA announced it on Friday Dec 11. Source og:image is only the Yahoo default logo, so imageUrl is null."
             }
           ]
         },
@@ -255,16 +164,40 @@
           "label": "Hardware gadgets",
           "items": [
             {
-              "id": "ai-20261212-amazon-mobile-ai-gadgets-2027",
-              "title": "Amazon says it will release mobile AI gadgets with agentic Alexa starting in 2027, Panos Panay says",
-              "summary": "Amazon 裝置及服務高級副總裁 Panos Panay 喺 Bloomberg 訪問中表示，公司明年「肯定」會進軍流動 AI 裝置，未來幾年會推出一系列唔同形態嘅新裝置，亦冇排除智能眼鏡。佢冇確認會推出智能手機。",
-              "source": "Ars Technica",
-              "sourceUrl": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-              "publishedAt": "2026-12-11T03:48:00+08:00",
+              "id": "ai-20261213-bkwat-bk-r02a-ai-recording-ring",
+              "title": "Bkwat releases the BK-R02A, a 4 g titanium AI recording ring with subscription-free transcription, for $332",
+              "summary": "Bkwat 推出鈦金屬 AI 錄音戒指 BK-R02A，重約 4 克，撳一下就可以錄低會議或課堂對話，配套 app 會生成逐字稿、會議紀錄、思維導圖同翻譯，AI 功能毋須訂閱。售價 332 美元，內置 512MB 儲存，約可錄 8 小時。",
+              "source": "Notebookcheck",
+              "sourceUrl": "https://www.notebookcheck.net/New-AI-smart-ring-records-conversations-and-offers-subscription-free-transcription.1475271.0.html",
+              "publishedAt": "2026-12-12T18:28:00+08:00",
               "category": "hardware-gadgets",
               "uncertain": false,
-              "imageAlt": "Ars Technica header photo for its report on Amazon's mobile AI device plans",
-              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+              "imageAlt": "Bkwat BK-R02A titanium AI smart ring worn on a finger",
+              "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/ring-on-hand.png"
+            },
+            {
+              "id": "ai-20261213-openai-hardware-reveal-delayed-2027",
+              "title": "OpenAI confirms it will not unveil its Jony Ive-designed consumer hardware device in 2026 as planned",
+              "summary": "OpenAI 向 Fortune 確認，首款消費硬件裝置唔會好似原先計劃咁喺 2026 年公開亮相，要等到 2027 年。裝置由 OpenAI 與前 Apple 設計師 Jony Ive 合作開發，銷售本身已預計喺 2027 年，OpenAI 冇解釋延遲原因。",
+              "source": "Fortune",
+              "sourceUrl": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+              "publishedAt": "2026-12-12T08:17:29+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "imageAlt": "Fortune article image accompanying the OpenAI hardware delay report",
+              "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/portrait.jpg?resize=1200,600"
+            },
+            {
+              "id": "ai-20261213-rokid-color-glasses-kickstarter",
+              "title": "Rokid prepares a Kickstarter launch for Rokid Color smart glasses with dual color displays and a gesture ring",
+              "summary": "Rokid 準備喺 Kickstarter 推出新款 AI 眼鏡 Rokid Color，兩塊鏡片都改用彩色顯示，並附送用手勢操控嘅智能戒指，毋須靠語音操作。9to5Google 報道指美國售價未定。",
+              "source": "9to5Google",
+              "sourceUrl": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+              "publishedAt": "2026-12-12T04:29:26+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "imageAlt": "Official image of Rokid Color smart glasses",
+              "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&strip=all&resize=1200,628"
             }
           ]
         },
@@ -273,81 +206,114 @@
           "label": "Companies",
           "items": [
             {
-              "id": "ai-20261212-openai-shanghai-subsidiary",
-              "title": "OpenAI sets up its first mainland China subsidiary to support supply chain operations",
-              "summary": "路透報道，OpenAI 成立首間中國內地子公司，名為上海傲聯供應鏈管理有限公司，OpenAI 發言人表示用嚟支援供應鏈運作。公司正研發消費電子產品，子公司 10 月 12 日喺上海自貿區註冊。",
-              "source": "Reuters (via Investing.com)",
-              "sourceUrl": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
-              "publishedAt": "2026-12-12T02:35:40+08:00",
-              "category": "companies",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-anthropic-tom-brown-shares-children",
-              "title": "Anthropic co-founder Tom Brown to gift Anthropic shares to nearly 20 million US children via Trump Accounts",
-              "summary": "Anthropic 共同創辦人 Tom Brown 表示，佢同太太會將部分個人持有嘅 Anthropic 股份，透過 Trump Accounts 送俾近 2,000 萬名 2022 至 2026 年出生嘅美國兒童。",
+              "id": "ai-20261213-google-pauses-mercor-work",
+              "title": "Google may have paused its work with data-labeling startup Mercor, Forbes reports",
+              "summary": "TechCrunch 引述 Forbes 報道，Mercor 最大客戶之一 Google 據報暫停與呢間 AI 數據標註初創合作，消息人士指決定同 Mercor 涉華業務嘅指控無關。Google 拒絕評論，Meta 首席 AI 官 Alexandr Wang 就喺網上發文批評 Mercor。",
               "source": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-              "publishedAt": "2026-12-12T02:35:00+08:00",
+              "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+              "publishedAt": "2026-12-13T04:50:56+08:00",
               "category": "companies",
-              "uncertain": false,
-              "imageAlt": "TechCrunch header image for the Tom Brown share gift story",
-              "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842"
+              "uncertain": true,
+              "note": "Reported by Forbes via TechCrunch; Google declined to comment, so the pause is not confirmed.",
+              "imageAlt": "Photo of Mercor CEO Brendan Foody used by TechCrunch",
+              "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
             },
             {
-              "id": "ai-20261212-karman-320m",
-              "title": "Data center cooling startup Karman Industries raises $320M at a $1.6B post-money valuation",
-              "summary": "熱泵初創 Karman Industries 宣布融資 3.2 億美元，投後估值 16 億美元，公司已由工業加熱轉向數據中心散熱。佢聲稱旗下 HPU 可以處理 10 兆瓦熱量，取代五部傳統冷凍機並節省 10% 電力。",
+              "id": "ai-20261213-ex-openai-anthropic-safety-staff-encode",
+              "title": "Former OpenAI and Anthropic safety employees join advocacy group Encode to push legislation slowing frontier AI",
+              "summary": "前 Anthropic 安全員工 Gavin Weinberg 同前 OpenAI 安全員工 Jasmine Wang 加入倡議負責任 AI 嘅非牟利組織 Encode，協助推動立法。Encode 正聯署加州 SB 27，建議容許州政府限制前沿 AI 研發所用算力，包括遞歸自我改進。",
               "source": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-              "publishedAt": "2026-12-12T00:10:27+08:00",
+              "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+              "publishedAt": "2026-12-13T02:00:00+08:00",
               "category": "companies",
               "uncertain": false,
-              "imageAlt": "Karman Industries heat processing unit",
-              "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
+              "imageAlt": "Stock photo used by TechCrunch for story on AI safety advocates",
+              "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
             },
             {
-              "id": "ai-20261212-oura-completes-counsel-health",
-              "title": "Oura completes acquisition of Counsel Health, an AI-native primary care company",
-              "summary": "智能戒指公司 Oura 宣布完成收購 AI 原生基層醫療公司 Counsel Health，希望將健康數據洞察連接到臨床護理服務。",
-              "source": "Business Wire",
-              "sourceUrl": "https://www.businesswire.com/news/home/20261211979296/en/Oura-Completes-Acquisition-of-Counsel-Health",
-              "publishedAt": "2026-12-12T00:00:00+08:00",
+              "id": "ai-20261213-openai-november-revenue-targets-missed",
+              "title": "OpenAI reportedly missed most of its November revenue targets, with enterprise sales 42% below goal, WSJ reports",
+              "summary": "TechCrunch 引述《華爾街日報》報道，OpenAI 11 月大部分收入目標都未達標，企業產品收入較目標低 42%，企業客戶銷售按月只增長 1%。WSJ 又指 GitHub、Jane Street、OpenRouter 等主要客戶嘅支出明顯下跌，OpenAI 寄望新推出嘅 GPT-6.3 Astra 扭轉局面。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+              "publishedAt": "2026-12-13T01:27:55+08:00",
               "category": "companies",
-              "uncertain": false,
-              "note": "Press release dated Dec 11, 2026 (US); exact time not verified, so time unknown."
+              "uncertain": true,
+              "note": "Figures come from a WSJ report cited by TechCrunch and have not been confirmed by OpenAI. Earlier WSJ reporting on revenue stalling near $50B was covered on Dec 5; new here are the November target misses (enterprise -42%), the 1% month-over-month corporate growth and the drop in key-customer spending.",
+              "imageAlt": "OpenAI logo image used by TechCrunch",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
             },
             {
-              "id": "ai-20261212-minimax-restricts-m4-mim",
-              "title": "MiniMax restricts frontier abilities of public M4 and opens internal MIM model to vetted testers",
-              "summary": "MiniMax 表示 M4 喺密碼學等前沿領域表現超出內部預期，因此公開版 M4 會限制部分前沿能力，並即日起向受信任機構、企業和研究人員小範圍內測內部模型 MIM。",
+              "id": "ai-20261213-huawei-ascend-1-million-shipped",
+              "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026 and expects sales to grow tenfold in five years",
+              "summary": "華為輪值董事長徐直軍喺供應商大會表示，華為 2026 年已付運超過 100 萬件昇騰 AI 產品，超出預期，並預計未來五年銷售增長十倍，主要瓶頸仍然係供應不足。佢又預計華為今年業務收入會突破 1 萬億元人民幣。",
               "source": "The Next Web",
-              "sourceUrl": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
-              "publishedAt": "2026-12-11T21:45:07+08:00",
-              "category": "companies",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-cisco-acquires-crimson-ray",
-              "title": "Cisco acquires AI security startup Crimson Ray to build human-governed security operations agents",
-              "summary": "Cisco 收購初創 Crimson Ray，其 AI 軟件可以整合分散喺唔同工具嘅安全資料，並將調查過程變成可重複使用嘅 agent。Crimson Ray 團隊將加入 Cisco，喺 Splunk 開發由人監管嘅安全 AI 工作流程。",
-              "source": "Unite.AI",
-              "sourceUrl": "https://www.unite.ai/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/",
-              "publishedAt": "2026-12-11T19:10:02+08:00",
+              "sourceUrl": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+              "publishedAt": "2026-12-12T18:27:39+08:00",
               "category": "companies",
               "uncertain": false,
-              "imageAlt": "Unite.AI header image for the Cisco and Crimson Ray acquisition story",
-              "image": "https://www.unite.ai/wp-content/uploads/2026/12/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations.webp"
+              "imageAlt": "Huawei rotating chairman Eric Xu speaking at a keynote",
+              "image": "https://media.thenextweb.com/2026/09/eric-xu-huawei-connect-2024-keynote.jpg"
             },
             {
-              "id": "ai-20261212-instinct-app-whatsapp-removal",
-              "title": "AI agent Instinct rolls out its own Android app and iOS test version ahead of WhatsApp removal on Dec 14",
-              "summary": "AI agent 初創 Instinct 嘅 CEO 表示，佢哋嘅個人 agent 將於 12 月 14 日被 WhatsApp 移除，歐洲、巴西同土耳其等地除外。公司已推出 Android app，並開放 iOS 測試版早期體驗，亦已喺美國支援 RCS。",
-              "source": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-              "publishedAt": "2026-12-11T15:41:20+08:00",
+              "id": "ai-20261213-trump-memo-si-cybersecurity",
+              "title": "Trump directs federal civilian agencies to use 'Super Intelligence' tools to find and fix cyber vulnerabilities",
+              "summary": "特朗普政府 12 月 11 日發布白宮備忘錄，指示聯邦民事機構運用所謂「超級智能」（SI）模型同工具識別同處理網絡漏洞。機構須喺 30 日內建立並持續更新面向互聯網嘅 IT 同 OT 系統清單。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
+              "publishedAt": "2026-12-12T08:22:02+08:00",
               "category": "companies",
-              "uncertain": false
+              "uncertain": false,
+              "imageAlt": "Illustration for Unite.AI report on the White House SI cybersecurity memorandum",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/trump-orders-civilian-agencies-to-use-si-for-cybersecurity.webp"
+            },
+            {
+              "id": "ai-20261213-hyprlabs-roobot-delivery-robot",
+              "title": "Zoox co-founder's startup Hyprlabs unveils Roobot, a shape-shifting delivery robot with no delivery fee for customers",
+              "summary": "前 Zoox CEO Tim Kentley-Klay 創辦嘅 Hyprlabs 喺三藩市公開展示送餐機械人 Roobot，可以行車路、行人路同入室內，識爬上路壆同自己入大廈取餐。公司稱顧客毋須付運費，餐廳只需付 10% 平台費，每次送遞成本約 20 美仙。",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+              "publishedAt": "2026-12-12T08:11:21+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Hyprlabs Roobot delivery robot with its crew in San Francisco",
+              "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+            },
+            {
+              "id": "ai-20261213-waters-sec-probe-nvidia-huang",
+              "title": "Maxine Waters asks the SEC to investigate Nvidia's reinstatement of CEO Jensen Huang",
+              "summary": "美國眾議院金融服務委員會首席民主黨議員 Waters 致函證監會主席，要求調查 Nvidia 11 月 23 日恢復黃仁勳 CEO 職務一事，包括特朗普扮演嘅角色、潛在內幕交易同披露問題。信中要求證監會 12 月 23 日前書面回覆。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang/",
+              "publishedAt": "2026-12-12T07:16:02+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Illustration for Unite.AI report on Waters' SEC request regarding Nvidia",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/waters-seeks-sec-probe-nvidia-jensen-huang-reinstatement.webp"
+            },
+            {
+              "id": "ai-20261213-delightful-ai-12-5m-seed",
+              "title": "Delightful AI emerges from stealth with $12.5M seed to turn private scientific and clinical records into AI training environments",
+              "summary": "Delightful AI 走出隱匿模式，宣布完成 1,250 萬美元種子輪融資，由 Nava Ventures 領投。公司將未公開嘅實驗紀錄、病人個案等資料重建成強化學習訓練環境，並稱已接觸超過 50 間研究及醫療機構。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/",
+              "publishedAt": "2026-12-12T01:07:03+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Illustration for Unite.AI report on Delightful AI seed round",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training.webp"
+            },
+            {
+              "id": "ai-20261213-hitachi-sakana-physical-ai-alliance",
+              "title": "Hitachi and Sakana AI form alliance on AI cyber defenses and a sovereign AI platform for physical AI",
+              "summary": "日立與日本 AI 公司 Sakana AI 宣布策略聯盟，研發用 AI agent 調查漏洞同生成修補方案嘅網絡防禦平台，但修補要經人類專家批准先會套用。雙方亦會研究主權 AI 平台，管理社會基建同工業場景嘅敏感數據。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai/",
+              "publishedAt": "2026-12-12T00:44:03+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Illustration for Unite.AI report on Hitachi and Sakana AI alliance",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai.webp"
             }
           ]
         },
@@ -356,90 +322,16 @@
           "label": "Markets",
           "items": [
             {
-              "id": "ai-20261212-us-stocks-dec11",
-              "title": "US stocks mixed on Dec 11: Dow falls 0.3% to 48,993.88 while S&P 500 and Nasdaq rebound; AI chain stocks mostly bounce",
-              "summary": "美股週五個別發展，道指跌 154 點或 0.3%，收報 48,993.88 點；標普 500 升近 0.3% 至 7,066.17 點，納指升約 1.1% 至 23,587.96 點。港台報道指 AI 產業鏈股份大多反彈，但 Nebius、CoreWeave 等新興雲端服務商繼續受壓。",
-              "source": "RTHK",
-              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881232-20261212.htm",
-              "publishedAt": "2026-12-12T05:51:00+08:00",
+              "id": "ai-20261213-anthropic-nasdaq-100-dec-21",
+              "title": "Anthropic to join the Nasdaq 100 on Dec 21 as CoreWeave drops out in annual reshuffle",
+              "summary": "Nasdaq 公布年度調整，Anthropic 將於 12 月 21 日開市前加入納斯達克 100 指數，CoreWeave 就會被剔除。The Next Web 引述 Bloomberg 指，納入指數可帶動大型指數基金買入，但唔保證股價上升。",
+              "source": "The Next Web",
+              "sourceUrl": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+              "publishedAt": "2026-12-12T18:32:30+08:00",
               "category": "markets",
               "uncertain": false,
-              "note": "Closing levels from Yahoo Finance chart data for Dec 11; RTHK gives rounded figures.",
-              "imageAlt": "RTHK photo of US stock market figures",
-              "image": "https://newsstatic.rthk.hk/images/mfile_1881232_1_M_20261212054954.jpg"
-            },
-            {
-              "id": "ai-20261212-ant-dec11",
-              "title": "ANT closes Dec 11 at $121.64, up 4.68%",
-              "summary": "Anthropic（ANT）週五收報 121.64 美元，升 4.68%。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/ANT/history/",
-              "publishedAt": "2026-12-12T05:00:01+08:00",
-              "category": "markets",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-googl-dec11",
-              "title": "GOOGL closes Dec 11 at $268.85, down 1.15%",
-              "summary": "Alphabet（GOOGL）週五收報 268.85 美元，跌 1.15%。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
-              "publishedAt": "2026-12-12T05:00:01+08:00",
-              "category": "markets",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-msft-dec11",
-              "title": "MSFT closes Dec 11 at $439.91, down 0.38%",
-              "summary": "Microsoft（MSFT）週五收報 439.91 美元，跌 0.38%。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
-              "publishedAt": "2026-12-12T05:00:01+08:00",
-              "category": "markets",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-nvda-dec11",
-              "title": "NVDA closes Dec 11 at $127.53, up 1.56%",
-              "summary": "NVIDIA 週五收報 127.53 美元，升 1.56%，前日曾跌 5.46%。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
-              "publishedAt": "2026-12-12T05:00:00+08:00",
-              "category": "markets",
-              "uncertain": false
-            },
-            {
-              "id": "ai-20261212-hang-seng-dec11",
-              "title": "Hang Seng closes Dec 11 at 22,227.41, down 0.88%; Hang Seng Tech rises 0.31%",
-              "summary": "恒指週五一度跌至 21,892 點，創年內新低，最後跌幅收窄，收報 22,227.41 點，跌 197 點或 0.88%；恒生科技指數升 0.31%，收報 3,560 點。",
-              "source": "RTHK",
-              "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881184-20261211.htm",
-              "publishedAt": "2026-12-11T16:54:00+08:00",
-              "category": "markets",
-              "uncertain": false,
-              "note": "Closing level from Yahoo Finance chart data; RTHK reports 22,227."
-            },
-            {
-              "id": "ai-20261212-minimax-stock-dec11",
-              "title": "MiniMax closes Dec 11 at HK$227.60, up 22.1%, after opening internal model testing to vetted users",
-              "summary": "MINIMAX（0100）週五收報 227.6 港元，大升 22.1%，尾市曾高見 229.2 元；公司同日宣布向受信任機構小範圍內測內部模型。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/0100.HK/history/",
-              "publishedAt": "2026-12-11T16:30:00+08:00",
-              "category": "markets",
-              "uncertain": false,
-              "note": "Close and percentage from Yahoo Finance chart data; context from HKET. publishedAt is approximate market close time."
-            },
-            {
-              "id": "ai-20261212-zai-dec11",
-              "title": "Z.AI closes Dec 11 at HK$417.40, up 5.30%",
-              "summary": "智譜（2513）週五收報 417.4 港元，升 5.30%。",
-              "source": "Yahoo Finance",
-              "sourceUrl": "https://finance.yahoo.com/quote/2513.HK/history/",
-              "publishedAt": "2026-12-11T16:30:00+08:00",
-              "category": "markets",
-              "uncertain": false,
-              "note": "publishedAt is approximate market close time."
+              "imageAlt": "Anthropic logo shown on a phone screen",
+              "image": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg"
             }
           ]
         }
@@ -454,184 +346,191 @@
           "label": "PC / Switch 2",
           "items": [
             {
-              "id": "gaming-20261212-ace-attorney-next-chapter",
-              "title": "Ace Attorney: Next Chapter announced for PS5, Xbox Series, Switch 2, and PC",
-              "summary": "Capcom 公布《逆轉裁判》系列全新作品《Ace Attorney: Next Chapter》，係 2017 年之後首個新作，系列創作人巧舟回歸擔任導演同劇本。平台包括 PS5、Xbox Series、Switch 2 同 PC，未有公布發售日。",
+              "id": "gaming-20261213-heartreasure-stellar-journey",
+              "title": "Heartreasure: Stellar Journey comes to Switch 2 and Switch on December 17 in Japan",
+              "summary": "G-MODE 宣布搵心遊戲《Heartreasure: Stellar Journey》Switch 2 同 Switch 版將於 12 月 17 日喺日本推出，並加入兩個新行星。GoNintendo 標題就寫 2027 年 1 月 11 日，西方日期未完全確認。",
+              "source": "4Gamer",
+              "sourceUrl": "https://www.4gamer.net/games/066/G106606/20261210051/",
+              "publishedAt": "2026-12-12T11:00:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2",
+                "Switch"
+              ],
+              "releaseDate": "2026-12-17",
+              "uncertain": true,
+              "note": "Japanese release date from 4Gamer. GoNintendo headline says Jan 11, 2027, possibly a western date; not confirmed. 4Gamer time taken from its RSS feed.",
+              "imageAlt": "Screenshot from Heartreasure: Stellar Journey",
+              "image": "https://www.4gamer.net/games/066/G106606/20261210051/SS/001.jpg"
+            },
+            {
+              "id": "gaming-20261213-alphadia-f-launch",
+              "title": "KEMCO's turn-based JRPG Alphadia F is out on Switch 2, Switch and other platforms",
+              "summary": "KEMCO 嘅回合制 JRPG《Alphadia F》已喺 Switch 2、Switch、PS5、PS4、Xbox 同 PC 等平台推出。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://www.gonintendo.com/contents/68152-alphadia-f-now-available-for-switch-and-switch-2",
+              "publishedAt": "2026-12-12T01:54:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2",
+                "Switch",
+                "PS5",
+                "PS4",
+                "Xbox Series",
+                "Xbox One",
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Alphadia F promotional image",
+              "image": "https://gonintendo.com/attachments/image/90132/file/medium-9c9f9b03302b5452271d9cc024badb67.png"
+            },
+            {
+              "id": "gaming-20261213-palworld-epic-games-store",
+              "title": "Palworld's Epic Games Store version launches December 15",
+              "summary": "Pocketpair 宣布《Palworld》Epic Games Store 版將於 12 月 15 日推出，購買特典係《Fortnite》可用嘅造型。",
+              "source": "4Gamer",
+              "sourceUrl": "https://www.4gamer.net/games/574/G057444/20261211105/",
+              "publishedAt": "2026-12-11T21:59:00+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-15",
+              "uncertain": false,
+              "note": "Published time taken from 4Gamer's RSS feed.",
+              "imageAlt": "Palworld Epic Games Store announcement image",
+              "image": "https://www.4gamer.net/games/574/G057444/20261211105/SS/001.jpg"
+            },
+            {
+              "id": "gaming-20261213-wandering-sword-delay",
+              "title": "Wandering Sword console versions delayed to March 18, 2027, including Switch 2",
+              "summary": "《Wandering Sword》PS5、Xbox Series、Switch 2 同 Switch 版由 2027 年 1 月 21 日延期至 3 月 18 日，官方指 Switch 版優化比預期困難，並要再執多語言文本。",
               "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
-              "publishedAt": "2026-12-11T12:04:51+08:00",
+              "sourceUrl": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027",
+              "publishedAt": "2026-12-11T12:30:03+08:00",
               "category": "pc-switch2",
               "platforms": [
                 "PS5",
                 "Xbox Series",
                 "Switch 2",
-                "PC"
-              ],
-              "releaseDate": "TBA",
-              "uncertain": false,
-              "imageAlt": "Announcement art for Ace Attorney: Next Chapter",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AA-Next-Ann_12-10-26.jpg"
-            },
-            {
-              "id": "gaming-20261212-kotor-remake-re-revealed",
-              "title": "Star Wars: Knights of the Old Republic Remake re-revealed for PS5, Xbox Series, Switch 2, and PC",
-              "summary": "Saber Interactive 喺 The Game Awards 正式重新公開《Star Wars: Knights of the Old Republic Remake》，確認登陸 PS5、Xbox Series、Switch 2 同 PC，主角首次全程有配音，未有公布發售日。之前 Microsoft Store 洩漏預告提到 Xbox Game Pass，Saber 其後表示尚未簽訂首日 Game Pass 協議，形容屬錯誤。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
-              "publishedAt": "2026-12-11T11:57:08+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "PS5",
-                "Xbox Series",
-                "Switch 2",
-                "PC"
-              ],
-              "releaseDate": "TBA",
-              "uncertain": false,
-              "note": "Update to the 2026-12-11 batch item on the Microsoft Store trailer leak.",
-              "imageAlt": "Announcement art for Star Wars: Knights of the Old Republic Remake",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Ann_12-10-26.jpg"
-            },
-            {
-              "id": "gaming-20261212-injustice-3",
-              "title": "Injustice 3 is revealed for April 27, 2027 on Switch 2, PS5, Xbox Series and PC",
-              "summary": "NetherRealm Studios 公布《Injustice 3》，將於 2027 年 4 月 27 日推出，Switch 2、PS5、Xbox Series 同 PC 都會有，係十年來首款新 Injustice。故事延續走火入魔嘅 Superman 建立極權政權，Batman 率領反抗軍對抗。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/injustice-3-revealed-for-nintendo-switch-2/",
-              "publishedAt": "2026-12-11T11:51:07+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2",
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "2027-04-27",
-              "uncertain": false,
-              "imageAlt": "Key art for Injustice 3",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Injustice-3.jpg"
-            },
-            {
-              "id": "gaming-20261212-resident-evil-veronica-fall-2027",
-              "title": "Resident Evil Veronica is set for fall 2027, including on Switch 2",
-              "summary": "Capcom 公布《Resident Evil Veronica》（《生化危機 Code: Veronica》重製）將於 2027 年秋季推出，並公開新預告。Switch 2 版都會同期推出。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/resident-evil-veronica-returns-with-new-trailer-launches-fall-2027-on-nintendo-switch-2/",
-              "publishedAt": "2026-12-11T11:40:22+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2"
-              ],
-              "releaseDate": "Fall 2027",
-              "uncertain": false,
-              "note": "Source confirms Switch 2; other platforms not restated in this article.",
-              "imageAlt": "Release window art for Resident Evil Veronica",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Resident-Evil-Veronica-release-date.jpg"
-            },
-            {
-              "id": "gaming-20261212-spyro-a-realm-beyond",
-              "title": "Spyro: A Realm Beyond launches April 2, 2027, with a full-cartridge Switch 2 physical release",
-              "summary": "Toys For Bob 開發嘅《Spyro: A Realm Beyond》定於 2027 年 4 月 2 日推出，平台包括 Switch 2、PS5、Xbox Series 同 PC，係近 20 年首款原創 Spyro 作品。Switch 2 實體版係完整卡帶，唔係 game-key card。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/spyro-a-realm-beyond-reveals-release-date-nintendo-switch-2-physical-release-new-trailer-more/",
-              "publishedAt": "2026-12-11T10:55:59+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2",
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "2027-04-02",
-              "uncertain": false,
-              "imageAlt": "Release date art for Spyro: A Realm Beyond",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Spyro-A-Realm-Beyond-release-date-physical.jpg"
-            },
-            {
-              "id": "gaming-20261212-lords-of-the-fallen-2",
-              "title": "Lords of the Fallen 2 is dated April 29, 2027 on Switch 2, PS5, Xbox Series and PC",
-              "summary": "CI Games 公布《Lords of the Fallen 2》將於 2027 年 4 月 29 日全球推出，平台包括 Switch 2、PS5、Xbox Series 同 PC。Switch 2 版目標喺手提同座枱模式維持 30fps。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/lords-of-the-fallen-2-shares-nintendo-switch-2-release-date-new-trailer/",
-              "publishedAt": "2026-12-11T10:37:53+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2",
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "2027-04-29",
-              "uncertain": false,
-              "imageAlt": "Release date art for Lords of the Fallen 2",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Lords-of-the-Fallen-2-release-date.jpg"
-            },
-            {
-              "id": "gaming-20261212-simpsons-hit-and-run-remaster",
-              "title": "The Simpsons: Hit & Run remaster launches in summer 2027 on Switch 2, PS5, Xbox Series and PC",
-              "summary": "Activision 聯同 20th Century Games 公布 2003 年作品《The Simpsons: Hit & Run》重製版，由 Beenox 開發，2027 年夏季推出，平台包括 Switch 2、PS5、Xbox Series 同 PC。更多資料會喺 2027 年 4 月 19 日 World Simpsons Day 公開。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/the-simpsons-hit-run-announced-for-nintendo-switch-2/",
-              "publishedAt": "2026-12-11T10:31:19+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2",
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "Summer 2027",
-              "uncertain": false,
-              "imageAlt": "Announcement art for The Simpsons: Hit & Run remaster",
-              "image": "https://nintendoeverything.com/wp-content/uploads/The-Simpsons-Hit-Run-2.jpg"
-            },
-            {
-              "id": "gaming-20261212-duskbloods-release-date",
-              "title": "FromSoftware's The Duskbloods is dated March 18, 2027, exclusive to Switch 2",
-              "summary": "FromSoftware 喺 The Game Awards 2026 公開新預告，確認 Switch 2 獨佔多人遊戲《The Duskbloods》將於 2027 年 3 月 18 日推出，最多 8 人網上對戰。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/the-duskbloods-gets-nintendo-switch-2-release-date-new-trailer/",
-              "publishedAt": "2026-12-11T10:01:34+08:00",
-              "category": "pc-switch2",
-              "platforms": [
-                "Switch 2"
+                "Switch"
               ],
               "releaseDate": "2027-03-18",
               "uncertain": false,
-              "imageAlt": "Key art for The Duskbloods",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Duskbloods-key-art.jpg"
+              "imageAlt": "Wandering Sword delay announcement art",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wandering-Sword-Delay_12-10-26.jpg"
             },
             {
-              "id": "gaming-20261212-witchfire-1-0",
-              "title": "Witchfire leaves Early Access and launches February 16, 2027 on PC",
-              "summary": "The Astronauts 公布黑暗奇幻射擊遊戲《Witchfire》將於 2027 年 2 月 16 日結束搶先體驗，正式推出 PC 版（Steam、Epic Games Store）。遊戲自 2023 年 9 月起處於 Early Access。",
+              "id": "gaming-20261213-dawnfire",
+              "title": "Fantasy action adventure RPG Dawnfire announced for 2027 on PS5, Xbox Series, Switch 2 and PC",
+              "summary": "ProbablyMonsters 公布奇幻動作冒險 RPG《Dawnfire》，玩家要拯救被黑暗勢力 Grim 威脅嘅 Kalon。平台包括 PS5、Xbox Series、Switch 2 同 PC，2027 年推出。",
               "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/witchfire-launches-february-16-2027",
-              "publishedAt": "2026-12-11T09:30:32+08:00",
+              "sourceUrl": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-11T11:42:47+08:00",
               "category": "pc-switch2",
               "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
                 "PC"
               ],
-              "releaseDate": "2027-02-16",
+              "releaseDate": "2027",
               "uncertain": false,
-              "imageAlt": "Release date art for Witchfire 1.0",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Witchfire-Date_12-10-26.jpg"
+              "imageAlt": "Screenshot from Dawnfire",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dawnfire_2026_12-10-26_010.jpg"
             },
             {
-              "id": "gaming-20261212-humankind-2-early-access",
-              "title": "Humankind 2 launches in Early Access on March 16, 2027 for PC",
-              "summary": "Amplitude Studios 公布 4X 策略遊戲續作《HUMANKIND II》將於 2027 年 3 月 16 日喺 Steam 開始 Early Access。新作加入模擬氣候變化嘅「Mother Nature」系統，影響城市發展。",
+              "id": "gaming-20261213-sword-fairy-twin-blades",
+              "title": "Sword & Fairy 4 remake Sword & Fairy: The Twin Blades launches May 28, 2027 on PS5 and PC",
+              "summary": "《仙劍奇俠傳四》重製版《Sword & Fairy: The Twin Blades》確定 2027 年 5 月 28 日喺 PS5 同 PC 全球推出，支援英文、繁體中文同簡體中文。",
               "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/humankind-ii-launches-in-early-access-on-march-16-2027",
-              "publishedAt": "2026-12-11T08:40:59+08:00",
+              "sourceUrl": "https://www.gematsu.com/2026/12/sword-fairy-4-remake-sword-fairy-the-twin-blades-launches-may-28-2027-for-ps5-pc",
+              "publishedAt": "2026-12-11T10:52:06+08:00",
               "category": "pc-switch2",
               "platforms": [
+                "PS5",
                 "PC"
               ],
-              "releaseDate": "2027-03-16",
+              "releaseDate": "2027-05-28",
               "uncertain": false,
-              "imageAlt": "Early Access date art for Humankind 2",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Humankind-2-EA-Date_12-10-26.jpg"
+              "imageAlt": "Key art for Sword & Fairy: The Twin Blades",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sword-Fairy-Twin-Blades_12-10-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-it-takes-another-two",
+              "title": "It Takes Another Two announced for 2028 on PS5, Xbox Series, Switch 2 and PC",
+              "summary": "EA 同 Hazelight 公布《It Takes Two》續作《It Takes Another Two》，今次由 Cody 同女兒 Rose 展開合作冒險。平台包括 PS5、Xbox Series、Switch 2 同 PC，2028 年推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-11T10:39:53+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "2028",
+              "uncertain": false,
+              "imageAlt": "Announcement art for It Takes Another Two",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/It-Takes-Another-Two-Ann_12-10-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-lufona-liors-nocturne",
+              "title": "Shinji Mikami's studio announces puzzle adventure LUFONA: Lior's Nocturne for 2027, including Switch 2",
+              "summary": "三上真司帶領、SHIFT UP 旗下嘅 UNBOUND 公布解謎動作冒險《LUFONA: Lior's Nocturne》。平台包括 PS5、Xbox Series、Switch 2 同 PC，2027 年推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-puzzle-action-adventure-game-lufona-liors-nocturne-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-11T09:46:53+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "imageAlt": "Announcement art for LUFONA: Lior's Nocturne",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/LUFONA-Ann_12-10-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-dead-rising-wreckoning",
+              "title": "Dead Rising Wreckoning announced for 2028 on PS5, Xbox Series, Switch 2 and PC",
+              "summary": "Capcom 公布《Dead Rising》新作《Dead Rising Wreckoning》，Frank West 重回報道崗位，舞台係電影片廠人工島 Cinecadia。平台包括 PS5、Xbox Series、Switch 2 同 PC，2028 年推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/dead-rising-wreckoning-announced-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-11T09:28:02+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "2028",
+              "uncertain": false,
+              "imageAlt": "Announcement art for Dead Rising Wreckoning",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DR-Wreckoning-Ann_12-10-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-tales-of-the-abyss-reprise",
+              "title": "Tales of the Abyss Reprise announced for PS5, Xbox Series, Switch 2 and PC in 2027",
+              "summary": "Bandai Namco 公布《Tales of the Abyss Reprise》，係 2005 年《無瑕傳說》嘅全面重製，會更新畫面、動作戰鬥同演出。平台包括 PS5、Xbox Series、Switch 2 同 PC，2027 年推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
+              "publishedAt": "2026-12-11T09:00:26+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "imageAlt": "Announcement art for Tales of the Abyss Reprise",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Tales-Abyss-Remake-Ann_12-10-26.jpg"
             }
           ]
         },
@@ -640,57 +539,12 @@
           "label": "Game news",
           "items": [
             {
-              "id": "gaming-20261212-attack-on-titan-3-launch",
-              "title": "Attack on Titan 3 launches on Switch 2 with a launch trailer",
-              "summary": "《進擊的巨人 3》已喺 Switch 2 推出，Koei Tecmo 同步公開上市預告。作品整合系列故事，加入全新劇情同首次登場嘅九大巨人戰。",
+              "id": "gaming-20261213-tales-of-abyss-remake-why",
+              "title": "Bandai Namco explains why it is remaking Tales of the Abyss",
+              "summary": "Bandai Namco 製作人石川結貴接受 Famitsu 訪問，表示《無瑕傳說》重製並非一早計劃，係內部討論後先決定，並相信調整動作同系統可以吸引更多玩家。",
               "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/attack-on-titan-3-launch-trailer/",
-              "publishedAt": "2026-12-12T05:30:14+08:00",
-              "category": "news",
-              "platforms": [
-                "Switch 2"
-              ],
-              "uncertain": false,
-              "imageAlt": "Launch trailer image for Attack on Titan 3",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Attack-on-Titan-3-trailer.jpg"
-            },
-            {
-              "id": "gaming-20261212-silksong-sea-of-sorrow",
-              "title": "Silksong's free Sea of Sorrow update draws over 250,000 concurrent Steam players",
-              "summary": "Team Cherry 推出《Hollow Knight: Silksong》免費大型更新「Sea of Sorrow」，加入新 crest、工具、任務同敵人。據 SteamDB，更新上線後 Steam 同時在線人數超過 25 萬，重返 Steam 最多人玩頭十位。",
-              "source": "PC Gamer",
-              "sourceUrl": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-              "publishedAt": "2026-12-12T04:56:18+08:00",
-              "category": "news",
-              "platforms": [
-                "PC"
-              ],
-              "uncertain": false,
-              "imageAlt": "Hollow Knight: Silksong Sea of Sorrow update art",
-              "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg"
-            },
-            {
-              "id": "gaming-20261212-duskbloods-pricing-limited-edition",
-              "title": "The Duskbloods pricing revealed, plus a $519.99 limited edition Switch 2",
-              "summary": "《The Duskbloods》標準版售 69.99 美元，實體版係 game-key card；Digital Deluxe 79.99 美元，Collector's Edition 189.99 美元。《The Duskbloods》限定版 Switch 2 售 519.99 美元（日本 62,980 日圓，不含遊戲），同遊戲一樣 2027 年 3 月 18 日推出。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/the-duskbloods-details-pricing-on-nintendo-switch-2-console-retailer-exclusivity/",
-              "publishedAt": "2026-12-11T23:20:49+08:00",
-              "category": "news",
-              "platforms": [
-                "Switch 2"
-              ],
-              "uncertain": false,
-              "imageAlt": "Pricing details graphic for The Duskbloods",
-              "image": "https://nintendoeverything.com/wp-content/uploads/The-Duskbloods-pricing.jpg"
-            },
-            {
-              "id": "gaming-20261212-persona-6-protagonist-teaser",
-              "title": "Persona 6 teases its protagonist at The Game Awards 2026",
-              "summary": "Atlus 喺 The Game Awards 2026 嘅 Persona 系列 30 週年表演後，短暫公開疑似《Persona 6》主角嘅身影。官方資料指遊戲會登陸 PS5、Xbox Series、Switch 2 同 PC，未有發售日。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
-              "publishedAt": "2026-12-11T11:33:54+08:00",
+              "sourceUrl": "https://nintendoeverything.com/bandai-namco-explains-tales-of-the-abyss-remake-and-how-reprise-came-to-be/",
+              "publishedAt": "2026-12-13T05:30:49+08:00",
               "category": "news",
               "platforms": [
                 "PS5",
@@ -698,60 +552,117 @@
                 "Switch 2",
                 "PC"
               ],
-              "releaseDate": "TBA",
               "uncertain": false,
-              "imageAlt": "Teaser image of the Persona 6 protagonist",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/11/P6-Protag_12-10-26.jpg"
+              "imageAlt": "Tales of the Abyss Reprise artwork",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-its-getting-a-remake.jpg"
             },
             {
-              "id": "gaming-20261212-requiem-echoes-of-spencer",
-              "title": "Resident Evil Requiem story DLC Echoes of Spencer arrives March 19, 2027 on Switch 2",
-              "summary": "Capcom 公開《Resident Evil Requiem》新故事 DLC「Echoes of Spencer」，講述 Hound Wolf Squad 年輕成員 Canine 追捕 Spencer，Switch 2 版 2027 年 3 月 19 日推出。同時公布紀念《生化危機》30 週年嘅 Anniversary Edition。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/resident-evil-requiem-unveils-echoes-of-spencer-dlc/",
-              "publishedAt": "2026-12-11T10:27:29+08:00",
+              "id": "gaming-20261213-poe2-1-0-records",
+              "title": "Path of Exile 2's 1.0 launch sets a player record of 603,794 concurrent on Steam",
+              "summary": "《Path of Exile 2》正式版 1.0 推出並轉為免費遊玩，Steam 同時在線人數創新高，報道時達 603,794 人，係當時 Steam 第三多人玩嘅遊戲。",
+              "source": "Destructoid",
+              "sourceUrl": "https://www.destructoid.com/path-of-exile-2-1-0-records/",
+              "publishedAt": "2026-12-13T02:05:03+08:00",
               "category": "news",
               "platforms": [
-                "Switch 2"
+                "PC"
               ],
               "uncertain": false,
-              "imageAlt": "Key art for Resident Evil Requiem Echoes of Spencer",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Resident-Evil-Requiem-Echoes-of-Spencer-DLC.jpg"
+              "imageAlt": "Path of Exile 2 key art",
+              "image": "https://www.destructoid.com/wp-content/uploads/2026/12/path-of-exile-2-art.jpg"
             },
             {
-              "id": "gaming-20261212-kingdom-hearts-4-worlds",
-              "title": "Kingdom Hearts 4 reveals Haunted Mansion with FF7's Vincent, plus Zootopia",
-              "summary": "《Kingdom Hearts 4》喺 The Game Awards 公開新世界 Haunted Mansion 同 Zootopia，Haunted Mansion 會有《Final Fantasy 7》嘅 Vincent 登場。遊戲預定 2027 年尾登陸 Switch 2。",
+              "id": "gaming-20261213-spyro-switch2-game-key-card",
+              "title": "Spyro: A Realm Beyond's Switch 2 physical edition may be a Game-Key Card after all",
+              "summary": "早前報道指《Spyro: A Realm Beyond》Switch 2 實體版係完整卡帶，但零售商 VGP 稱獲 Activision 確認會係 Game-Key Card。Activision 回覆 Nintendo Everything 時冇講清楚，詳情待公布。",
               "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/kingdom-hearts-4-reveals-haunted-mansion-with-final-fantasy-7s-vincent-zootopia/",
-              "publishedAt": "2026-12-11T09:45:16+08:00",
+              "sourceUrl": "https://nintendoeverything.com/spyro-a-realm-beyond-reveals-release-date-nintendo-switch-2-physical-release-new-trailer-more/",
+              "publishedAt": "2026-12-12T23:30:59+08:00",
               "category": "news",
               "platforms": [
-                "Switch 2"
+                "Switch 2",
+                "PS5",
+                "Xbox Series",
+                "PC"
               ],
-              "uncertain": false,
-              "imageAlt": "Vincent in the Kingdom Hearts 4 Haunted Mansion world",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Kingdom-Hearts-4-Vincent.jpg"
+              "releaseDate": "2027-04-02",
+              "uncertain": true,
+              "note": "Update to the Dec 12 item that said full cartridge. Retailer claim; Activision has not clearly confirmed the format. publishedAt is the article's modified time.",
+              "imageAlt": "Spyro: A Realm Beyond release date and physical edition art",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Spyro-A-Realm-Beyond-release-date-physical.jpg"
             },
             {
-              "id": "gaming-20261212-street-fighter-6-tifa",
-              "title": "Street Fighter 6 confirms Tifa joins on January 26, 2027",
-              "summary": "Capcom 喺 The Game Awards 首次展示《Street Fighter 6》中 Tifa 嘅實機片段，確認佢會喺 2027 年 1 月 26 日參戰，係最新 Fighters Pass 第三位角色。",
-              "source": "Nintendo Everything",
-              "sourceUrl": "https://nintendoeverything.com/street-fighter-6-shares-first-look-at-tifa-dlc-release-date-confirmed/",
-              "publishedAt": "2026-12-11T08:59:53+08:00",
+              "id": "gaming-20261213-witcher-4-wishlists",
+              "title": "The Witcher 4 passes 1 million wishlists within 24 hours of its Lady Gaga reveal",
+              "summary": "CD Projekt Red 表示《The Witcher 4》喺 TGA 公開 Lady Gaga 參演預告後，唔夠 24 小時願望清單已突破 100 萬。",
+              "source": "GamesRadar+",
+              "sourceUrl": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
+              "publishedAt": "2026-12-12T22:56:18+08:00",
+              "category": "news",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series"
+              ],
+              "uncertain": false,
+              "imageAlt": "The Witcher 4 promotional image",
+              "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-2560-80.jpg"
+            },
+            {
+              "id": "gaming-20261213-digimon-story-dlc-trailer",
+              "title": "Digimon Story: Time Stranger expansion 'A Hero's Eternal Legacy' gets a story trailer",
+              "summary": "Bandai Namco 公開《Digimon Story: Time Stranger》擴展內容「A Hero's Eternal Legacy」故事預告，新角色 Yuka 同 Gammamon 會加入。擴展內容預定 2027 年推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
+              "publishedAt": "2026-12-12T19:30:11+08:00",
               "category": "news",
               "platforms": [
                 "PS5",
-                "PS4",
                 "Xbox Series",
-                "PC",
-                "Switch 2"
+                "Switch 2",
+                "Switch",
+                "PC"
               ],
+              "releaseDate": "2027",
               "uncertain": false,
-              "note": "Platforms taken from the 2026-12-10 batch's Street Fighter 6 sales item; this article does not list platforms.",
-              "imageAlt": "Tifa in Street Fighter 6",
-              "image": "https://nintendoeverything.com/wp-content/uploads/Street-Fighter-6-Tifa-release-date.jpg"
+              "imageAlt": "Digimon Story: Time Stranger expansion art",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Digimon-Story-DLC_12-12-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-007-first-light-5-million",
+              "title": "007 First Light sales top 5 million",
+              "summary": "IO Interactive 同 Amazon MGM Studios 確認《007 First Light》自 5 月 27 日推出以來全球銷量突破 500 萬套。首個 00 Mission「Crown of Aleph」將於 2027 年 2 月推出。",
+              "source": "Eurogamer",
+              "sourceUrl": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+              "publishedAt": "2026-12-12T19:04:10+08:00",
+              "category": "news",
+              "uncertain": false,
+              "imageAlt": "Screenshot from 007 First Light",
+              "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            },
+            {
+              "id": "gaming-20261213-wuthering-waves-4-0",
+              "title": "Wuthering Waves version 4.0 'Embers of the Everbright' launches December 22",
+              "summary": "《鳴潮》4.0 版本「Embers of the Everbright」將於 12 月 22 日推出，開啟貫穿 2027 年嘅年度新章，並加入免費 Strider 機甲同首個可自由探索嘅水底區域。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
+              "publishedAt": "2026-12-11T20:45:40+08:00",
+              "category": "news",
+              "uncertain": false,
+              "imageAlt": "Wuthering Waves version 4.0 artwork",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wuthering-Waves-Update_12-11-26.jpg"
+            },
+            {
+              "id": "gaming-20261213-honkai-star-rail-4-8",
+              "title": "Honkai: Star Rail version 4.8 'Traveler from the Film Reel' launches December 23",
+              "summary": "《崩壞：星穹鐵道》4.8 版本「Traveler from the Film Reel」將於 12 月 23 日推出，並同《絕區零》聯動，Ellen 同 Astra Yao 會登場。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+              "publishedAt": "2026-12-11T20:30:13+08:00",
+              "category": "news",
+              "uncertain": false,
+              "imageAlt": "Honkai: Star Rail version 4.8 artwork",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Honkai-Star-Rail_2026_12-11-26_009.jpg"
             }
           ]
         },
@@ -760,109 +671,105 @@
           "label": "Other consoles",
           "items": [
             {
-              "id": "gaming-20261212-microsoft-cfo-xbox",
-              "title": "Microsoft CFO says Xbox revenue exceeded $21 billion in fiscal 2026",
-              "summary": "微軟 CFO Amy Hood 喺 12 月 8 日股東大會表示，Xbox 於 2026 財政年度收入超過 210 億美元，並正聚焦優質遊戲同玩家價值。Satya Nadella 亦稱 Xbox 每年有超過 10 億玩家。",
-              "source": "Pure Xbox",
-              "sourceUrl": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting",
-              "publishedAt": "2026-12-11T23:30:00+08:00",
+              "id": "gaming-20261213-goose-game-xbox-bds",
+              "title": "House House confirms it pulled Untitled Goose Game from the Xbox store over BDS",
+              "summary": "House House 向 The Verge 確認已將《Untitled Goose Game》從 Xbox 商店下架，並會將遊戲喺 Xbox 被列為 BDS 重點抵制對象後所得收入捐出。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+              "publishedAt": "2026-12-13T01:17:19+08:00",
               "category": "other-consoles",
               "platforms": [
                 "Xbox Series",
-                "PC"
+                "Xbox One"
               ],
               "uncertain": false,
-              "note": "Meeting took place December 8; article published December 11 HKT.",
-              "imageAlt": "Microsoft shareholder meeting image",
-              "image": "https://images.purexbox.com/638b86f3b6b02/1280x720.jpg"
+              "note": "Follow-up to the Dec 10 item on the quiet delisting; the developer has now confirmed the reason.",
+              "imageAlt": "Untitled Goose Game screenshot",
+              "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png"
             },
             {
-              "id": "gaming-20261212-back-4-blood-2",
-              "title": "Back 4 Blood 2 is official, launching May 27, 2027",
-              "summary": "Turtle Rock Studios 正式公布合作殭屍射擊續作《Back 4 Blood 2》，PS5 版 2027 年 5 月 27 日推出，PC 同 Xbox Series 亦有份。遊戲設 4 人合作，可自訂角色，並開放封閉 beta 報名。",
+              "id": "gaming-20261213-until-dawn-2-gameplay",
+              "title": "Until Dawn 2 shows new PS5 gameplay with cast commentary",
+              "summary": "《Until Dawn 2》公開一段有演員講解嘅 PS5 實機示範，重點放喺角色之間嘅關係。遊戲預定 2027 年 1 月 28 日推出。",
               "source": "Push Square",
-              "sourceUrl": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027",
-              "publishedAt": "2026-12-11T21:30:00+08:00",
-              "category": "other-consoles",
-              "platforms": [
-                "PS5",
-                "PC",
-                "Xbox Series"
-              ],
-              "releaseDate": "2027-05-27",
-              "uncertain": false,
-              "imageAlt": "Reveal image for Back 4 Blood 2",
-              "image": "https://images.pushsquare.com/c1a3f69e7c72e/1280x720.jpg"
-            },
-            {
-              "id": "gaming-20261212-forza-horizon-6-racers-paradise",
-              "title": "Forza Horizon 6 expansion Racers Paradise arrives January 21, 2027, and FH6 comes to PS5",
-              "summary": "Playground Games 公布《Forza Horizon 6》首個資料片「Racers Paradise」，舞台係沖繩，2027 年 1 月 21 日推出；同時《Forza Horizon 6》會登陸 PS5。資料片平台包括 Xbox Series、PC 同 PS5。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced",
-              "publishedAt": "2026-12-11T12:00:55+08:00",
-              "category": "other-consoles",
-              "platforms": [
-                "Xbox Series",
-                "PC",
-                "PS5"
-              ],
-              "releaseDate": "2027-01-21",
-              "uncertain": false,
-              "imageAlt": "Key art for Forza Horizon 6 Racers Paradise",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/FH6-DLC_12-10-26.jpg"
-            },
-            {
-              "id": "gaming-20261212-judas-2027",
-              "title": "Ken Levine's Judas is set to launch in 2027 on PS5, Xbox Series, and PC",
-              "summary": "Ghost Story Games 公布 Ken Levine 嘅敘事 FPS《Judas》將於 2027 年推出，平台包括 PS5、Xbox Series 同 PC，並公開新預告。玩法圍繞同船上三位領袖建立或破壞關係。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/judas-launches-in-2027",
-              "publishedAt": "2026-12-11T11:26:30+08:00",
-              "category": "other-consoles",
-              "platforms": [
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "2027",
-              "uncertain": false,
-              "imageAlt": "Key art for Judas",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Judas-2027_12-10-26.jpg"
-            },
-            {
-              "id": "gaming-20261212-armored-core-prisoners-vigil",
-              "title": "FromSoftware announces Armored Core: Prisoner's Vigil for PS5, Xbox Series, and PC in 2027",
-              "summary": "FromSoftware 公布新作《Armored Core: Prisoner's Vigil》，2027 年推出，平台為 PS5、Xbox Series 同 PC。官方稱係系列歷來最大規模作品，加入分支劇情同網上合作功能。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
-              "publishedAt": "2026-12-11T11:22:15+08:00",
-              "category": "other-consoles",
-              "platforms": [
-                "PS5",
-                "Xbox Series",
-                "PC"
-              ],
-              "releaseDate": "2027",
-              "uncertain": false,
-              "imageAlt": "Announcement art for Armored Core: Prisoner's Vigil",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ACPV-Ann_12-10-26.jpg"
-            },
-            {
-              "id": "gaming-20261212-until-dawn-2-trailer",
-              "title": "Until Dawn 2 gets a new 'Yoona's Nightmare' trailer ahead of its January 28, 2027 PS5 launch",
-              "summary": "Sony 同 Firesprite 公開《Until Dawn 2》新預告「Yoona's Nightmare」，講述 Yoona 憶述超自然襲擊。遊戲預定 2027 年 1 月 28 日喺 PS5 推出。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/until-dawn-2-yoonas-nightmare-trailer",
-              "publishedAt": "2026-12-11T11:01:13+08:00",
+              "sourceUrl": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
+              "publishedAt": "2026-12-13T01:00:00+08:00",
               "category": "other-consoles",
               "platforms": [
                 "PS5"
               ],
               "releaseDate": "2027-01-28",
               "uncertain": false,
-              "imageAlt": "Trailer image for Until Dawn 2",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/UD2_12-10-26.jpg"
+              "note": "Release date carried from the Dec 12 batch's Gematsu source.",
+              "imageAlt": "Until Dawn 2 gameplay screenshot",
+              "image": "https://images.pushsquare.com/3b611487aba71/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261213-game-pass-january-2027",
+              "title": "Six games are confirmed for Xbox Game Pass in January 2027 so far",
+              "summary": "目前已知 2027 年 1 月加入 Xbox Game Pass 嘅遊戲有六款，包括 1 月 15 日嘅《Stranger Than Heaven》，以及 1 月 28 日嘅《Witchbrook》同《Tropico 7》。",
+              "source": "Pure Xbox",
+              "sourceUrl": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far",
+              "publishedAt": "2026-12-12T22:30:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Xbox Series",
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Xbox Game Pass January 2027 lineup image",
+              "image": "https://images.purexbox.com/8e843c2c582d4/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261213-xbox-signals-survey",
+              "title": "Leaked internal survey suggests Xbox staff confidence in leadership is falling",
+              "summary": "Vertical Slice 取得微軟內部 Signals 調查結果，指 Xbox 員工「歸屬感」分數跌至 47，「對領導層信心」跌至 53。Eurogamer 表示未親眼見到調查本身。",
+              "source": "Eurogamer",
+              "sourceUrl": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+              "publishedAt": "2026-12-12T19:44:40+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Xbox Series"
+              ],
+              "uncertain": true,
+              "note": "Based on a leaked survey reported by Vertical Slice; Eurogamer says it has not seen the survey itself.",
+              "imageAlt": "Xbox logo",
+              "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            },
+            {
+              "id": "gaming-20261213-ratchet-ps-plus-bolts",
+              "title": "PS Plus version of Ratchet & Clank adds a 5x bolt multiplier in Challenge Mode",
+              "summary": "PS2 經典《Ratchet & Clank》將於 12 月 15 日經 PS Plus Premium 登陸 PS5 同 PS4，Insomniac 確認 Challenge Mode 會有 5 倍螺絲倍率。",
+              "source": "Push Square",
+              "sourceUrl": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
+              "publishedAt": "2026-12-12T09:00:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5",
+                "PS4"
+              ],
+              "releaseDate": "2026-12-15",
+              "uncertain": false,
+              "imageAlt": "Ratchet & Clank screenshot",
+              "image": "https://images.pushsquare.com/f02b6eb9b93e1/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261213-crossfire-2027",
+              "title": "Cinematic tactical shooter Crossfire launches in 2027 on PS5, Xbox Series and PC",
+              "summary": "That's No Moon 開發嘅電影感戰術動作遊戲《Crossfire》公布 2027 年推出，平台包括 PS5、Xbox Series 同 PC。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/crossfire-launches-in-2027",
+              "publishedAt": "2026-12-11T11:40:10+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5",
+                "Xbox Series",
+                "PC"
+              ],
+              "releaseDate": "2027",
+              "uncertain": false,
+              "imageAlt": "Crossfire key art",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Crossfire-2027_12-10-26.jpg"
             }
           ]
         },
@@ -871,101 +778,67 @@
           "label": "Other",
           "items": [
             {
-              "id": "gaming-20261212-resident-evil-fragments",
-              "title": "Resident Evil Fragments anthology anime announced for 2027",
-              "summary": "Capcom 公布《生化危機》動畫選集《Resident Evil Fragments》，涵蓋系列由 0 到 Village 嘅故事，每集由唔同工作室同導演製作，2027 年公開。首三集嘅搶先片段會收錄喺《Resident Evil Requiem》Anniversary Edition。",
-              "source": "Push Square",
-              "sourceUrl": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-              "publishedAt": "2026-12-12T03:30:00+08:00",
+              "id": "gaming-20261213-toejam-earl-movie",
+              "title": "Steph Curry will produce a ToeJam & Earl movie for Amazon MGM",
+              "summary": "據 Variety 報道，Stephen Curry 將為 Amazon MGM 監製《ToeJam & Earl》電影，由 Rudy Mancuso 執導。",
+              "source": "Kotaku",
+              "sourceUrl": "https://kotaku.com/steph-curry-to-produce-movie-based-on-toejam-earl-for-amazon-2001008160",
+              "publishedAt": "2026-12-13T02:15:00+08:00",
               "category": "other",
-              "uncertain": false,
-              "imageAlt": "Resident Evil Fragments anime image",
-              "image": "https://images.pushsquare.com/6d5a027962c0c/1280x720.jpg"
+              "uncertain": false
             },
             {
-              "id": "gaming-20261212-game-awards-2026-winners",
-              "title": "The Game Awards 2026: GTA 6 wins Game of the Year and seven more awards",
-              "summary": "The Game Awards 2026 結果公布，《Grand Theft Auto VI》奪得年度遊戲，連同其他獎項共獲八個獎。Pokemon Pokopia 贏得最佳家庭遊戲同最佳模擬／策略遊戲；Big Walk 奪最佳多人同 Games for Impact。",
+              "id": "gaming-20261213-fortnite-winterfest-2026",
+              "title": "Fortnite Winterfest 2026 begins December 17, with a Sony Pictures Animation cinematic",
+              "summary": "《Fortnite》公布今年 Winterfest 將於 12 月 17 日開始，並公開一段同 Sony Pictures Animation 合作嘅動畫預告，詳細內容未公布。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://www.gonintendo.com/contents/68174-fortnite-winterfest-2026-kicks-off-dec-17th-2026-cinematic-trailer-shared",
+              "publishedAt": "2026-12-13T01:38:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "Published time from GoNintendo RSS.",
+              "imageAlt": "Fortnite Winterfest 2026 promotional image",
+              "image": "https://gonintendo.com/attachments/image/90153/file/medium-0b03f53f873adc36ba5ffdd25a8fef08.png"
+            },
+            {
+              "id": "gaming-20261213-romance-three-kingdoms-xv",
+              "title": "Romance of the Three Kingdoms XV announced for the series' 40th anniversary",
+              "summary": "Koei Tecmo 公布《三國志》系列最新作《Romance of the Three Kingdoms XV》，紀念系列 40 周年。平台同發售日未有公布。",
               "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
-              "publishedAt": "2026-12-11T12:12:36+08:00",
+              "sourceUrl": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced",
+              "publishedAt": "2026-12-12T20:00:19+08:00",
               "category": "other",
-              "platforms": [
-                "PS5",
-                "Xbox Series",
-                "PC",
-                "Switch 2"
-              ],
+              "releaseDate": "TBA",
               "uncertain": false,
-              "imageAlt": "The Game Awards 2026 winners graphic",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-26-Winners_12-10-26.jpg"
+              "note": "Platforms not announced.",
+              "imageAlt": "Announcement art for Romance of the Three Kingdoms XV",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sangokushi-15-Ann_12-12-26.jpg"
             },
             {
-              "id": "gaming-20261212-cyberpunk-night-city-stories",
-              "title": "Cyberpunk: Night City Stories animated anthology series announced for Netflix in 2027",
-              "summary": "CD Projekt Red 公布全新動畫選集《Cyberpunk: Night City Stories》，共 8 集，2027 年喺 Netflix 上架，由 7 間動畫工作室分別製作。Keanu Reeves 會回歸聲演 Johnny Silverhand。",
-              "source": "Gematsu",
-              "sourceUrl": "https://www.gematsu.com/2026/12/cyberpunk-night-city-stories-animated-anthology-series-announced",
-              "publishedAt": "2026-12-11T11:13:52+08:00",
+              "id": "gaming-20261213-new-toejam-earl-game",
+              "title": "ToeJam & Earl co-creator says a new ToeJam & Earl game is in the works",
+              "summary": "《ToeJam & Earl》聯合創作人 Greg Johnson 喺 Reddit AMA 表示新作正處於規劃階段，會由第三方開發，玩法結合第一、二集。平台未有公布。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://www.gonintendo.com/contents/53821-new-toejam-earl-game-in-the-works-update",
+              "publishedAt": "2026-12-12T02:22:00+08:00",
               "category": "other",
-              "platforms": [
-                "PC",
-                "PS5",
-                "Xbox Series",
-                "Switch 2"
-              ],
               "uncertain": false,
-              "note": "Platforms refer to Cyberpunk 2077, the game the series is based on.",
-              "imageAlt": "Announcement art for Cyberpunk: Night City Stories",
-              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Cyberpunk-NCS-Ann_12-10-26.jpg"
+              "note": "Platforms not announced.",
+              "imageAlt": "ToeJam & Earl artwork",
+              "image": "https://gonintendo.com/attachments/image/71847/file/medium-9a5722c0781954982ce2c8a1cc9eaf0a.jpg"
             },
             {
-              "id": "gaming-20261212-lost-order-revival",
-              "title": "Cygames revives Lost Order, due in 2027 as a free-to-play RPG on PC and mobile",
-              "summary": "Cygames 喺 The Game Awards 為 2016 年公布嘅《Lost Order》公開新預告，預定 2027 年以免費遊玩形式登陸 PC（Steam）、iOS 同 Android。作品由松野泰己執導，吉田明彥負責美術。",
+              "id": "gaming-20261213-armed-fantasia-cancelled",
+              "title": "Wild Arms developers confirm Armed Fantasia was cancelled by 505 Games and seek new publishers",
+              "summary": "Wild Bunch Productions 確認《Wild Arms》精神續作《Armed Fantasia》已被發行商 505 Games 取消，但開發團隊仍想繼續製作，並正尋找新發行商。",
               "source": "AUTOMATON",
-              "sourceUrl": "https://automaton-media.com/en/news/cygames-shares-new-trailer-for-lost-order-after-almost-10-years-directed-by-final-fantasy-tactics-creator-yasumi-matsuno/",
-              "publishedAt": "2026-12-11T10:51:24+08:00",
-              "category": "other",
-              "platforms": [
-                "PC",
-                "iOS",
-                "Android"
-              ],
-              "releaseDate": "2027",
-              "uncertain": false,
-              "imageAlt": "Lost Order trailer image",
-              "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261211-114448-986.webp"
-            },
-            {
-              "id": "gaming-20261212-witcher-4-lady-gaga",
-              "title": "Lady Gaga is cast in The Witcher 4 as Cintra governor Orellia",
-              "summary": "CD Projekt Red 喺 The Game Awards 宣布 Lady Gaga 加盟《The Witcher 4》，飾演 Cintra 總督 Orellia，Gaga 更親身上台確認。報道亦提到 Ciri 一角由 Ciara Berkeley 接替配音。",
-              "source": "Eurogamer",
-              "sourceUrl": "https://www.eurogamer.net/lady-gaga-witcher-4-cd-projekt-red",
-              "publishedAt": "2026-12-11T09:33:10+08:00",
+              "sourceUrl": "https://automaton-media.com/en/news/wild-arms-developers-confirm-505-games-cancelled-successor-armed-fantasia-say-theyre-actively-seeking-new-publishing-partners/",
+              "publishedAt": "2026-12-11T18:02:36+08:00",
               "category": "other",
               "uncertain": false,
-              "imageAlt": "The Witcher 4 trailer image",
-              "image": "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
-            },
-            {
-              "id": "gaming-20261212-bioshock-remake",
-              "title": "The original BioShock is getting a full remake in early 2028",
-              "summary": "Take-Two 喺 The Game Awards 公布初代《BioShock》全面重製，由 Certain Affinity 開發，預定 2028 年初推出，平台包括 Xbox Series、PS5 同 PC。",
-              "source": "Eurogamer",
-              "sourceUrl": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
-              "publishedAt": "2026-12-11T09:23:20+08:00",
-              "category": "other",
-              "platforms": [
-                "Xbox Series",
-                "PS5",
-                "PC"
-              ],
-              "releaseDate": "Early 2028",
-              "uncertain": false,
-              "imageAlt": "BioShock remake reveal screenshot from The Game Awards 2026",
-              "image": "https://assetsio.gnwcdn.com/THE-GAME-AWARDS-2026_-Official-4K60-Livestream-(TODAY---7_30p-ET_4_30p-PT_12_30a-GMT)-1-23-37-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+              "note": "Platforms not confirmed in this source.",
+              "imageAlt": "Armed Fantasia artwork",
+              "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261210-76559-header.jpg"
             }
           ]
         }
