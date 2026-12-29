@@ -1,0 +1,851 @@
+{
+  "updatedAt": "2026-12-29T07:54:29+08:00",
+  "timezone": "Asia/Hong_Kong",
+  "tabs": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "sections": [
+        {
+          "id": "frontier",
+          "label": "Frontier models",
+          "items": [
+            {
+              "id": "ai-20261229-codex-iphone-app-preview",
+              "title": "OpenAI Codex Cloud adds live previews for building iPhone apps without Xcode",
+              "summary": "OpenAI 為 Codex Cloud 加入 iPhone 同 iPad app 即時預覽，ChatGPT Plus、Pro 同 Business 訂閱用戶可以用自然語言開發 iOS app。正式建構、簽署同安裝原生 app 仍然需要有 Xcode 嘅 Mac。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/818.htm",
+              "publishedAt": "2026-12-29T07:07:48+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "imageAlt": "Screenshot of the OpenAI announcement about creating and previewing apps with Codex",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/1d94f8f8-23ef-4bbd-9989-24daaece2dd8.jpg"
+            },
+            {
+              "id": "ai-20261229-aws-bedrock-openai-managed-agents",
+              "title": "AWS previews Bedrock managed agents built on OpenAI Codex",
+              "summary": "AWS 喺部分地區推出 Amazon Bedrock Managed Agents for OpenAI 預覽版，用 OpenAI 嘅 Codex 框架運行長時間任務。預覽期間唔另收該服務費用，但模型推理同其他 AWS 資源照常收費。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/aws-previews-codex-powered-managed-agents-on-amazon-bedrock/",
+              "publishedAt": "2026-12-29T01:27:04+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "Follow-up to the preview mentioned on December 2; AWS published further details on December 28, including pricing during the preview."
+            },
+            {
+              "id": "ai-20261229-tencent-hypa-physical-agent",
+              "title": "Tencent Hunyuan introduces Hypa to let general AI agents control robots",
+              "summary": "騰訊混元公布物理世界智能體 Hypa，並以 Hy4 訓練出負責機械人操作嘅 Hy4-Hypa 模型。Hypa 沿用 Claude Code、Codex 等編程智能體框架，透過五個介面觀察環境同控制機械人。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/787.htm",
+              "publishedAt": "2026-12-28T22:47:01+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "imageAlt": "Tencent Hunyuan title image for Hypa showing a robotic arm",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/c4c71144-e5e2-485a-9c6f-0de5725188f0.png?x-bce-process=image/format,f_auto"
+            },
+            {
+              "id": "ai-20261229-kimi-k32-flash-api",
+              "title": "Moonshot opens the Kimi K3.2 Flash API with five reasoning levels",
+              "summary": "月之暗面喺 Kimi 開放平台推出 Kimi K3.2 Flash API，提供由 low 到 max 共五檔推理強度。每百萬 token 輸入收費 2 元人民幣、輸出 8 元，命中快取嘅輸入收費 0.04 元。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/778.htm",
+              "publishedAt": "2026-12-28T21:56:39+08:00",
+              "category": "frontier",
+              "uncertain": false,
+              "note": "Follow-up to the model launch covered on December 23; this reports the new public API and pricing.",
+              "imageAlt": "Kimi K3.2 Flash API pricing table",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/ab1f0e01-b1a6-437a-a881-a7c7aa663d05.jpg"
+            },
+            {
+              "id": "ai-20261229-china-draft-ai-law-first-reading",
+              "title": "China's legislature gives first reading to a comprehensive draft AI law",
+              "summary": "中國全國人大常委會 12 月 28 日首次審議人工智能法草案，共 81 條，內容包括涵蓋 AI 整個生命週期嘅安全監管同法律責任。草案仍在審議，尚未成為法律。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+              "publishedAt": "2026-12-28T19:35:04+08:00",
+              "category": "frontier",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-tencent-ai-agent-cloud-storage",
+              "title": "Tencent starts testing shared cloud storage for AI agents",
+              "summary": "騰訊開始測試專為 AI 智能體設計嘅雲端儲存服務，方便跨應用同裝置分享檔案及上下文，並支援 DeepSeek Harness 同 OpenClaw。服務提供 5GB 免費空間，Buddy One 會員可用 1TB。",
+              "source": "TechNode",
+              "sourceUrl": "https://technode.com/2026/12/28/tencent-begins-testing-cloud-storage-built-for-ai-agents-including-deepseek-and-openclaw/",
+              "publishedAt": "2026-12-28T16:08:18+08:00",
+              "category": "frontier",
+              "uncertain": false
+            }
+          ]
+        },
+        {
+          "id": "open-source",
+          "label": "Open-source models",
+          "items": [
+            {
+              "id": "ai-20261229-reflection-beam-half-gpus",
+              "title": "Reflection says compressed Beam models run full context on half the Nvidia GPUs",
+              "summary": "Reflection AI 表示，其 5,010 億參數開放權重模型 Beam 嘅 FP8 同 NVFP4 版本，只需四張 Nvidia B300 GPU 就可以處理完整 100 萬 token 上下文，少過原本嘅八張。公司稱性能保留約 99% 基準測試分數，相關數字未經獨立驗證。",
+              "source": "The Next Web",
+              "sourceUrl": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+              "publishedAt": "2026-12-29T04:44:23+08:00",
+              "category": "open-source",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-nvidia-two-trillion-nemotron",
+              "title": "Nvidia researcher reveals a two-trillion-parameter flagship Nemotron model for 2027",
+              "summary": "Nvidia 預訓練研究員 George Grigorev 透露，公司正研發約 2 萬億參數嘅旗艦 Nemotron 模型，預計 2027 年稍後推出。佢表示模型採用稀疏混合專家架構，每個 token 約啟動 1,000 億參數。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/780.htm",
+              "publishedAt": "2026-12-28T22:07:19+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "imageAlt": "Screenshot of a post about Nvidia researcher comments on the next Nemotron model",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/558d535c-7d82-4fef-8006-9c9689413bc0.jpg?x-bce-process=image/format,f_auto"
+            },
+            {
+              "id": "ai-20261229-unitree-dex5s-open-source",
+              "title": "Unitree open-sources pen-spinning and vision teleoperation for its Dex5-S robot hand",
+              "summary": "宇樹科技全面開源靈巧手 Unitree Dex5-S 嘅轉筆同視覺遙距操控項目，前者結合可微分世界模型同強化學習。視覺遙控系統可以用普通相機即時操控具有 22 個自由度嘅機械手，毋須穿戴設備。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/648.htm",
+              "publishedAt": "2026-12-28T17:59:07+08:00",
+              "category": "open-source",
+              "uncertain": false,
+              "imageAlt": "Open-source announcement image for Unitree Dex5-S dexterous hand skills",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/1a6135d0-c8f8-44fe-b4b9-be16a883a3db.jpg?x-bce-process=image/format,f_auto"
+            },
+            {
+              "id": "ai-20261229-dexmal-dm1-flash",
+              "title": "Dexmal open-sources DM1-Flash, a 5B foundation model for robots",
+              "summary": "Dexmal 開源 50 億參數嘅通用機械人基礎模型 DM1-Flash，模型權重同推理程式已放上 GitHub 同 Hugging Face。公司表示，模型喺 178 項真實機械人任務中嘅零樣本成功率為 62.92%。",
+              "source": "Pandaily",
+              "sourceUrl": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+              "publishedAt": "2026-12-28T14:20:00+08:00",
+              "category": "open-source",
+              "uncertain": false
+            }
+          ]
+        },
+        {
+          "id": "hk",
+          "label": "Hong Kong",
+          "items": [
+            {
+              "id": "ai-20261229-hk-housing-society-ai-platform",
+              "title": "Hong Kong Housing Society plans to extend its AI estate-management platform to 23 estates",
+              "summary": "香港房屋協會嘅屋邨管理「AI大腦」已試行半年，連接六條屋邨，預計明年底覆蓋全部 23 條屋邨、服務約 7.5 萬名居民。平台接入閉路電視，可以偵測長者跌倒、防火門未關好同火苗。",
+              "source": "星島頭條",
+              "sourceUrl": "https://www.stheadline.com/society/3652790/%E6%88%BF%E5%8D%94%E6%8E%A8AI%E5%A4%A7%E8%85%A6%E5%8D%94%E5%8A%A9%E7%89%A9%E7%AE%A1-%E7%9B%BC%E5%81%9A%E5%88%B0%E7%9D%87%E5%BE%97%E6%97%A9%E6%87%89%E5%BE%97%E5%BF%AB%E8%AB%97%E5%BE%97%E5%89%8D",
+              "publishedAt": "2026-12-29T00:01:42+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Hong Kong Housing Society representatives and images of its AI estate-management platform",
+              "image": "https://image.hkhl.hk/f/1200p0/0x0/100/none/5db91278bc503c9559a27fd81ad6c12c/2026-12/2_6_49.png"
+            },
+            {
+              "id": "ai-20261229-hk-pcpd-vtc-ai-governance",
+              "title": "Hong Kong privacy regulator partners with VTC to train data security and AI governance talent",
+              "summary": "香港私隱專員公署、香港國際數據私隱學院同職業訓練局公布合作，將共同開發專業證書課程並合辦研討會，培育數據安全同 AI 治理人才。相關合作備忘錄已於 12 月 22 日簽署。",
+              "source": "IT PRO Magazine",
+              "sourceUrl": "https://itpromag.com/2026/12/28/vtc-pdpc/",
+              "publishedAt": "2026-12-28T18:47:13+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Representatives of the Hong Kong privacy regulator and VTC at their partnership event",
+              "image": "https://itpromag.com/wp-content/uploads/2026/12/VTC-PCPD-26-Photo-2.jpg"
+            },
+            {
+              "id": "ai-20261229-hk-november-exports-ai-demand",
+              "title": "Hong Kong's November exports rise 43.3% on sustained demand for AI products",
+              "summary": "香港 11 月出口按年上升 43.3% 至 6,721 億港元，增速低過 10 月嘅 65.6%。政府發言人將貿易增長歸因於 AI 相關電子產品需求持續，並提醒基數較高可能令增長放緩。",
+              "source": "RTHK",
+              "sourceUrl": "https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm",
+              "publishedAt": "2026-12-28T17:14:00+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "imageAlt": "Shipping containers and cranes at a Hong Kong container terminal",
+              "image": "https://newsstatic.rthk.hk/images/mfile_1883131_1_M_20261228165505.jpg"
+            },
+            {
+              "id": "ai-20261229-hk-hzmb-ai-car-clearance",
+              "title": "Hong Kong sets January 4 for AI facial-recognition clearance for cars at the HZMB port",
+              "summary": "港珠澳大橋香港口岸「智通行」先導計劃將於 2027 年 1 月 4 日啟用，預先登記嘅合資格司機同乘客可以留喺車內，用人臉識別同 AI 完成出入境手續。政府預計平均通關時間由約兩分鐘縮短至約 20 秒。",
+              "source": "UNWIRE.HK",
+              "sourceUrl": "https://unwire.hk/2026/12/28/hong-kong-zhuhai-macao-bridge-ai-car-clearance/life-tech/smartcity/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-zhuhai-macao-bridge-ai-car-clearance",
+              "publishedAt": "2026-12-28T14:58:11+08:00",
+              "category": "hk",
+              "uncertain": false,
+              "note": "Update to the December 18 coverage: the government had not previously announced the start date."
+            }
+          ]
+        },
+        {
+          "id": "hardware-shipping",
+          "label": "Hardware shipping",
+          "items": [
+            {
+              "id": "ai-20261229-ugreen-idx6011-ai-nas",
+              "title": "Ugreen launches the iDX6011 NAS with a built-in local AI model from 12,999 yuan",
+              "summary": "綠聯 iDX6011 NAS 喺中國開售，32GB 版本售 12,999 元人民幣，64GB 版本售 14,999 元。機器採用 Intel Core Ultra 5 125H，綜合 AI 算力 33 TOPS，內置本地大型語言模型 Uliya。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/715.htm",
+              "publishedAt": "2026-12-28T19:02:49+08:00",
+              "category": "hardware-shipping",
+              "uncertain": false,
+              "imageAlt": "Ugreen iDX6011 NAS promotional image showing storage capacity",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/06cc11e1-3c64-44fe-9197-d0fb98007f53.jpg?x-bce-process=image/format,f_auto"
+            }
+          ]
+        },
+        {
+          "id": "hardware-gadgets",
+          "label": "Hardware gadgets",
+          "items": [
+            {
+              "id": "ai-20261229-oxtak-watch-grok",
+              "title": "Oxtak Watch opens reservations for a 4G smartwatch with Grok Bot",
+              "summary": "Oxtak Watch 係一款支援 4G LTE eSIM 嘅智能手錶，可以唔靠手機使用 xAI 嘅 Grok Bot。用戶支付 5 美元即可預訂，首批 1,000 隻限量價 199 美元，預計 2027 年 5 月開始出貨。",
+              "source": "Notebookcheck",
+              "sourceUrl": "https://www.notebookcheck.net/Oxtak-Watch-runs-xAI-s-Grok-Bot-AI-chatbot-in-a-4G-LTE-smartwatch.1490397.0.html",
+              "publishedAt": "2026-12-29T05:03:00+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "imageAlt": "Two Oxtak smartwatches, one displaying a chatbot interface",
+              "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Oxtak-Watch-runs-xAIs-Grok-Bot-in-a-LTE-wristwatch.jpg"
+            },
+            {
+              "id": "ai-20261229-meizu-ai-cube",
+              "title": "Meizu prepares to launch its 99-gram AI Cube as a smartphone companion",
+              "summary": "魅族準備推出重 99 克、配備 4 吋方形屏幕嘅 AI Cube，定位為手機嘅配套裝置，運行以 AI 互動為中心嘅 Flyme AIOS。市售版本所用處理器仍未確定。",
+              "source": "Notebookcheck",
+              "sourceUrl": "https://www.notebookcheck.net/New-pocket-sized-5G-AI-device-with-4-inch-display-and-99-g-weight-set-to-launch.1489689.0.html",
+              "publishedAt": "2026-12-28T22:02:00+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "imageAlt": "Meizu AI Cube pocket device on a red background",
+              "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/meizu-ai-mini-cube.png"
+            },
+            {
+              "id": "ai-20261229-rabbit-r1-ends-free-ai",
+              "title": "Rabbit R1 ends all free AI features after moving to OS3",
+              "summary": "Rabbit 隨 R1 Rebirth 更新取消 R1 所有免費 AI 功能，一次性免費額度用完後，用戶要訂閱每月 20、99 或 199 美元方案，或接駁自己嘅 API 金鑰或本地模型。鬧鐘、計時器等非 AI 功能仍然免費。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/713.htm",
+              "publishedAt": "2026-12-28T18:48:33+08:00",
+              "category": "hardware-gadgets",
+              "uncertain": false,
+              "note": "Follow-up to the December 25 R1 Rebirth story; this adds the removal of free AI features and subscription prices.",
+              "imageAlt": "Rabbit R1 device with a promo image for the R1 Rebirth update",
+              "image": "https://img.ithome.com/newsuploadfiles/2026/12/e911d357-67c5-44cd-8f44-9bb2093058b9.png?x-bce-process=image/format,f_auto"
+            }
+          ]
+        },
+        {
+          "id": "companies",
+          "label": "Companies",
+          "items": [
+            {
+              "id": "ai-20261229-indramind-graphext-acquisition",
+              "title": "IndraMind agrees to acquire Graphext AI analytics assets",
+              "summary": "西班牙 Indra 集團旗下 IndraMind 同意收購 Graphext 嘅 AI 分析資產，包括四款軟件產品及其知識產權。交易只涉及資產，並非收購整間 Graphext。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets/",
+              "publishedAt": "2026-12-29T01:15:02+08:00",
+              "category": "companies",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-anthropic-disables-device-check",
+              "title": "Anthropic disables hidden Claude Desktop device check after privacy criticism",
+              "summary": "Anthropic 停用咗 Claude Desktop 入面名為 Umber Finch 嘅裝置驗證功能，此前有用戶發現該模組會收集裝置識別碼、硬件、網絡同鍵盤滑鼠活動等資料。Anthropic 表示，呢個功能只用喺部分帳戶，目的係偵測大量偽造帳戶同未經授權轉售。",
+              "source": "The Decoder",
+              "sourceUrl": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+              "publishedAt": "2026-12-28T23:38:17+08:00",
+              "category": "companies",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-singapore-megaspeed-charges",
+              "title": "Singapore charges former Nvidia customer Megaspeed over $161.84 million in servers",
+              "summary": "新加坡當局起訴 Nvidia 前客戶 Megaspeed，指控該公司串謀轉移 576 部總值 1.6184 億美元嘅伺服器，控方指呢啲伺服器涉及欺詐得益。案件涉及兩項控罪。",
+              "source": "Tom's Hardware",
+              "sourceUrl": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+              "publishedAt": "2026-12-28T21:28:14+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "note": "The charges are allegations by prosecutors and have not been proven in court."
+            },
+            {
+              "id": "ai-20261229-google-ad-manager-ai-agent-ban",
+              "title": "Google will require permission for AI agents to access Ad Manager from January 2027",
+              "summary": "Google 宣布由 2027 年 1 月起，AI 智能體同自主瀏覽器需要取得明確許可，先可以存取 Google Ad Manager。Google 建議改用官方 API，並澄清 Google Ads 並冇全面禁止 AI 智能體。",
+              "source": "The Decoder",
+              "sourceUrl": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+              "publishedAt": "2026-12-28T19:45:23+08:00",
+              "category": "companies",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-china-tech-giants-agent-platforms",
+              "title": "Baidu, Tencent, Alibaba and ByteDance scale back standalone AI agent platforms",
+              "summary": "百度、騰訊、阿里巴巴同字節跳動相繼關閉、合併或縮減獨立 AI 智能體平台，將相關功能併入辦公軟件、雲端產品同核心 app。百度文心智能體平台預計 12 月 31 日停止服務。",
+              "source": "Pandaily",
+              "sourceUrl": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+              "publishedAt": "2026-12-28T14:30:00+08:00",
+              "category": "companies",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-xpeng-chip-physical-ai-partnership",
+              "title": "XPENG chip unit signs partnership on heavy-duty physical AI systems",
+              "summary": "小鵬旗下晶片商業化部門極睿智芯同斯年智駕、均聯智行簽訂三方框架協議，開發用於 L4 自動駕駛嘅高算力域控制器同重型物理 AI 系統。商業部署初期以幹線物流同封閉或受限環境為主。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/",
+              "publishedAt": "2026-12-28T11:59:03+08:00",
+              "category": "companies",
+              "uncertain": false,
+              "imageAlt": "Representatives at a signing ceremony for a partnership involving the XPENG chip unit",
+              "image": "https://www.unite.ai/wp-content/uploads/2026/12/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership.webp"
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "label": "Markets",
+          "items": [
+            {
+              "id": "ai-20261229-us-stocks-chip-export-curbs",
+              "title": "US stocks fall after new AI chip export curbs and tensions over Cuba",
+              "summary": "美股 12 月 28 日收市下跌，納指跌 0.38%，標普 500 指數跌 0.16%，市場受到新一輪 AI 晶片出口限制同美國對古巴採取軍事行動影響。該報道指華爾街認為更嚴格嘅先進 AI 晶片出口規則對 AI 熱潮不利。",
+              "source": "The Motley Fool",
+              "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+              "publishedAt": "2026-12-29T05:56:55+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-openai-ipo-investor-concerns",
+              "title": "OpenAI investors reportedly press for cost cuts ahead of a 2027 IPO",
+              "summary": "《金融時報》報道，多名 OpenAI 投資者認為，公司如果想明年以超過 1 萬億美元估值上市，就必須削減成本並證明可以將用戶轉化為收入。知情人士稱 OpenAI 目標係 2027 年上半年上市，但第四季表現未達內部目標。",
+              "source": "IT之家",
+              "sourceUrl": "https://www.ithome.com/1/048/782.htm",
+              "publishedAt": "2026-12-28T22:25:36+08:00",
+              "category": "markets",
+              "uncertain": true,
+              "note": "Based on a Financial Times report citing investors and people familiar with the matter; not confirmed by OpenAI."
+            },
+            {
+              "id": "ai-20261229-nvidia-euv-memory-demand",
+              "title": "Epoch AI estimates Nvidia AI systems will use 8% to 9% of global EUV capacity",
+              "summary": "Epoch AI 估計，到 2027 年第二季，Nvidia AI 系統將佔全球 EUV 光刻產能約 8% 至 9%，其中大部分用於高頻寬記憶體 HBM。呢個估計反映 AI 加速器對先進記憶體嘅需求持續增加。",
+              "source": "Tom's Hardware",
+              "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+              "publishedAt": "2026-12-28T21:50:00+08:00",
+              "category": "markets",
+              "uncertain": false,
+              "imageAlt": "Engineers working beside a semiconductor manufacturing machine",
+              "image": "https://cdn.mos.cms.futurecdn.net/kfTviRsuk7ckcMRMEALpbA-1920-80.jpg"
+            },
+            {
+              "id": "ai-20261229-nanotrix-ai-chip-funding",
+              "title": "NanoTrix raises several hundred million yuan for cloud AI inference chips",
+              "summary": "杭州晶片初創 NanoTrix 完成 Pre-A 同 Pre-A+ 兩輪融資，合共數億元人民幣，將用於準備量產兩個系列嘅雲端 AI 推理晶片。投資者包括 Vision Plus Capital 同 SenseTime Guoxiang Capital 等。",
+              "source": "Unite.AI",
+              "sourceUrl": "https://www.unite.ai/nanotrix-raises-several-hundred-million-rmb-in-pre-a-and-pre-a-plus-rounds/",
+              "publishedAt": "2026-12-28T20:24:02+08:00",
+              "category": "markets",
+              "uncertain": false
+            },
+            {
+              "id": "ai-20261229-hk-ai-stocks-zhipu-selloff",
+              "title": "Hong Kong AI stocks fall as Z.AI drops 19.32% on December 28",
+              "summary": "12 月 28 日恒生科技指數收市跌 3.48%，新時空追蹤嘅 20 隻港股 AI 概念股全部下跌。智譜 Z.AI 跌 19.32%，MiniMax 跌 11.13%，阿里巴巴跌 3.04%。",
+              "source": "NewTimeSpace",
+              "sourceUrl": "https://www.newtimespace.com/en/research/1472919.html",
+              "publishedAt": "2026-12-28T17:27:44+08:00",
+              "category": "markets",
+              "uncertain": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "sections": [
+        {
+          "id": "pc-switch2",
+          "label": "PC / Switch 2",
+          "items": [
+            {
+              "id": "gaming-20261229-rogue-flight-switch2",
+              "title": "Rogue Flight launches a Nintendo Switch 2 version",
+              "summary": "街機空戰遊戲《Rogue Flight》推出 Switch 2 版，部分地區已上架，其餘地區預計一日內陸續推出。官方指呢個唔係 Switch 2 Edition，商店頁亦未講清楚有咩強化。",
+              "source": "Nintendo Everything",
+              "sourceUrl": "https://nintendoeverything.com/rogue-flight-just-got-a-nintendo-switch-2-version/",
+              "publishedAt": "2026-12-28T22:09:11+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2"
+              ],
+              "uncertain": false,
+              "note": "Rolling regional launch, not a single worldwide release time. Not labelled a Switch 2 Edition.",
+              "imageAlt": "Rogue Flight Switch 2 artwork",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Rogue-Flight-Sw-2.jpg"
+            },
+            {
+              "id": "gaming-20261229-slime-rancher-2-switch2-jan-12",
+              "title": "Slime Rancher 2 is dated January 12, 2027 on Nintendo Switch 2",
+              "summary": "Nintendo Everything 報道，《Slime Rancher 2》Switch 2 版已確定 2027 年 1 月 12 日推出。之前只講 2027 年 1 月，今次補上具體日子。",
+              "source": "Nintendo Everything",
+              "sourceUrl": "https://nintendoeverything.com/slime-rancher-2-confirmed-for-nintendo-switch-2/",
+              "publishedAt": "2026-12-28T22:00:15+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "Switch 2"
+              ],
+              "releaseDate": "2027-01-12",
+              "uncertain": false,
+              "note": "The Switch 2 port was previously known for January 2027; the December 28 update adds the day.",
+              "imageAlt": "Slime Rancher 2 artwork",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Slime-Rancher-2.jpg"
+            },
+            {
+              "id": "gaming-20261229-boom-and-bust-steam",
+              "title": "Economic strategy sim Boom and Bust: A Minister's Dilemma launches on Steam",
+              "summary": "經濟研究機構 Valtice 經濟統計研究中心於 12 月 27 日在 Steam 推出經濟策略模擬《Boom and Bust: A Minister's Dilemma》。玩家扮演財政及國家重建大臣，AUTOMATON 報道當時 Steam 評價為 96% 好評。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261228-487531/",
+              "publishedAt": "2026-12-28T17:13:23+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2026-12-27",
+              "uncertain": false,
+              "note": "Launch date is December 27 as stated by AUTOMATON; the article itself was published December 28.",
+              "imageAlt": "Boom and Bust A Minister's Dilemma artwork",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487531-header.jpg"
+            },
+            {
+              "id": "gaming-20261229-end-of-history-jan-11",
+              "title": "The End of History leaves Early Access on January 11, 2027 for PC, PS5 and Xbox Series",
+              "summary": "中世紀沙盒策略 RPG《歷史の終わり／The End of History》將於 2027 年 1 月 11 日結束搶先體驗，正式登陸 PC（Steam）、PS5 同 Xbox Series。PC 搶先體驗版由 2025 年 12 月 10 日開始。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027",
+              "publishedAt": "2026-12-28T17:00:47+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series"
+              ],
+              "releaseDate": "2027-01-11",
+              "uncertain": false,
+              "imageAlt": "The End of History release date artwork",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/End-of-History-Date_12-08-26.jpg"
+            },
+            {
+              "id": "gaming-20261229-draw-a-lie-jan-15",
+              "title": "Drawing party game Draw a Lie is planned for January 15, 2027",
+              "summary": "最多 6 人玩、類似「畫圖呃人」嘅派對遊戲《Draw a Lie》預定 2027 年 1 月 15 日推出。報道連到 Steam 商店頁，平台為 PC。",
+              "source": "Denfaminicogamer",
+              "sourceUrl": "https://news.denfaminicogamer.jp/news/261228l",
+              "publishedAt": "2026-12-28T15:41:57+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "2027-01-15",
+              "uncertain": false,
+              "imageAlt": "Draw a Lie screenshot",
+              "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_b810668dc5a6affc4eb83aaf2c3a1d2dcd1da243.1920x1080.jpg"
+            },
+            {
+              "id": "gaming-20261229-reach-1000-steam-spring-2027",
+              "title": "Survival horror REACH 1000 is set for Steam in spring 2027",
+              "summary": "電影廠牌 NOTHING NEW 公布首款遊戲、生存恐怖《REACH 1000》，預定 2027 年春於 Steam 推出，售價預計含稅 1,100 日圓。玩家要躲避由下面湧上嚟嘅水同怪物，爬上 1000 層。",
+              "source": "Denfaminicogamer",
+              "sourceUrl": "https://news.denfaminicogamer.jp/news/261228c",
+              "publishedAt": "2026-12-28T15:00:49+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "TBA",
+              "uncertain": false,
+              "note": "Source gives spring 2027, not a calendar day.",
+              "imageAlt": "REACH 1000 key visual",
+              "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/88b3232275e0729e673b6afa0f7e13e3.png"
+            },
+            {
+              "id": "gaming-20261229-tsuki-to-utsushiyo-steam-page",
+              "title": "Short adventure The Moon and Walking the Reflected Night opens a Steam page, planned for January 2027",
+              "summary": "ANOYO Games 公開短篇多結局冒險《月と、映し夜を歩く。》嘅 Steam 商店頁，預定 2027 年 1 月推出。玩家陪一個連行路都唔記得嘅少女，喺水窪倒影入面行。",
+              "source": "4Gamer",
+              "sourceUrl": "https://www.4gamer.net/games/070/G107055/20261228010/",
+              "publishedAt": "2026-12-28T12:26:04+08:00",
+              "category": "pc-switch2",
+              "platforms": [
+                "PC"
+              ],
+              "releaseDate": "TBA",
+              "uncertain": false,
+              "note": "4Gamer lists the store page as opened December 27. Release window is January 2027, no day given. 4Gamer timestamp treated as JST.",
+              "imageAlt": "The Moon and Walking the Reflected Night screenshot",
+              "image": "https://www.4gamer.net/games/070/G107055/20261228010/SS/002.jpg"
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "label": "Game news",
+          "items": [
+            {
+              "id": "gaming-20261229-tabletop-simulator-ai-statement",
+              "title": "Tabletop Simulator developer says it uses AI-assisted programming but not AI-generated art",
+              "summary": "《Tabletop Simulator》開發商 Berserk Games 表示，遊戲內外都冇用生成式 AI 製作美術或其他面向玩家嘅素材，但有用 AI 輔助編程嚟寫程式、做自動測試同查 bug。",
+              "source": "PC Gamer",
+              "sourceUrl": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+              "publishedAt": "2026-12-29T06:42:48+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Tabletop Simulator chess board",
+              "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg"
+            },
+            {
+              "id": "gaming-20261229-metroid-ravenous-lenticular-card",
+              "title": "Metroid Ravenous will have a lenticular download card on Switch 2",
+              "summary": "《Metroid Ravenous》預定 2027 年 1 月 28 日登陸 Switch 2，任天堂會推出特別嘅光柵下載卡。報道亦提到 2027 年 1 月 7 日會有約 15 分鐘嘅 Metroid Ravenous Direct。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://gonintendo.com/contents/68570-metroid-ravenous-download-card-features-a-special-lenticular-design",
+              "publishedAt": "2026-12-29T02:42:00+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2"
+              ],
+              "releaseDate": "2027-01-28",
+              "uncertain": false,
+              "imageAlt": "Metroid Ravenous lenticular download card",
+              "image": "https://gonintendo.com/attachments/image/90611/file/medium-4eb351849ad8c4cf74b76fa07c31cedc.jpg"
+            },
+            {
+              "id": "gaming-20261229-japan-most-downloaded-2026",
+              "title": "Nintendo reveals Japan's most-downloaded Switch 2 and Switch games of 2026",
+              "summary": "任天堂公布日本 2026 年下載量最高嘅 Switch 2 同 Switch 遊戲。Switch 2 第一位係《Pokémon Pokopia》，之後係《Splatoon Raiders》同《薩爾達傳說 時之笛》。初代 Switch 第一位係《Rhythm Heaven Groove》。",
+              "source": "Nintendo Everything",
+              "sourceUrl": "https://nintendoeverything.com/nintendo-reveals-japans-most-downloaded-switch-2-and-switch-games-of-2026/",
+              "publishedAt": "2026-12-28T20:25:18+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2",
+                "Switch"
+              ],
+              "uncertain": false,
+              "imageAlt": "Japan Switch and Switch 2 download ranking graphic",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Switch-2-Switch-top-selling-games-Japan-2026.jpg"
+            },
+            {
+              "id": "gaming-20261229-pokemon-winds-waves-going-strong",
+              "title": "Game Freak says Pokémon Winds and Waves development is going strong after gameplay clips leak",
+              "summary": "Game Freak 嘅大森滋表示，《Pokémon Winds and Waves》開發進展順利。聖誕期間有聲稱來自早期開發版本嘅遊玩片段流出，Eurogamer 指片段日期為 2024 年 7 月，官方未有回應外洩。",
+              "source": "Eurogamer",
+              "sourceUrl": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+              "publishedAt": "2026-12-28T20:20:10+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2"
+              ],
+              "uncertain": true,
+              "note": "Eurogamer says the games are due in 2027 exclusively on Switch 2. Ohmori's development comment is official; the leaked gameplay clips are unverified, so the item is marked uncertain.",
+              "imageAlt": "Pokémon Winds and Waves starter artwork",
+              "image": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            },
+            {
+              "id": "gaming-20261229-kingdom-hearts-4-2027",
+              "title": "Kingdom Hearts 4 co-director says development will finish and the game will launch in 2027",
+              "summary": "《Kingdom Hearts 4》聯合導演 Tai Yasue 喺 Fami 通年末企劃表示，2027 年會完成開發並推出遊戲。報道指遊戲平台包括 PS5、Xbox Series X/S、Switch 2 同 PC，之前已公布 2027 年後期推出。",
+              "source": "Eurogamer",
+              "sourceUrl": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+              "publishedAt": "2026-12-28T18:59:30+08:00",
+              "category": "news",
+              "platforms": [
+                "PS5",
+                "Xbox Series X/S",
+                "Switch 2",
+                "PC"
+              ],
+              "releaseDate": "TBA",
+              "uncertain": false,
+              "note": "Confirms 2027, not a specific day.",
+              "imageAlt": "Kingdom Hearts 4 screenshot",
+              "image": "https://assetsio.gnwcdn.com/Screenshot-2026-08-15-at-12.15.57.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+            },
+            {
+              "id": "gaming-20261229-fate-extra-record-arenas-trailer",
+              "title": "Fate/EXTRA Record gets an Arenas trailer ahead of its January 28, 2027 launch",
+              "summary": "Aniplex、Meteorise 同 TYPE-MOON 公開《Fate/EXTRA Record》新預告，展示試玩版第一回合，以及付費 DLC 髮型同服裝。遊戲預定 2027 年 1 月 28 日全球推出，平台包括 Switch 2、PC、PS5、PS4 同 Switch。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/fate-extra-record-arenas-trailer",
+              "publishedAt": "2026-12-28T17:05:16+08:00",
+              "category": "news",
+              "platforms": [
+                "Switch 2",
+                "PC",
+                "PS5",
+                "PS4",
+                "Switch"
+              ],
+              "releaseDate": "2027-01-28",
+              "uncertain": false,
+              "imageAlt": "Fate/EXTRA Record trailer image",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-PV_12-28-26.jpg"
+            },
+            {
+              "id": "gaming-20261229-tarkov-steam-peak",
+              "title": "Escape from Tarkov passes 60,000 concurrent Steam players after season 2 starts",
+              "summary": "《Escape from Tarkov》第二季「UNTAR Control」開幕後，Steam 最高同時在線突破 6 萬人，AUTOMATON 寫稿時為 61,531 人，屬過去最高。第二季開幕本身已喺 12 月 27 日簡報出現，今次係人數更新。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261228-487517/",
+              "publishedAt": "2026-12-28T16:23:53+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "Update on the season 2 launch already covered on 2026-12-27.",
+              "imageAlt": "Escape from Tarkov artwork",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487517-header.jpg"
+            },
+            {
+              "id": "gaming-20261229-the-isle-steam-peak",
+              "title": "Dinosaur survival game The Isle hits a Steam concurrent peak of about 28,000",
+              "summary": "恐龍生存遊戲《The Isle》喺 12 月 27 日錄得 Steam 最高同時在線約 2 萬 8,000 人，刷新紀錄。AUTOMATON 引述 SteamDB，具體數字為 28,293 人。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261228-487489/",
+              "publishedAt": "2026-12-28T13:45:40+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "The Isle artwork",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487489-header.jpg"
+            },
+            {
+              "id": "gaming-20261229-elin-developer-ai",
+              "title": "Elin developer says AI has lowered the barrier of time and experience in game development",
+              "summary": "《Elin》開發者表示，試過最新 AI 之後覺得，過去靠時間同經驗形成嘅開發門檻幾乎消失，並形容自己「受到相當大打擊」。遊戲目前仍在 Steam 搶先體驗。",
+              "source": "Game*Spark",
+              "sourceUrl": "https://www.gamespark.jp/article/2026/12/28/176592.html",
+              "publishedAt": "2026-12-28T10:30:03+08:00",
+              "category": "news",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": false,
+              "imageAlt": "Elin related image",
+              "image": "https://www.gamespark.jp/imgs/ogp_f/1235706.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other-consoles",
+          "label": "Other consoles",
+          "items": [
+            {
+              "id": "gaming-20261229-caladrius-2-switch-physical",
+              "title": "Caladrius 2: Dark Element confirmed for a Nintendo Switch physical release",
+              "summary": "彈幕射擊《Caladrius 2: Dark Element》確認推出 Switch 實體版，有普通版同豪華版，豪華版附外套、街機立牌、Joy-Con 貼紙同藝術卡。遊戲預定 2027 年 1 月 28 日推出。",
+              "source": "Nintendo Everything",
+              "sourceUrl": "https://nintendoeverything.com/caladrius-2-dark-element-confirmed-for-nintendo-switch-physical-release-pre-orders-open",
+              "publishedAt": "2026-12-29T04:00:05+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Switch"
+              ],
+              "releaseDate": "2027-01-28",
+              "uncertain": false,
+              "imageAlt": "Caladrius 2 Dark Element physical edition",
+              "image": "https://nintendoeverything.com/wp-content/uploads/Caladrius-2-Dark-Element-physical.jpg"
+            },
+            {
+              "id": "gaming-20261229-ananta-ps5-promo",
+              "title": "Ananta PS5 promo videos show Watch Dogs-inspired hacking gameplay ahead of January 15 launch",
+              "summary": "《Ananta》公開一系列 PS5 宣傳短片，首次展示類似《Watch Dogs》嘅駭客玩法，例如移動車輛、接管監視器。Push Square 指遊戲預定 1 月 15 日推出。",
+              "source": "Push Square",
+              "sourceUrl": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+              "publishedAt": "2026-12-28T22:30:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5"
+              ],
+              "releaseDate": "2027-01-15",
+              "uncertain": false,
+              "note": "Push Square says 15th January; the year is taken as 2027 from the official post hashtag quoted in the article, #ANANTA2027Jan15th.",
+              "imageAlt": "Ananta PS5 promo image",
+              "image": "https://images.pushsquare.com/a06bacaa28ec4/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261229-awakener-battle-tendency-ps5",
+              "title": "The Awakener: Battle Tendency is now available on PS5",
+              "summary": "砍殺動作 RPG《The Awakener: Battle Tendency》已於 PlayStation Store 推出 PS5 版，開發商 Taner Games 公布售價 14.49 美元。遊戲最早於 5 月 5 日在 Steam 推出。",
+              "source": "Gematsu",
+              "sourceUrl": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+              "publishedAt": "2026-12-28T22:27:52+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5"
+              ],
+              "uncertain": false,
+              "imageAlt": "The Awakener Battle Tendency PS5 artwork",
+              "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Awakener-Battle-Tendency-PS5_12-28-26.jpg"
+            },
+            {
+              "id": "gaming-20261229-ps5-privacy-ai-training",
+              "title": "Updated PS5 privacy policy allows personal data to be used for AI training",
+              "summary": "Push Square 報道，全球 PS5 私隱政策條款容許將個人資料用於開發同訓練人工智能及機器學習模型。文件喺 Boxing Day 發給玩家，但自 2026 年 9 月起已生效，亦無講明用邊啲資料。",
+              "source": "Push Square",
+              "sourceUrl": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+              "publishedAt": "2026-12-28T22:00:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS5"
+              ],
+              "uncertain": false,
+              "imageAlt": "PlayStation 5 privacy policy story image",
+              "image": "https://images.pushsquare.com/134b7dcdb5c3a/1280x720.jpg"
+            },
+            {
+              "id": "gaming-20261229-dorico-library-ship-switch",
+              "title": "Romance adventure Dorico's Library Ship is dated April 29, 2027 on Nintendo Switch",
+              "summary": "Rejet 宣布戀愛冒險《ドリコの図書艦》Switch 版於 2027 年 4 月 29 日推出。PC（Steam）版發售詳情會稍後公布。",
+              "source": "AUTOMATON",
+              "sourceUrl": "https://automaton-media.com/articles/newsjp/20261228-487641/",
+              "publishedAt": "2026-12-28T20:07:48+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Switch",
+                "PC"
+              ],
+              "releaseDate": "2027-04-29",
+              "uncertain": false,
+              "note": "April 29, 2027 is the Switch date. Steam details are not yet announced.",
+              "imageAlt": "Dorico no Toshokan artwork",
+              "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487641-header.jpg"
+            },
+            {
+              "id": "gaming-20261229-battle-operation-2-online-end",
+              "title": "Mobile Suit Gundam Battle Operation 2 online service will end around spring 2027, with an offline version in development",
+              "summary": "《機動戰士高達 戰鬥行動 2》官方宣布，現行網上服務預定 2027 年春左右結束，並正製作可瀏覽已入手機體、進行自由演習嘅離線版。平台包括 PS4、PS5 同 Steam。",
+              "source": "Denfaminicogamer",
+              "sourceUrl": "https://news.denfaminicogamer.jp/news/261228s",
+              "publishedAt": "2026-12-28T19:18:03+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "PS4",
+                "PS5",
+                "PC"
+              ],
+              "releaseDate": "TBA",
+              "uncertain": false,
+              "note": "End timing is around spring 2027, not a fixed day.",
+              "imageAlt": "Mobile Suit Gundam Battle Operation 2 image",
+              "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A_60.jpg"
+            },
+            {
+              "id": "gaming-20261229-ea-games-leaving-game-pass",
+              "title": "Three EA games are leaving Xbox Game Pass Ultimate in early 2027",
+              "summary": "EA 更新服務頁，表示三款遊戲將於 2027 年初離開 EA Play，因此亦會離開 Xbox Game Pass Ultimate，部分亦涉及 PC Game Pass。包括《EA Sports College Football 25》、《Sea of Solitude》同《EA Sports Madden NFL 25》。",
+              "source": "Pure Xbox",
+              "sourceUrl": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+              "publishedAt": "2026-12-28T19:10:00+08:00",
+              "category": "other-consoles",
+              "platforms": [
+                "Xbox Series X/S",
+                "PC"
+              ],
+              "uncertain": false,
+              "note": "College Football 25 is listed as leaving on January 14, 2027 or May 5, 2027. Sea of Solitude February 15, 2027. Madden NFL 25 March 16, 2027.",
+              "imageAlt": "EA games leaving Xbox Game Pass image",
+              "image": "https://images.purexbox.com/90a4984c93529/1280x720.jpg"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "items": [
+            {
+              "id": "gaming-20261229-pikmin-bloom-wagashi",
+              "title": "Pikmin Bloom announces a Wagashi event and new Wagashi Decor Pikmin",
+              "summary": "《Pikmin Bloom》公布新年和菓子活動，新增戴住和菓子裝飾嘅 Pikmin，並讓御節同 2025 年派對拉炮裝飾 Pikmin 回歸。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://gonintendo.com/contents/68566-wagashi-decor-pikmin-and-event-announced-for-pikmin-bloom",
+              "publishedAt": "2026-12-29T02:18:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "GoNintendo does not list platforms, so platforms is omitted.",
+              "imageAlt": "Pikmin Bloom wagashi decor image",
+              "image": "https://gonintendo.com/attachments/image/90606/file/medium-ffd93d482d90cac98c0c6962a14e847e.png"
+            },
+            {
+              "id": "gaming-20261229-rocket-league-lotr",
+              "title": "Rocket League starts a limited-time The Lord of the Rings event",
+              "summary": "《Rocket League》展開《魔戒》限時活動，至 1 月 20 日下午 4 時 PT。完成活動挑戰可解鎖免費獎勵，商店亦有相關外觀。",
+              "source": "GoNintendo",
+              "sourceUrl": "https://gonintendo.com/contents/68560-middle-earth-arrives-on-the-pitch-in-rocket-league-x-the-lord-of-the-rings",
+              "publishedAt": "2026-12-29T01:46:00+08:00",
+              "category": "other",
+              "uncertain": false,
+              "note": "GoNintendo quotes the official Rocket League announcement of this event. The article does not list platforms, so platforms is omitted. Event end year is not stated beyond January 20.",
+              "imageAlt": "Rocket League Lord of the Rings event image",
+              "image": "https://gonintendo.com/attachments/image/90600/file/medium-1fa047142d1b724287094ed0e9aa9923.webp"
+            },
+            {
+              "id": "gaming-20261229-snk-crossover-statement",
+              "title": "SNK says it is working to resolve issues raised about mobile RPG SNK Crossover",
+              "summary": "SNK 就手機 RPG《SNK 交叉領域／SNK Crossover》喺社交平台被指出嘅問題發聲明，表示正着手解決。遊戲官方亦曾就台詞、音效同角色名錯誤道歉。遊戲由 INDEXG LIMITED 營運，12 月 25 日開始正式服務。",
+              "source": "Game*Spark",
+              "sourceUrl": "https://www.gamespark.jp/article/2026/12/29/176603.html",
+              "publishedAt": "2026-12-28T23:41:11+08:00",
+              "category": "other",
+              "platforms": [
+                "iOS",
+                "Android"
+              ],
+              "uncertain": false,
+              "note": "Game*Spark says the mobile RPG is available on iOS and Android.",
+              "imageAlt": "SNK Crossover image",
+              "image": "https://www.gamespark.jp/imgs/ogp_f/1235802.webp"
+            },
+            {
+              "id": "gaming-20261229-sonic-racing-crossworlds-year-two",
+              "title": "Sonic Racing: CrossWorlds Year Two may be getting more free characters than expected",
+              "summary": "Nintendo Life 指《Sonic Racing: CrossWorlds》Steam 頁面上更新後嘅第二年角色圖，似乎多咗一個免費車手欄，令第二季免費車手由原先公布嘅 8 名變成 9 個欄位。呢點仍屬根據圖像嘅推測。",
+              "source": "Nintendo Life",
+              "sourceUrl": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+              "publishedAt": "2026-12-28T10:00:00+08:00",
+              "category": "other",
+              "platforms": [
+                "PC"
+              ],
+              "uncertain": true,
+              "note": "Speculative reading of an updated Steam graphic. Platforms beyond the Steam page cited are not confirmed here.",
+              "imageAlt": "Sonic Racing CrossWorlds Year Two graphic",
+              "image": "https://images.nintendolife.com/f18447185addc/1280x720.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
